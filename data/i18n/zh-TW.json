@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "噴射背包",
-    "description": "想飛哪就飛哪，再從天而降砸向敵人。\n飛得越高，摔得越重，最好是摔在別人頭上。"
+    "description": "想飛哪就飛哪，再俯衝砸向敵人。\n飛上去總要落地，最好落在別人頭上。"
   },
   "itemKnuckles": {
     "name": "指虎",
@@ -124,7 +124,7 @@
     "description": "瞬間從敵人身旁跳開。"
   },
   "itemSpellElecSwap": {
-    "name": "瞬移",
+    "name": "互換",
     "description": "與一名敵人交換位置，並於兩處位置引發爆炸。"
   },
   "itemSpellElecThunderstrike": {
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "反重力瀑布",
-    "description": "敵人死亡時，生成反重力區域的機率 +2%"
+    "description": "敵人死亡時，生成反重力區域的機率 +5%"
   },
   "jokerApprentice": {
     "name": "學徒",
@@ -285,7 +285,7 @@
   },
   "jokerCastAway": {
     "name": "施法連發",
-    "description": "施放法術時，其他法術的冷卻時間縮短 3 秒，最低縮短至 4 秒。"
+    "description": "施放法術時，其他法術的冷卻時間縮短 3 秒，最低縮短至 4 秒"
   },
   "jokerCdrAcid": {
     "name": "酸蝕精通",
@@ -317,7 +317,11 @@
   },
   "jokerCheapSkate": {
     "name": "小氣巴拉",
-    "description": "委託物品欄中每有 15 枚金幣，生命值便 +1，最多 +20"
+    "description": "委託物品欄每有 15 枚金幣，生命值便 +1，最多 +20"
+  },
+  "jokerCheatEngine": {
+    "name": "作弊引擎",
+    "description": "判定隨機效果時，額外擲一次，取較有利的結果"
   },
   "jokerChickshot": {
     "name": "小雞射擊",
@@ -353,7 +357,7 @@
   },
   "jokerCrashPack": {
     "name": "墜擊背包",
-    "description": "燃料彈藥加倍，但飛行時間減半"
+    "description": "燃料量加倍，但飛行時間減半"
   },
   "jokerDeadlyStrong": {
     "name": "死了都要礙",
@@ -415,6 +419,10 @@
     "name": "爆炸打擊 (冰霜)",
     "description": "命中時引發爆炸 (冰霜) 的機率 +5%"
   },
+  "jokerExtraChance": {
+    "name": "額外機會",
+    "description": "拾取鬼牌或向流浪商人買東西時，有 20% 機率多 1 個選項"
+  },
   "jokerExtraDash": {
     "name": "額外衝刺",
     "description": "衝刺 +1"
@@ -445,11 +453,11 @@
   },
   "jokerFistFight": {
     "name": "拳來拳往",
-    "description": "徒手攻擊的威力提升"
+    "description": "徒手攻擊造成的傷害 +20"
   },
   "jokerFistRage": {
     "name": "怒火之拳",
-    "description": "受到生命值傷害時會累積蓄力值，並使攻擊速度 +30%，持續 2 秒"
+    "description": "受到生命值傷害時，會累積蓄力值，並使攻擊速度提升 30%，持續 2 秒"
   },
   "jokerFistRoDah": {
     "name": "拳斯羅達",
@@ -469,7 +477,7 @@
   },
   "jokerFreezeOver": {
     "name": "最後的堡壘",
-    "description": "生命值降至 25% 時，獲得 +50 點護盾 (冷卻時間：60 秒)。"
+    "description": "生命值降至 25% 時，獲得 +50 點護盾 (冷卻時間：60 秒)"
   },
   "jokerFrenzySpin": {
     "name": "瘋狂迴旋",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "打我啊笨蛋",
-    "description": "受到攻擊後，每秒回復 0.75 生命值，持續 20 秒"
+    "description": "損失生命值後，每秒回復 0.75 生命值，持續 20 秒"
   },
   "jokerHoarder": {
     "name": "收藏癖",
-    "description": "收集一張鬼牌後，有 15% 機率出現另一張隨機鬼牌"
+    "description": "拾取鬼牌時，額外出現一張隨機鬼牌的機率 +20%"
   },
   "jokerHomingBurst": {
     "name": "追蹤連發",
@@ -587,6 +595,10 @@
     "name": "月球重力",
     "description": "重力 -25%"
   },
+  "jokerLuckySeven": {
+    "name": "幸運七",
+    "description": "幸運值 +7%"
+  },
   "jokerLuckyStrike": {
     "name": "好運出擊",
     "description": "每次命中時造成雙倍傷害的機率 +10%"
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "友誼魔法",
-    "description": "在戰友附近時，每秒會被動回復 0.5 生命值"
+    "description": "在戰友附近時，每秒被動回復 0.5 點生命值"
   },
   "jokerMagicReload": {
     "name": "魔法裝填",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "怒火燎原",
     "description": "生命值達 25% 時，釋放一道衝擊波，灼燒附近敵人 (冷卻時間：60 秒)"
+  },
+  "jokerRaisedStakes": {
+    "name": "加碼下注",
+    "description": "生命值越低，幸運值越高，最多 +30%"
   },
   "jokerRampage": {
     "name": "狂暴",
@@ -797,7 +813,7 @@
   },
   "jokerToolBox": {
     "name": "工具箱",
-    "description": "戰術拾取功能會停用。戰術會在 90 秒後自動恢復。"
+    "description": "戰術道具拾取功能會停用。戰術道具會在 90 秒後自動恢復"
   },
   "jokerTrailPack": {
     "name": "尾跡背包",
@@ -857,13 +873,16 @@
     "name": "上升推力"
   },
   "jokerUpgradeJetpackFuel": {
-    "name": "燃料彈藥"
+    "name": "燃料量"
   },
   "jokerUpgradeJumpHeight": {
     "name": "跳躍高度"
   },
   "jokerUpgradeLifesteal": {
     "name": "生命偷取"
+  },
+  "jokerUpgradeLuck": {
+    "name": "幸運值"
   },
   "jokerUpgradeReloadSpeed": {
     "name": "裝填速度"
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "吸血鬼",
-    "description": "此武器的生命偷取效果 +4%"
+    "description": "此武器的生命偷取效果 +3%"
   },
   "jokerWeakLink": {
     "name": "弱點",

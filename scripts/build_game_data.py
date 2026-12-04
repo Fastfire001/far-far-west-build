@@ -23,10 +23,13 @@ JOKER_ROW = [
     ("canBeGambled", "bool"), ("canBeRandomlyLooted", "bool"), ("canBeLootedInSolo", "bool"),
     ("canBeDroppedInGame", "bool"), ("icon", "object"), ("upgradeColor", "linear_color"),
     ("availableOnItems", "array_name"), ("updatePlayerHealValueInGame", "double"),
-    ("updatePlayerShieldPointsValueInGame", "double"), ("isAffectedByLuck", "bool"),
+    ("updatePlayerShieldPointsValueInGame", "double"), ("isAffectedByLuck", "bool"), ("tags", "array_tag"),
 ]
-# Fields of S_PlayerItems, in serialization order.
-ITEM_ROW = [("associatedItemBlueprint", "object")]
+# Fields of S_Tag (/Game/Interfaces/S_Tag), the tags shown when hovering a joker (0.4.0.0), in serialization order.
+TAG_ROW = [("text", "text"), ("icon", "object"), ("color", "linear_color")]
+# Fields of S_PlayerItems, in serialization order. Since 0.4.0.0 the Blueprint is a soft reference (a path) instead
+# of an import.
+ITEM_ROW = [("associatedItemBlueprint", "soft_object")]
 # E_Rarity, in enum order.
 RARITIES = ["Normal", "Fine", "Prime", "Mythic", "Legendary", "Unique"]
 # Items of DT_PlayerItems that can be equipped in a build: id → (type, key prefix in the ST_Weapons string table).
@@ -149,6 +152,11 @@ class Reader:
     def value(self, kind):
         if kind == "array_name":
             return [self.name() for _ in range(self.unpack("i"))]
+        if kind == "array_tag":
+            return [self.unversioned(TAG_ROW) for _ in range(self.unpack("i"))]
+        if kind == "soft_object":  # FSoftObjectPath: package name, asset name, sub-path string
+            package, asset, _ = self.name(), self.name(), self.fstring()
+            return f"{package}.{asset}"
         return {
             "text": self.text, "name": self.name, "bool": lambda: bool(self.unpack("B")),
             "int": lambda: self.unpack("i"), "byte": lambda: self.unpack("B"), "double": lambda: self.unpack("d"),
@@ -427,11 +435,8 @@ progression = {
 # Icons: jokers and upgrades name their texture in their row; items (equipment, schools, spells, the hero) in their
 # Blueprint, which imports the item's small icon (/Game/Textures/Icons/...) and, for weapons and schools, a large
 # one (T_WeaponIconLarge_..., T_IconLarge_...). The small one is used, the large one only if there is no other (hero).
-item_import = imports("DT_PlayerItems")
-
-
 def item_texture(key):
-    blueprint = item_import(item_rows[key]["associatedItemBlueprint"]).split(".")[0].split("/")[-1]
+    blueprint = item_rows[key]["associatedItemBlueprint"].split(".")[0].split("/")[-1]
     if not os.path.exists(os.path.join(extract_dir, blueprint + ".imports.txt")):
         raise SystemExit(f"{key}: no import map for its Blueprint {blueprint!r}, add its folder to bin/extract-game")
     found = [p for p in read(blueprint + ".imports.txt").decode().split("\n") if p.startswith("/Game/Textures/")]

@@ -275,7 +275,7 @@
     "name": "Lingering Time",
     "value": 0.1,
     "flat": false,
-    "max_slots": 5,
+    "max_slots": 8,
     "gold_cost": 40,
     "available_on": [
       "itemBoomerang"
@@ -287,7 +287,7 @@
     "name": "Range",
     "value": 0.15,
     "flat": false,
-    "max_slots": 5,
+    "max_slots": 8,
     "gold_cost": 40,
     "available_on": [
       "itemBoomerang"
@@ -342,5 +342,17 @@
       "itemBanjo"
     ],
     "color": "#edaa46"
+  },
+  {
+    "id": "jokerUpgradeLuck",
+    "name": "Luck",
+    "value": 0.03,
+    "flat": false,
+    "max_slots": 5,
+    "gold_cost": 300,
+    "available_on": [
+      "itemHero"
+    ],
+    "color": "#89d600"
   }
 ]

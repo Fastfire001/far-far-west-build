@@ -124,7 +124,7 @@
     "description": "敵から逃げるため瞬時にジャンプする。"
   },
   "itemSpellElecSwap": {
-    "name": "テレポート",
+    "name": "入れ替え",
     "description": "敵と位置を入れ替え、両地点で爆発する。"
   },
   "itemSpellElecThunderstrike": {
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "反重力ゾーン",
-    "description": "敵が死亡すると、反重力エリアが出現する確率 +2%"
+    "description": "敵が死亡すると、反重力エリアが出現する確率 +5%"
   },
   "jokerApprentice": {
     "name": "アプレンティス",
@@ -273,7 +273,7 @@
   },
   "jokerCamper": {
     "name": "キャンパー",
-    "description": "その場で立っていると50%の確率で弾薬を消費しなくなる。"
+    "description": "その場で立っていると50%の確率で弾薬を消費しなくなる"
   },
   "jokerCantRipOneTrick": {
     "name": "キャントリップ\nワントリック",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "チープスケート",
     "description": "ミッションインベントリのゴールド15につきHP +1（最大+20）"
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "確率で発動する効果の判定がもう一度行われ、有利な方の結果が採用される"
   },
   "jokerChickshot": {
     "name": "チキンショット",
@@ -415,6 +419,10 @@
     "name": "爆発ヒット (フロスト)",
     "description": "ヒット時に爆発する確率 +5%（フロスト）"
   },
+  "jokerExtraChance": {
+    "name": "追加チャンス",
+    "description": "20%の確率で、ジョーカー取得時と行商人の選択肢が1つ増える"
+  },
   "jokerExtraDash": {
     "name": "追加ダッシュ",
     "description": "ダッシュ +1"
@@ -445,11 +453,11 @@
   },
   "jokerFistFight": {
     "name": "拳闘",
-    "description": "素手の威力が増す"
+    "description": "素手攻撃のダメージ +20"
   },
   "jokerFistRage": {
     "name": "フィストレイジ",
-    "description": "HPにダメージを受けるとチャージを生成し、2秒間、攻撃速度 +30%が付与される"
+    "description": "HPダメージを受けるとチャージを生成し、2秒間、攻撃速度 +30%が付与される"
   },
   "jokerFistRoDah": {
     "name": "拳・ロ・ダー",
@@ -457,7 +465,7 @@
   },
   "jokerFocusShot": {
     "name": "フォーカスショット",
-    "description": "弱点命中ごとにスペルのクールダウンが2秒短縮する。"
+    "description": "弱点命中ごとにスペルのクールダウンが2秒短縮する"
   },
   "jokerFocusedFeet": {
     "name": "スウィフトショット",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "ヒットミー",
-    "description": "被弾後20秒間、HPを毎秒0.75回復する"
+    "description": "HPにダメージを受けた後20秒間、HPを毎秒0.75回復する"
   },
   "jokerHoarder": {
     "name": "ホーダー",
-    "description": "ジョーカー取得時に15%の確率でランダムにジョーカーが出現する"
+    "description": "ジョーカー取得時にランダムにジョーカーが出現する確率 +20%"
   },
   "jokerHomingBurst": {
     "name": "ホーミングバースト",
@@ -586,6 +594,10 @@
   "jokerLowGravity": {
     "name": "月の重力",
     "description": "重力 -25%"
+  },
+  "jokerLuckySeven": {
+    "name": "ラッキーセブン",
+    "description": "幸運 +7%"
   },
   "jokerLuckyStrike": {
     "name": "ラッキーストライク",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "レイジ",
     "description": "HPが25%に減った時、近くの敵を炎上させる衝撃波を放つ（クールダウン：60秒）"
+  },
+  "jokerRaisedStakes": {
+    "name": "賭け金アップ",
+    "description": "HPが低くなるほど幸運が増加する（最大+30%）"
   },
   "jokerRampage": {
     "name": "ランページ",
@@ -797,7 +813,7 @@
   },
   "jokerToolBox": {
     "name": "ツールボックス",
-    "description": "ユーティリティのピックアップは無効。ユーティリティは90秒後に自動的に補充される。"
+    "description": "ユーティリティのピックアップは無効。ユーティリティは90秒後に自動的に補充される"
   },
   "jokerTrailPack": {
     "name": "トレイルパック",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "ライフスティール"
   },
+  "jokerUpgradeLuck": {
+    "name": "幸運"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "リロード速度"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "ヴァンパイア",
-    "description": "武器にライフスティール +4%が付与される"
+    "description": "武器にライフスティール +3%が付与される"
   },
   "jokerWeakLink": {
     "name": "ウィークリンク",

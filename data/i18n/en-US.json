@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "ANTI-GRAVITY FALLS",
-    "description": "+2% chance to spawn an anti-gravity area when an enemy dies"
+    "description": "+5% chance to spawn an anti-gravity area when an enemy dies"
   },
   "jokerApprentice": {
     "name": "APPRENTICE",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "CHEAPSKATE",
     "description": "Gain +1 HP for every 15 Gold in your mission inventory, up to +20 HP"
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Your random triggers are rolled an extra time for a favorable outcome"
   },
   "jokerChickshot": {
     "name": "CHICKSHOT",
@@ -415,6 +419,10 @@
     "name": "EXPLOSIVE HITS (Frost)",
     "description": "+5% chance for your hits to cause an explosion (Frost)"
   },
+  "jokerExtraChance": {
+    "name": "EXTRA CHANCE",
+    "description": "20% chance that Joker pickups and the Wandering Trader offer +1 option"
+  },
   "jokerExtraDash": {
     "name": "EXTRA DASH",
     "description": "+1 Dash"
@@ -445,7 +453,7 @@
   },
   "jokerFistFight": {
     "name": "FIST FIGHT",
-    "description": "Your bare hands hits are more powerful"
+    "description": "Your bare-hand hits deal +20 damage"
   },
   "jokerFistRage": {
     "name": "FIST RAGE",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "HIT ME",
-    "description": "Heal 0.75 HP per second for 20 sec. after being hit"
+    "description": "Heal 0.75 HP per second for 20 sec. after taking HP damage"
   },
   "jokerHoarder": {
     "name": "HOARDER",
-    "description": "+15% chance that collecting a Joker makes another random one appear"
+    "description": "+20% chance that collecting a Joker makes another random one appear"
   },
   "jokerHomingBurst": {
     "name": "HOMING BURST",
@@ -586,6 +594,10 @@
   "jokerLowGravity": {
     "name": "MOON GRAVITY",
     "description": "-25% gravity"
+  },
+  "jokerLuckySeven": {
+    "name": "LUCKY SEVEN",
+    "description": "+7% Luck"
   },
   "jokerLuckyStrike": {
     "name": "LUCKY STRIKE",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "RAGE",
     "description": "Upon reaching 25% HP, release a wave that burns nearby enemies (cooldown: 60 sec.)"
+  },
+  "jokerRaisedStakes": {
+    "name": "RAISED STAKES",
+    "description": "Gain up to +30% Luck as your HP gets lower"
   },
   "jokerRampage": {
     "name": "RAMPAGE",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "Lifesteal"
   },
+  "jokerUpgradeLuck": {
+    "name": "Luck"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "Reload Speed"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPIRE",
-    "description": "The weapon gains +4% lifesteal"
+    "description": "The weapon gains +3% lifesteal"
   },
   "jokerWeakLink": {
     "name": "WEAK LINK",

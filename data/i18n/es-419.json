@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "Jetpack",
-    "description": "Vuela a donde quieras y estréllate sobre tus enemigos.\nTodo lo que sube tiene que bajar, de preferencia encima de alguien."
+    "description": "Vuela a cualquier parte y cae con fuerza sobre tus enemigos.\nTodo lo que sube tiene que bajar, preferiblemente sobre alguien."
   },
   "itemKnuckles": {
     "name": "Nudillos",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "CAÍDAS ANTIGRAVEDAD",
-    "description": "+2% de probabilidad de que aparezca un área antigravedad cuando muere un enemigo"
+    "description": "+5% de probabilidad de que aparezca un área antigravedad cuando muere un enemigo"
   },
   "jokerApprentice": {
     "name": "APRENDIZ",
@@ -319,6 +319,10 @@
     "name": "TACAÑO",
     "description": "Gana +1 de HP por cada 15 de oro que tengas en el inventario de la misión, hasta +20 HP"
   },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Tus activaciones aleatorias se lanzan una vez más para lograr un desenlace favorable"
+  },
   "jokerChickshot": {
     "name": "TIRO FÁCIL",
     "description": "+50% de probabilidad de que los ataques hagan ruidos de pollo. ¡Inútil!"
@@ -353,7 +357,7 @@
   },
   "jokerCrashPack": {
     "name": "JETPACK DE CHOQUE",
-    "description": "El doble de munición de combustible, pero la mitad de la duración del vuelo"
+    "description": "El doble de munición de combustible, pero la mitad de duración de vuelo"
   },
   "jokerDeadlyStrong": {
     "name": "FORTALEZA DE ULTRATUMBA",
@@ -415,6 +419,10 @@
     "name": "GOLPES EXPLOSIVOS (Hielo)",
     "description": "+5% de probabilidad de que tus ataques provoquen una explosión (Hielo)"
   },
+  "jokerExtraChance": {
+    "name": "OPORTUNIDAD EXTRA",
+    "description": "20% de probabilidad de que los hallazgos de Comodines y la Mercader Errante ofrezcan +1 opción"
+  },
   "jokerExtraDash": {
     "name": "CARRERA EXTRA",
     "description": "+1 de carrera"
@@ -437,19 +445,19 @@
   },
   "jokerFightOrFlight": {
     "name": "LUCHA O HUYE",
-    "description": "Recibir daño en tus HP otorga un +20% de velocidad cuerpo a cuerpo durante 3 s."
+    "description": "Recibir daño en tus HP otorga un +20% de velocidad cuerpo a cuerpo durante 3 s"
   },
   "jokerFinalEmber": {
-    "name": "ÚLTIMA CHISPA",
-    "description": "Mientras tengas un 30% de HP o menos, tus golpes están electrificados"
+    "name": "ÚLTIMA BRASA",
+    "description": "Mientras tengas el 30% o menos de tu HP, tus golpes se electrifican"
   },
   "jokerFistFight": {
     "name": "PUÑO LIMPIO",
-    "description": "Tus golpes a puño limpio son más potentes"
+    "description": "Tus golpes a puño limpio infligen +20 de daño"
   },
   "jokerFistRage": {
     "name": "FURIA DE PUÑOS",
-    "description": "Recibir daño en tus HP genera carga y otorga un +30% de velocidad de ataque durante 2 s"
+    "description": "Recibir daño al HP genera carga y otorga un +30% de velocidad de ataque durante 2 s"
   },
   "jokerFistRoDah": {
     "name": "PUÑO RO DAH",
@@ -457,7 +465,7 @@
   },
   "jokerFocusShot": {
     "name": "TIRO ENFOCADO",
-    "description": "Cada golpe en un punto débil reduce el tiempo de recuperación de tus hechizos por 2 s."
+    "description": "Cada golpe en un punto débil reduce el tiempo de recuperación de tus hechizos por 2 s"
   },
   "jokerFocusedFeet": {
     "name": "TIRO RÁPIDO",
@@ -469,7 +477,7 @@
   },
   "jokerFreezeOver": {
     "name": "ÚLTIMO BALUARTE",
-    "description": "Cuando tu HP baje al 25%, obtienes +50 de escudo (tiempo de recarga: 60 segundos)."
+    "description": "Cuando tu HP baje al 25%, obtienes +50 de escudo (tiempo de recarga: 60 segundos)"
   },
   "jokerFrenzySpin": {
     "name": "GIRO FRENÉTICO",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "DAME",
-    "description": "Te curas 0.75 de HP por segundo durante 20 s. tras recibir un golpe"
+    "description": "Te curas 0.75 de HP por segundo durante 20 s tras perder HP"
   },
   "jokerHoarder": {
     "name": "ACUMULADOR",
-    "description": "+15% de probabilidad de que, al recoger un Comodín, aparezca otro al azar"
+    "description": "+20% de probabilidad de que recoger un Comodín haga aparecer otro al azar"
   },
   "jokerHomingBurst": {
     "name": "RÁFAGA TELEDIRIGIDA",
@@ -569,7 +577,7 @@
   },
   "jokerLazy": {
     "name": "PEREZOSO",
-    "description": "No se pueden recoger municiones. Gana un 10% de munición máxima cada 12 s."
+    "description": "No se pueden recoger municiones. Gana un 10% de munición máxima cada 12 s"
   },
   "jokerLifePact": {
     "name": "PACTO DE VIDA",
@@ -586,6 +594,10 @@
   "jokerLowGravity": {
     "name": "GRAVEDAD LUNAR",
     "description": "-25% de gravedad"
+  },
+  "jokerLuckySeven": {
+    "name": "SIETE DE LA SUERTE",
+    "description": "+7% de Suerte"
   },
   "jokerLuckyStrike": {
     "name": "TIRO DE SUERTE",
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "AMISTAD MÁGICA",
-    "description": "Recuperas 0.5 de HP por segundo de forma pasiva cuando estás cerca de tus aliados"
+    "description": "Recuperas 0.5 HP por segundo de forma pasiva mientras estás cerca de aliados"
   },
   "jokerMagicReload": {
     "name": "RECARGA MÁGICA",
@@ -633,7 +645,7 @@
   },
   "jokerPanicAttack": {
     "name": "ATAQUE DE PÁNICO",
-    "description": "Al recibir daño de HP, ganas +20% de daño durante 3 segundos."
+    "description": "Al recibir daño de HP, ganas +20% de daño durante 3 segundos"
   },
   "jokerPartyShot": {
     "name": "TIRO FESTIVO",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "IRA",
     "description": "Cuando llegues al 25% de HP, lanzas una onda que quema a los enemigos cercanos (tiempo de recarga: 60 s)"
+  },
+  "jokerRaisedStakes": {
+    "name": "APUESTA AL ALZA",
+    "description": "Ganas hasta un +30% de Suerte a medida que tus HP bajan"
   },
   "jokerRampage": {
     "name": "MASACRE",
@@ -745,7 +761,7 @@
   },
   "jokerSoulEater": {
     "name": "DEVORADOR DE ALMAS",
-    "description": "Recolectar un alma te otorga un 20% de daño y de velocidad de recarga durante 5 s."
+    "description": "Recolectar un alma te otorga un 20% de daño y de velocidad de recarga durante 5 s"
   },
   "jokerSoulReaper": {
     "name": "SEGADOR DE ALMAS",
@@ -797,7 +813,7 @@
   },
   "jokerToolBox": {
     "name": "CAJA DE HERRAMIENTAS",
-    "description": "La recolección de equipo auxiliar está desactivada. Tu equipo auxiliar se recarga automáticamente después de 90 s."
+    "description": "La recolección de equipo auxiliar está desactivada. Tu equipo auxiliar se recarga automáticamente después de 90 s"
   },
   "jokerTrailPack": {
     "name": "JETPACK DE ESTELA",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "Robo de vida"
   },
+  "jokerUpgradeLuck": {
+    "name": "Suerte"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "Velocidad de recarga"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPIRO",
-    "description": "El arma gana un +4% de robo de vida"
+    "description": "El arma gana un +3% de robo de vida"
   },
   "jokerWeakLink": {
     "name": "ESLABÓN DÉBIL",

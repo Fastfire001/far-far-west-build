@@ -36,8 +36,8 @@
     "description": "Savunma - Düşmanları dondurur ve kalkanını güçlendirir"
   },
   "itemJetpack": {
-    "name": "Jetpack",
-    "description": "İstediğin yere uç ve düşmanlarının üstüne çakıl.\nHer çıkışın bir inişi vardır, tercihen birinin tepesine."
+    "name": "Sırt Roketi",
+    "description": "İstediğin yere uç ve düşmanlarının tepesine çakıl.\nYukarı çıkan her şey elbet aşağı inecektir... Tercihen birinin üstüne inse daha iyi tabii."
   },
   "itemKnuckles": {
     "name": "Muşta",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "YERÇEKMEZ",
-    "description": "Bir düşman öldüğünde yerçekimsiz bir alan oluşturma şansı +%2"
+    "description": "Bir düşman öldüğünde yerçekimsiz bir alan oluşturma şansı +%5"
   },
   "jokerApprentice": {
     "name": "ÇIRAK",
@@ -319,6 +319,10 @@
     "name": "VARYEMEZ",
     "description": "Serüven envanterindeki her 15 altın için +1 SP elde edersin, bu artış en fazla +20 SP olabilir"
   },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Rastgele tetikleyicilerin daha olumlu sonuçlanması için fazladan bir kez daha zar atılır"
+  },
   "jokerChickshot": {
     "name": "GIT GIT GIDAK",
     "description": "Saldırılarının tavuk sesi çıkarma şansı +%50. Gereksiz mi gereksiz bir özellik!"
@@ -352,8 +356,8 @@
     "description": "Hasar +%7"
   },
   "jokerCrashPack": {
-    "name": "ÇAKILAN JET",
-    "description": "Yakıt cephanesi iki katına çıkar ama uçuş süresi yarıya iner"
+    "name": "ÇARPIŞMA ROKETİ",
+    "description": "Yakıt cephanesi iki katına çıkar fakat uçuş süresi yarıya iner"
   },
   "jokerDeadlyStrong": {
     "name": "ÖLÜM TEHLİKESİ",
@@ -415,6 +419,10 @@
     "name": "PATLAYICI VURUŞLAR (Buz)",
     "description": "İsabetli vuruşların patlamaya neden olma şansı +%5 (Buz)"
   },
+  "jokerExtraChance": {
+    "name": "FAZLADAN FIRSAT",
+    "description": "Joker toplarken ve Gezgin Tüccar ile konuşurken %20 ihtimalle fazladan 1 seçeneğin daha olur"
+  },
   "jokerExtraDash": {
     "name": "EKSTRA ATILMA",
     "description": "+1 İleri Atılma"
@@ -440,12 +448,12 @@
     "description": "SP hasarı aldıktan sonra 3 saniye boyunca yakın dövüş hızın %20 artar"
   },
   "jokerFinalEmber": {
-    "name": "SON KIVILCIM",
-    "description": "SP'n %30 veya daha altındayken vuruşların elektrik yüklü olur"
+    "name": "SON KOR",
+    "description": "SP %30 veya daha altındayken verdiğin hasarlar elektrikli olur"
   },
   "jokerFistFight": {
     "name": "DEMİR YUMRUK",
-    "description": "Yumrukların artık daha güçlü olur"
+    "description": "Yumrukların +20 hasar verir"
   },
   "jokerFistRage": {
     "name": "ÖFKELİ YUMRUK",
@@ -453,7 +461,7 @@
   },
   "jokerFistRoDah": {
     "name": "YUM RO DAH",
-    "description": "Yüklü saldırın seni geriye doğru fırlatır ve düşmanlara Buz etkisi uygular"
+    "description": "Yüklü saldırı seni geriye doğru fırlatır ve düşmanlara Buz etkisi uygular"
   },
   "jokerFocusShot": {
     "name": "ODAK VURUŞU",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "VUR BANA",
-    "description": "Darbe aldıktan sonraki 20 sn. boyunca saniyede 0,75 SP iyileşirsin"
+    "description": "SP kaybettikten sonraki 20 sn. boyunca saniyede 0,75 SP iyileşirsin"
   },
   "jokerHoarder": {
     "name": "İSTİFÇİ",
-    "description": "Bir Joker topladığında +%15 şansla rastgele bir tane daha ortaya çıkar"
+    "description": "Bir Joker aldığında +%20 ihtimalle rastgele bir tane daha ortaya çıkar"
   },
   "jokerHomingBurst": {
     "name": "GÜDÜMLÜ SERİ",
@@ -544,8 +552,8 @@
     "description": "Zıplama yüksekliği +%20"
   },
   "jokerHoverPack": {
-    "name": "SÜZÜLEN JET",
-    "description": "Pike dalışın yerini, yakıt harcayan ve seni ana silahına geçiren bir süzülme itkisi alır"
+    "name": "SÜZÜLME ROKETİ",
+    "description": "Dalış bombası, yakıt tüketen ve ana silaha geçiş yapan bir süzülme takviyesi ile değiştirilir"
   },
   "jokerJokheal": {
     "name": "MEDİKART",
@@ -587,6 +595,10 @@
     "name": "AYDA YÜRÜME",
     "description": "Yerçekimi -%25"
   },
+  "jokerLuckySeven": {
+    "name": "ŞANSLI YEDİLİ",
+    "description": "+%7 Şans"
+  },
   "jokerLuckyStrike": {
     "name": "ŞANSLI VURUŞ",
     "description": "Vuruş başına iki kat hasar verme şansı +%10"
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "SİHİRLİ DOSTLUK",
-    "description": "Müttefiklerinin yanındayken pasif olarak saniyede 0,5 SP kazanırsın"
+    "description": "Müttefiklerin yanındayken pasif olarak saniyede 0,5 SP kazanırsın"
   },
   "jokerMagicReload": {
     "name": "SİHİRLİ DOLUM",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "ÖFKE",
     "description": "%25 SP'ye ulaştığında yakındaki düşmanları yakan bir ateş dalgası yayılır (Bekleme süresi: 60 sn)"
+  },
+  "jokerRaisedStakes": {
+    "name": "ÇITAYI YÜKSELT",
+    "description": "SP'n azaldıkça +%30'a kadar birikebilen Şans elde edersin"
   },
   "jokerRampage": {
     "name": "SERİ KATİL",
@@ -797,11 +813,11 @@
   },
   "jokerToolBox": {
     "name": "ALET KUTUSU",
-    "description": "Destek toplama devre dışı bırakıldı. Destek ekipmanı kullanıldıktan 90 sn. sonra yenilenir."
+    "description": "Destek toplama devre dışı bırakıldı. Destek ekipmanı kullanıldıktan 90 sn. sonra yenilenir"
   },
   "jokerTrailPack": {
-    "name": "İZ BIRAKAN JET",
-    "description": "Jetpack'inin bıraktığı iz, yerde element birikintileri oluşturur"
+    "name": "İZ ROKETİ",
+    "description": "Sırt Roketinin ardında bıraktığı iz, element birikintileri oluşturur"
   },
   "jokerTweakDealer": {
     "name": "JOKER JONGLÖRÜ",
@@ -854,7 +870,7 @@
     "name": "Uçuş Süresi"
   },
   "jokerUpgradeJetpackForce": {
-    "name": "Yükselme Gücü"
+    "name": "Yükseltme Kuvveti"
   },
   "jokerUpgradeJetpackFuel": {
     "name": "Yakıt Cephanesi"
@@ -864,6 +880,9 @@
   },
   "jokerUpgradeLifesteal": {
     "name": "Can Çalma"
+  },
+  "jokerUpgradeLuck": {
+    "name": "Şans"
   },
   "jokerUpgradeReloadSpeed": {
     "name": "Cephane Dolum Hızı"
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPİR",
-    "description": "Silahın can çalma etkisi +%4"
+    "description": "Silahın can çalma etkisi +%3"
   },
   "jokerWeakLink": {
     "name": "ZAYIF HALKA",
@@ -893,7 +912,7 @@
   },
   "jokerWellFed": {
     "name": "KARNI TOK, SIRTI PEK",
-    "description": "+7 SP"
+    "description": "SP +7"
   },
   "jokerWestWizard": {
     "name": "BATI BÜYÜCÜSÜ",

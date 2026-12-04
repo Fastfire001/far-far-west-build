@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "Mochila a Jato",
-    "description": "Voe para onde quiser e despenque sobre seus inimigos.\nTudo que sobe tem que descer, de preferência em cima de alguém."
+    "description": "Voe para qualquer lugar e desça em cima dos seus inimigos.\nTudo que sobe tem que descer, de preferência em cima de alguém."
   },
   "itemKnuckles": {
     "name": "Soqueiras",
@@ -124,7 +124,7 @@
     "description": "Pula instantaneamente para escapar de seus inimigos."
   },
   "itemSpellElecSwap": {
-    "name": "Teletransporte",
+    "name": "Troca",
     "description": "Troca de posição com um inimigo, explodindo em ambos os locais."
   },
   "itemSpellElecThunderstrike": {
@@ -225,15 +225,15 @@
   },
   "jokerAmmoSupply": {
     "name": "SUPRIMENTO DE MUNIÇÃO",
-    "description": "+5% de chance de os inimigos deixarem cair uma caixa de munição ao morrer"
+    "description": "+5% de chance de os inimigos deixarem cair uma caixa de munição ao morrer."
   },
   "jokerAntiGravityFalls": {
     "name": "ANTIGRAVITACIONAL",
-    "description": "+2% de chance de gerar uma área antigravitacional quando um inimigo morre"
+    "description": "+5% de chance de gerar uma área antigravitacional quando um inimigo morre."
   },
   "jokerApprentice": {
     "name": "APRENDIZ",
-    "description": "-10% de tempo de recarga de feitiço"
+    "description": "-10% de tempo de recarga de feitiço."
   },
   "jokerAvalanche": {
     "name": "AVALANCHE",
@@ -245,15 +245,15 @@
   },
   "jokerBattleMage": {
     "name": "MAGO DE BATALHA",
-    "description": "Abater um inimigo reduz em 0,5% os tempos de recarga em andamento de todos os feitiços"
+    "description": "Abater um inimigo reduz em 0,5% os tempos de recarga em andamento de todos os feitiços."
   },
   "jokerBellShot": {
     "name": "SOAR O GONGO",
-    "description": "+5% de chance de tiros em pontos fracos invocarem um sino fantasma curativo"
+    "description": "+5% de chance de tiros em pontos fracos invocarem um sino fantasma curativo."
   },
   "jokerBerserker": {
     "name": "SEM CONTROLE",
-    "description": "Ganhe até +50% de dano corpo a corpo conforme o seu PV diminui"
+    "description": "Ganhe até +50% de dano corpo a corpo conforme o seu PV diminui."
   },
   "jokerBloodLust": {
     "name": "SEDE DE SANGUE",
@@ -261,7 +261,7 @@
   },
   "jokerBouncingBall": {
     "name": "BOLA DE RICOCHETE",
-    "description": "+15% de dano no ar"
+    "description": "+15% de dano no ar."
   },
   "jokerBracing": {
     "name": "REFORÇO",
@@ -281,7 +281,7 @@
   },
   "jokerCarePackage": {
     "name": "KIT MÉDICO",
-    "description": "+1 Munição de Utilidade"
+    "description": "+1 Munição de Utilidade."
   },
   "jokerCastAway": {
     "name": "NÁUFRAGO",
@@ -289,7 +289,7 @@
   },
   "jokerCdrAcid": {
     "name": "MAESTRIA EM ÁCIDOS",
-    "description": "-10% de tempo de recarga de Ácido por feitiço de Ácido equipado"
+    "description": "-10% de tempo de recarga de Ácido por feitiço de Ácido equipado."
   },
   "jokerCdrCactus": {
     "name": "MAESTRIA EM CACTO",
@@ -317,7 +317,11 @@
   },
   "jokerCheapSkate": {
     "name": "PÃO-DURO",
-    "description": "Ganha +1 de PV para cada 15 de Ouro em seu inventário de missão, até +20 de PV"
+    "description": "Ganha +1 de PV para cada 15 de Ouro em seu inventário de missão, até +20 de PV."
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Seus gatilhos aleatórios são girados mais uma vez para garantir um resultado favorável."
   },
   "jokerChickshot": {
     "name": "GALINHADA",
@@ -352,12 +356,12 @@
     "description": "+7% de dano."
   },
   "jokerCrashPack": {
-    "name": "MOCHILA DE IMPACTO",
-    "description": "Dobro de munição de combustível, mas metade da duração do voo"
+    "name": "MOCHILÃO",
+    "description": "O dobro de combustível, mas metade da duração do voo."
   },
   "jokerDeadlyStrong": {
     "name": "DURO DE MATAR",
-    "description": "Você se move mais rápido e causa mais dano como um fantasma morto"
+    "description": "Você se move mais rápido e causa mais dano como um fantasma morto."
   },
   "jokerDeathsDance": {
     "name": "DANÇA DA MORTE",
@@ -369,7 +373,7 @@
   },
   "jokerDisgrace": {
     "name": "DESGRAÇA",
-    "description": "Ganha +30% de velocidade de movimento. Seu cavalo não quer ficar com você"
+    "description": "Ganha +30% de velocidade de movimento. Seu cavalo não quer ficar com você."
   },
   "jokerDoubleDown": {
     "name": "APOSTA DUPLA",
@@ -385,15 +389,15 @@
   },
   "jokerEatAPunch": {
     "name": "TOMA ESSA",
-    "description": "Abates corpo a corpo curam você em 2 PV"
+    "description": "Abates corpo a corpo curam você em 2 PV."
   },
   "jokerEcoTrick": {
     "name": "TRUQUE ECONÔMICO",
-    "description": "A recarga não mais desperdiça munição"
+    "description": "A recarga não mais desperdiça munição."
   },
   "jokerElementalSpin": {
     "name": "GIRO ELEMENTAL",
-    "description": "A minigun tem 30% de chance de disparar uma bala elemental aleatória em vez de uma normal"
+    "description": "A minigun tem 30% de chance de disparar uma bala elemental aleatória em vez de uma normal."
   },
   "jokerExecute": {
     "name": "EXECUTAR",
@@ -415,13 +419,17 @@
     "name": "ACERTOS EXPLOSIVOS (Gelo)",
     "description": "+5% de chance de seus acertos causarem uma explosão (Gelo)."
   },
+  "jokerExtraChance": {
+    "name": "CHANCE EXTRA",
+    "description": "Há 20% de chance de que Curingas e a Vendedora Ambulante ofereçam +1 opção."
+  },
   "jokerExtraDash": {
     "name": "AVANÇO EXTRA",
-    "description": "+1 Avanço"
+    "description": "+1 Avanço."
   },
   "jokerExtraJump": {
     "name": "SALTO EXTRA",
-    "description": "+1 Pulo"
+    "description": "+1 Pulo."
   },
   "jokerFanningAce": {
     "name": "ÁS EM LEQUE",
@@ -433,19 +441,19 @@
   },
   "jokerFastHands": {
     "name": "MÃOS RÁPIDAS",
-    "description": "+20% de velocidade de recarga"
+    "description": "+20% de velocidade de recarga."
   },
   "jokerFightOrFlight": {
     "name": "LUTAR OU VOAR",
     "description": "Ao sofrer dano de PV, ganhe +20% de velocidade corpo a corpo por 3s."
   },
   "jokerFinalEmber": {
-    "name": "ÚLTIMA FAÍSCA",
-    "description": "Com 30% de PV ou menos, seus acertos ficam eletrificados"
+    "name": "ÚLTIMA BRASA",
+    "description": "Enquanto estiver com 30% de PV ou menos, seus golpes ficam eletrificados."
   },
   "jokerFistFight": {
     "name": "BRIGA DE SOCOS",
-    "description": "Seus acertos sem armas são mais fortes."
+    "description": "Seus acertos sem armas causam +20 de dano."
   },
   "jokerFistRage": {
     "name": "FÚRIA DE SOCOS",
@@ -453,7 +461,7 @@
   },
   "jokerFistRoDah": {
     "name": "FUS RO PANCA-DAH",
-    "description": "O ataque carregado empurra você para trás e aplica Gelo aos inimigos"
+    "description": "O ataque carregado te joga para trás e aplica o efeito \"Gelo\" nos inimigos."
   },
   "jokerFocusShot": {
     "name": "TIRO FOCADO",
@@ -473,7 +481,7 @@
   },
   "jokerFrenzySpin": {
     "name": "GIRO FRENÉTICO",
-    "description": "Enquanto seu contador de abates estiver acima de 10, a minigun dispara duas vezes mais rápido"
+    "description": "Enquanto seu contador de abates estiver acima de 10, a minigun dispara duas vezes mais rápido."
   },
   "jokerFrostBite": {
     "name": "QUEIMADURA DE GELO",
@@ -481,19 +489,19 @@
   },
   "jokerGiant": {
     "name": "GIGANTE",
-    "description": "Você fica grande. Você ganha vida, dano de arma e redução do tempo de recarga de feitiço"
+    "description": "Você fica grande. Você ganha vida, dano de arma e redução do tempo de recarga de feitiço."
   },
   "jokerGlassCannon": {
     "name": "CANHÃO DE VIDRO",
-    "description": "+40% de dano de arma e dano corpo a corpo, mas -25% de PV"
+    "description": "+40% de dano de arma e dano corpo a corpo, mas -25% de PV."
   },
   "jokerGoldProspector": {
     "name": "GARIMPEIRO DE OURO",
-    "description": "Aumenta em 20% o ouro adquirido ao final de uma missão"
+    "description": "Aumenta em 20% o ouro adquirido ao final de uma missão."
   },
   "jokerGoldTooth": {
     "name": "DENTE DE OURO",
-    "description": "+10% de chance de inimigos deixarem cair 1 pepita de ouro ao morrer"
+    "description": "+10% de chance de inimigos deixarem cair 1 pepita de ouro ao morrer."
   },
   "jokerGoliath": {
     "name": "GOLIAS",
@@ -517,7 +525,7 @@
   },
   "jokerHeavyDrinker": {
     "name": "BEBERRÃO PESADO",
-    "description": "Os frascos de cura são 25% mais eficazes em você"
+    "description": "Os frascos de cura são 25% mais eficazes em você."
   },
   "jokerHeavyWeapon": {
     "name": "ARMA PESADA",
@@ -525,15 +533,15 @@
   },
   "jokerHelpingHand": {
     "name": "MÃO AMIGA",
-    "description": "Você pode reviver seus aliados duas vezes mais rápido"
+    "description": "Você pode reviver seus aliados duas vezes mais rápido."
   },
   "jokerHitMe": {
     "name": "ME BATA",
-    "description": "Cura 0,75 de PV por segundo durante 20s após você ser atingido."
+    "description": "Cura 0,75 de PV por segundo durante 20s após você perder PV."
   },
   "jokerHoarder": {
     "name": "ACUMULADOR",
-    "description": "+15% de chance que, ao coletar um Curinga, outro aleatório apareça"
+    "description": "+20% de chance que, ao coletar um Curinga, outro aleatório apareça."
   },
   "jokerHomingBurst": {
     "name": "RAJADA TELEGUIADA",
@@ -544,12 +552,12 @@
     "description": "+20% de altura de salto."
   },
   "jokerHoverPack": {
-    "name": "MOCHILA DE LEVITAÇÃO",
-    "description": "O Mergulho-Bomba é substituído por um impulso de levitação que consome combustível e alterna para a sua arma principal"
+    "name": "FLUTUADOR",
+    "description": "O Bombardeio é substituído por um reforço no voo que consome combustível e muda para a sua arma principal."
   },
   "jokerJokheal": {
     "name": "CARTÃO MÉDICO",
-    "description": "Pegar um curinga cura +35 de PV bônus"
+    "description": "Pegar um curinga cura +35 de PV bônus."
   },
   "jokerJumpStar": {
     "name": "SALTO ESTELAR",
@@ -557,7 +565,7 @@
   },
   "jokerKnuckleDown": {
     "name": "MÃO NA MASSA",
-    "description": "+10% de dano corpo a corpo"
+    "description": "+10% de dano corpo a corpo."
   },
   "jokerLastDance": {
     "name": "ÚLTIMA DANÇA",
@@ -573,7 +581,7 @@
   },
   "jokerLifePact": {
     "name": "PACTO DE VIDA",
-    "description": "Abates curam você em 2 PV, mas o PV máximo é reduzido em 30%"
+    "description": "Abates curam você em 2 PV, mas o PV máximo é reduzido em 30%."
   },
   "jokerLightWeight": {
     "name": "LEVEZA",
@@ -581,11 +589,15 @@
   },
   "jokerLingeringThrow": {
     "name": "ARREMESSO PERSISTENTE",
-    "description": "Dobra o tempo de permanência. Combina com a melhoria Tempo Prolongado"
+    "description": "Dobra o tempo de permanência. Combina com a melhoria Tempo Prolongado."
   },
   "jokerLowGravity": {
     "name": "GRAVIDADE LUNAR",
     "description": "-25% de gravidade."
+  },
+  "jokerLuckySeven": {
+    "name": "SETE DA SORTE",
+    "description": "+7% de Sorte."
   },
   "jokerLuckyStrike": {
     "name": "GOLPE DE SORTE",
@@ -597,7 +609,7 @@
   },
   "jokerLunge": {
     "name": "INVESTIDA",
-    "description": "+15% de alcance corpo a corpo e de tamanho da área de acerto"
+    "description": "+15% de alcance corpo a corpo e de tamanho da área de acerto."
   },
   "jokerMachineGun": {
     "name": "METRALHADORA",
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "AMIZADE MÁGICA",
-    "description": "Recupere passivamente 0,5 de PV por segundo quando estiver perto de aliados"
+    "description": "Recupera passivamente 0,5 de PV por segundo quando estiver perto de aliados."
   },
   "jokerMagicReload": {
     "name": "RECARGA MÁGICA",
@@ -671,6 +683,10 @@
     "name": "FÚRIA",
     "description": "Ao chegar em 25% de PV, libera uma onda que queima os inimigos próximos (tempo de recarga: 60 seg.)"
   },
+  "jokerRaisedStakes": {
+    "name": "APOSTAS ALTAS",
+    "description": "Ganhe até +30% de Sorte conforme o seu PV diminui."
+  },
   "jokerRampage": {
     "name": "FÚRIA",
     "description": "Ganha 5% de velocidade de recarga por abate durante 10s, até 100%."
@@ -681,11 +697,11 @@
   },
   "jokerReloadMastery": {
     "name": "MAESTRIA EM RECARGA",
-    "description": "A recarga de um pente vazio é 50% mais rápida"
+    "description": "A recarga de um pente vazio é 50% mais rápida."
   },
   "jokerRicochet": {
     "name": "RICOCHETE",
-    "description": "A bala disparada ricocheteia, com 30% de chance de atingir automaticamente um inimigo próximo"
+    "description": "A bala disparada ricocheteia, com 30% de chance de atingir automaticamente um inimigo próximo."
   },
   "jokerRiposte": {
     "name": "CONTRA-ATAQUE",
@@ -693,7 +709,7 @@
   },
   "jokerRunAndGun": {
     "name": "CORRE E ATIRA",
-    "description": "+30% de velocidade de movimento ao atirar"
+    "description": "+30% de velocidade de movimento ao atirar."
   },
   "jokerRunAndReload": {
     "name": "CORRE E RECARREGA",
@@ -705,7 +721,7 @@
   },
   "jokerScavengerStar": {
     "name": "ESTRELA COLETORA",
-    "description": "Ganhe +100% no alcance de coleta. Ganhe +30% de velocidade de movimento enquanto estiver segurando Estrelas de Xerife"
+    "description": "Ganhe +100% no alcance de coleta. Ganhe +30% de velocidade de movimento enquanto estiver segurando Estrelas de Xerife."
   },
   "jokerScoutsHonor": {
     "name": "HONRA DE ESCOTEIRO",
@@ -713,7 +729,7 @@
   },
   "jokerScrubBullet": {
     "name": "GOLPE LIMPADOR",
-    "description": "Sua arma principal retira elementos dos inimigos para causar 10 de dano instantaneamente"
+    "description": "Sua arma principal retira elementos dos inimigos para causar 10 de dano instantaneamente."
   },
   "jokerSecondWind": {
     "name": "NOVO FÔLEGO",
@@ -721,7 +737,7 @@
   },
   "jokerSharpShooter": {
     "name": "ATIRADOR AFIADO",
-    "description": "+20% de dano em pontos fracos"
+    "description": "+20% de dano em pontos fracos."
   },
   "jokerShineBright": {
     "name": "BRILHA, BRILHA",
@@ -729,7 +745,7 @@
   },
   "jokerShroomGrave": {
     "name": "TÚMULO COGUMELO",
-    "description": "+10% de chance de um cogumelo surgir quando um inimigo morre"
+    "description": "+10% de chance de um cogumelo surgir quando um inimigo morre."
   },
   "jokerSkyLash": {
     "name": "LAÇO CELESTE",
@@ -749,15 +765,15 @@
   },
   "jokerSoulReaper": {
     "name": "CEIFADOR DE ALMAS",
-    "description": "Aumenta em 20% as almas adquiridas ao final de uma missão"
+    "description": "Aumenta em 20% as almas adquiridas ao final de uma missão."
   },
   "jokerSoulSiphon": {
     "name": "SIFÃO DA ALMA",
-    "description": "Aumenta o alcance de coleta e cura +2 de PV ao coletar uma alma"
+    "description": "Aumenta o alcance de coleta e cura +2 de PV ao coletar uma alma."
   },
   "jokerSpareBullets": {
     "name": "BALAS RESERVA",
-    "description": "+10% da bolsa de munição"
+    "description": "+10% da bolsa de munição."
   },
   "jokerSpeedster": {
     "name": "CORREDOR",
@@ -765,7 +781,7 @@
   },
   "jokerSpeedyGunzales": {
     "name": "ARMANDO LIGEIRINHO",
-    "description": "+10% de velocidade de movimento"
+    "description": "+10% de velocidade de movimento."
   },
   "jokerSpellLash": {
     "name": "LAÇO ENCANTADO",
@@ -777,7 +793,7 @@
   },
   "jokerStackedLever": {
     "name": "GATILHO ACUMULADO",
-    "description": "Recarrega instantaneamente 2 balas da sua reserva de munição ao abater"
+    "description": "Recarrega instantaneamente 2 balas da sua reserva de munição ao abater."
   },
   "jokerStonks": {
     "name": "GANHOS",
@@ -785,7 +801,7 @@
   },
   "jokerSwampTrick": {
     "name": "TRUQUE DO PÂNTANO",
-    "description": "As explosões de recarga agora deixam poças no chão"
+    "description": "As explosões de recarga agora deixam poças no chão."
   },
   "jokerThickSkin": {
     "name": "PELE GROSSA",
@@ -800,8 +816,8 @@
     "description": "A coleta de utilitários está desativada. Seus utilitários são recarregados automaticamente após 90 seg."
   },
   "jokerTrailPack": {
-    "name": "MOCHILA DE RASTRO",
-    "description": "O rastro da sua mochila a jato deixa poças elementais"
+    "name": "MOCHILA DE TRILHA",
+    "description": "O rastro da sua mochila a jato deixa poças elementais."
   },
   "jokerTweakDealer": {
     "name": "FORNECEDOR DE CURINGAS",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "Roubo de Vida"
   },
+  "jokerUpgradeLuck": {
+    "name": "Sorte"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "Velocidade de Recarga"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPIRO",
-    "description": "A arma ganha +4% de roubo de vida."
+    "description": "A arma ganha +3% de roubo de vida."
   },
   "jokerWeakLink": {
     "name": "ELO FRACO",
@@ -893,7 +912,7 @@
   },
   "jokerWellFed": {
     "name": "BEM ALIMENTADO",
-    "description": "+7 de PV"
+    "description": "+7 de PV."
   },
   "jokerWestWizard": {
     "name": "MAGO DO OESTE",
