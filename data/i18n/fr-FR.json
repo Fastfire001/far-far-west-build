@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "ANTIGRAVITÉ",
-    "description": "+2 % de chances d'invoquer une zone d'antigravité quand un ennemi meurt"
+    "description": "+5 % de chances d'invoquer une zone d'antigravité quand un ennemi meurt"
   },
   "jokerApprentice": {
     "name": "APPRENTI",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "GROS RADIN",
     "description": "Gagnez +1 PV tous les 15 or dans votre inventaire de mission, jusqu'à +20 PV"
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Vos déclenchements aléatoires sont relancés une fois de plus pour obtenir un résultat favorable"
   },
   "jokerChickshot": {
     "name": "TIR DE POULET",
@@ -415,6 +419,10 @@
     "name": "COUPS EXPLOSIFS (Givre)",
     "description": "+5 % de chances que vos coups provoquent une explosion (Givre)"
   },
+  "jokerExtraChance": {
+    "name": "CHANCE BONUS",
+    "description": "20 % de chances que les jokers à ramasser et la Marchande itinérante proposent +1 option"
+  },
   "jokerExtraDash": {
     "name": "RUÉE BONUS",
     "description": "+1 ruée"
@@ -445,7 +453,7 @@
   },
   "jokerFistFight": {
     "name": "POING-BOUCHE",
-    "description": "Vos coups de poing sont plus puissants"
+    "description": "Vos coups de poing infligent +20 dégâts"
   },
   "jokerFistRage": {
     "name": "POING ENRAGÉ",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "FRAPPE-MOI",
-    "description": "Subir des dégâts vous soigne de 0,75 PV par seconde pendant 20 sec."
+    "description": "Perdre des PV vous soigne de 0,75 PV par seconde pendant 20 sec."
   },
   "jokerHoarder": {
     "name": "ASPIRALOOT",
-    "description": "+15 % de chances que ramasser un joker fasse apparaître un autre joker aléatoire"
+    "description": "+20 % de chances que ramasser un joker fasse apparaître un autre joker aléatoire"
   },
   "jokerHomingBurst": {
     "name": "RAFALE CHERCHEUSE",
@@ -586,6 +594,10 @@
   "jokerLowGravity": {
     "name": "GRAVITÉ LUNAIRE",
     "description": "-25 % de gravité"
+  },
+  "jokerLuckySeven": {
+    "name": "SEPT PORTE-BONHEUR",
+    "description": "+7 % de Chance"
   },
   "jokerLuckyStrike": {
     "name": "COUP DE BOL",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "RAGEUX",
     "description": "En atteignant 25 % PV, libérez une onde qui brûle les ennemis proches (recharge : 60 s)"
+  },
+  "jokerRaisedStakes": {
+    "name": "SURENCHÈRE",
+    "description": "Gagnez jusqu'à +30 % de Chance à mesure que vos PV diminuent"
   },
   "jokerRampage": {
     "name": "CARNAGE",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "Vol de vie"
   },
+  "jokerUpgradeLuck": {
+    "name": "Chance"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "Vitesse de rechargement"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPIRE",
-    "description": "L'arme gagne +4 % de vol de vie"
+    "description": "L'arme gagne +3 % de vol de vie"
   },
   "jokerWeakLink": {
     "name": "MAILLON FAIBLE",

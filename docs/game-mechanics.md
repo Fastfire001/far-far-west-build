@@ -188,7 +188,12 @@ but not their order: the row header gives their count, and the values must be ch
 extraction. In 0.3.0.11, `isEnabled` moved to the front and `isAffectedByLuck` (bool, false everywhere) was added at
 the end: with the new field first instead, the table still decoded to its end but every joker came out disabled. The
 same update added work-in-progress Luck rows (`jokerUpgradeLuck`, `jokerLuckySeven`…, disabled), some with a literal
-text (FText history 0) instead of a string table entry.
+text (FText history 0) instead of a string table entry. In 0.4.0.0, `S_PlayerJokers` got a last field, `tags` (an
+array of `/Game/Interfaces/S_Tag`: text, icon, color, the tags shown when hovering a joker: Luck, max stack…, decoded
+but not used), and the `associatedItemBlueprint` of `S_PlayerItems` became a soft reference (`FSoftObjectPath`:
+package and asset names, then a sub-path string) instead of an index in the import map. The field order of a struct
+used by a field (`S_Tag`) is read the same way, with the extractor's `names:` and `imports:` modes on the struct's
+asset.
 
 **Icons.** A joker's or an upgrade's row names its texture (field `icon`, an index in the import map of
 `DT_PlayerJokers`, which the extractor's `imports:` mode resolves). An item's row names its Blueprint
@@ -245,6 +250,9 @@ Others:
   for the prestiges needed). License not stated: used to cross-check, its data is not copied into `data/`.
 - [Fear Fear West patch notes (0.3.0.0)](https://farfarwest.notion.site/fearfearwest2026): Jetpack, balance changes
   (rarities, slot costs, compatible jokers), used to check the extracted data.
+- [Merry Fishmas patch notes (0.4.0.0)](https://farfarwest.notion.site/farfarwestmerryfishmas2026): Luck (hero
+  upgrade and jokers), loadouts, upgrade slots bought with gold instead of earned by levels, balance changes, used to
+  check the extracted data.
 - [Steam discussion on prestige](https://steamcommunity.com/app/3124540/discussions/0/571540300205508222/):
   "at least 5 prestiges" to unlock everything.
 - [Neonsect, Prestige explained](https://neonsect.com/far-far-west/far-far-west-prestige-explained/): prestige up

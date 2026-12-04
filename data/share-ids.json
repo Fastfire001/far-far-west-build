@@ -208,7 +208,11 @@
     "jokerVampire",
     "jokerWeakLink",
     "jokerWellFed",
-    "jokerWestWizard"
+    "jokerWestWizard",
+    "jokerCheatEngine",
+    "jokerExtraChance",
+    "jokerLuckySeven",
+    "jokerRaisedStakes"
   ],
   "upgrades": [
     "jokerUpgradeAccuracy",
@@ -234,6 +238,7 @@
     "jokerUpgradeSpellCooldownReduction",
     "jokerUpgradeTotalAmmoBag",
     "jokerUpgradeTotalAmmoBagC",
-    "jokerUpgradeWeaponMeleeRange"
+    "jokerUpgradeWeaponMeleeRange",
+    "jokerUpgradeLuck"
   ]
 }

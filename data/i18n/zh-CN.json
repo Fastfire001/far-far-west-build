@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "喷气背包",
-    "description": "随处飞行，从天而降砸向敌人。\n飞得越高，摔得越重，最好砸在别人头上。"
+    "description": "随处飞行，从天而降砸向敌人。\n有升起就有坠落，最好砸在别人身上。"
   },
   "itemKnuckles": {
     "name": "指虎",
@@ -213,7 +213,7 @@
   },
   "itemWinchester": {
     "name": "杠杆步枪",
-    "description": "利落的杠杆击发、极致精准、装填可靠耐用。\n曾用来在集市赢走病弱的金鱼，现在用来决胜枪战"
+    "description": "利落的杠杆击发、极致精准、装填可靠耐用。\n曾用来在集市赢走病弱的金鱼，现在用来决胜枪战。"
   },
   "jokerAimingBurst": {
     "name": "瞄准爆发",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "反重力坠落",
-    "description": "敌人死亡时生成反重力区域的几率 +2%"
+    "description": "敌人死亡时生成反重力区域的几率 +5%"
   },
   "jokerApprentice": {
     "name": "学徒",
@@ -285,7 +285,7 @@
   },
   "jokerCastAway": {
     "name": "法术连发",
-    "description": "施放法术后，其余所有法术的冷却时间缩减 3 秒，最低不低于 4 秒。"
+    "description": "施放法术后，其余所有法术的冷却时间缩减 3 秒，最低不低于 4 秒"
   },
   "jokerCdrAcid": {
     "name": "酸蚀精通",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "吝啬鬼",
     "description": "任务库存中每有 15 枚金币，生命值 +1，最多 +20"
+  },
+  "jokerCheatEngine": {
+    "name": "作弊引擎",
+    "description": "你的随机触发效果会额外判定一次，并取更有利的结果"
   },
   "jokerChickshot": {
     "name": "鸡叫射击",
@@ -415,6 +419,10 @@
     "name": "爆炸命中 (冰霜)",
     "description": "命中引发爆炸 (冰霜) 的几率 +5%"
   },
+  "jokerExtraChance": {
+    "name": "额外机会",
+    "description": "拾取奇术卡和找到流浪商人都有 20% 几率多提供 1 个选项"
+  },
   "jokerExtraDash": {
     "name": "额外冲刺",
     "description": "冲刺次数 +1"
@@ -440,12 +448,12 @@
     "description": "生命值受到伤害时，近战攻击速度 +20%，持续 3 秒"
   },
   "jokerFinalEmber": {
-    "name": "最后电火花",
-    "description": "生命值处于 30% 或以下时，你的攻击附带电击"
+    "name": "最后余烬",
+    "description": "当生命值低于或等于 30% 时，攻击附带电击效果"
   },
   "jokerFistFight": {
     "name": "拳来拳往",
-    "description": "徒手攻击威力提高"
+    "description": "徒手攻击伤害 +20"
   },
   "jokerFistRage": {
     "name": "狂怒之拳",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "打我呀",
-    "description": "被击中后，每秒回复 0.75 点生命值，持续 20 秒"
+    "description": "生命值受到伤害后，每秒回复 0.75 点生命值，持续 20 秒"
   },
   "jokerHoarder": {
     "name": "囤积者",
-    "description": "收集奇术卡时有 +15% 几率随机出现另一张奇术卡"
+    "description": "收集奇术卡时有 +20% 几率随机出现另一张奇术卡"
   },
   "jokerHomingBurst": {
     "name": "追踪爆发",
@@ -587,6 +595,10 @@
     "name": "月球重力",
     "description": "重力 -25%"
   },
+  "jokerLuckySeven": {
+    "name": "幸运七",
+    "description": "幸运值 +7%"
+  },
   "jokerLuckyStrike": {
     "name": "幸运一击",
     "description": "每次命中造成双倍伤害的几率 +10%"
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "魔法友谊",
-    "description": "在盟友附近时每秒被动回复 0.5 点生命值"
+    "description": "在队友附近时每秒被动回复 0.5 点生命值"
   },
   "jokerMagicReload": {
     "name": "魔法换弹",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "狂怒波动",
     "description": "生命值降至 25% 时，释放火焰冲击波灼烧附近敌人 (冷却时间：60 秒)"
+  },
+  "jokerRaisedStakes": {
+    "name": "加大赌注",
+    "description": "生命值越低，幸运值最高提升 30%"
   },
   "jokerRampage": {
     "name": "狂暴",
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "生命偷取"
   },
+  "jokerUpgradeLuck": {
+    "name": "幸运值"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "换弹速度"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "吸血猎手",
-    "description": "该武器的生命偷取 +4%"
+    "description": "该武器的生命偷取 +3%"
   },
   "jokerWeakLink": {
     "name": "薄弱环节",

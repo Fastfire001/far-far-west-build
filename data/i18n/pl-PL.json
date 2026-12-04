@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "Plecak odrzutowy",
-    "description": "Lataj, gdzie dusza zapragnie, i z hukiem spadaj na wrogów.\nKto wysoko lata, ten nisko upada, najlepiej komuś na głowę."
+    "description": "Leć, gdzie chcesz i atakuj wrogów z góry.\nCo w górę leci, to musi spaść – najlepiej na kogoś."
   },
   "itemKnuckles": {
     "name": "Kastet",
@@ -221,7 +221,7 @@
   },
   "jokerAllMighty": {
     "name": "WSZECHMOCNY",
-    "description": "Zyskujesz +1% obrażeń za każdy 1 punkt tarczy, aż do 80%."
+    "description": "Zyskujesz +1% obrażeń za każdy 1 punkt tarczy, aż do 80%"
   },
   "jokerAmmoSupply": {
     "name": "ZAPAS AMUNICJI",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "WODOGRZMOTY DUŻE",
-    "description": "+2% szans na utworzenie obszaru antygrawitacyjnego po śmierci wroga"
+    "description": "+5% szans na utworzenie obszaru antygrawitacyjnego po śmierci wroga"
   },
   "jokerApprentice": {
     "name": "UCZEŃ",
@@ -237,15 +237,15 @@
   },
   "jokerAvalanche": {
     "name": "LAWINA",
-    "description": "+15% obrażeń, gdy masz tarczę."
+    "description": "+15% obrażeń, gdy masz tarczę"
   },
   "jokerBardbarian": {
     "name": "BARDBARZYŃCA",
-    "description": "Przytrzymaj dłużej uderzenie z góry, aby wyprowadzić potężniejszy cios."
+    "description": "Przytrzymaj dłużej uderzenie z góry, aby wyprowadzić potężniejszy cios"
   },
   "jokerBattleMage": {
     "name": "MAG BITEWNY",
-    "description": "Zabicie wroga skraca czas odnowienia wszystkich zaklęć o 0,5%."
+    "description": "Zabicie wroga skraca czas odnowienia wszystkich zaklęć o 0,5%"
   },
   "jokerBellShot": {
     "name": "STRZAŁ W DZWON",
@@ -257,7 +257,7 @@
   },
   "jokerBloodLust": {
     "name": "ŻĄDZA KRWI",
-    "description": "Zabójstwa w walce wręcz dają kumulujące się +5% do szybkości walki wręcz na 5 sek., aż do +50%."
+    "description": "Zabójstwa w walce wręcz dają kumulujące się +5% do szybkości walki wręcz na 5 sek., aż do +50%"
   },
   "jokerBouncingBall": {
     "name": "KOZŁUJĄCA PIŁKA",
@@ -265,19 +265,19 @@
   },
   "jokerBracing": {
     "name": "OPARCIE",
-    "description": "+5% szybkości ataku i przeładowania."
+    "description": "+5% szybkości ataku i przeładowania"
   },
   "jokerCactusDay": {
     "name": "DZIEŃ KAKTUSA",
-    "description": "+5% szans na pojawienie się kaktusa Mino po śmierci wroga."
+    "description": "+5% szans na pojawienie się kaktusa Mino po śmierci wroga"
   },
   "jokerCamper": {
     "name": "CAMPER",
-    "description": "+50% szans, że nie zużyjesz amunicji, stojąc w miejscu."
+    "description": "+50% szans, że nie zużyjesz amunicji, stojąc w miejscu"
   },
   "jokerCantRipOneTrick": {
     "name": "ZNANA SZTUCZKA",
-    "description": "Twoje zaklęcia o bazowym czasie odnowienia 35 sek. lub krótszym zyskują -25% czasu odnowienia zaklęcia."
+    "description": "Twoje zaklęcia o bazowym czasie odnowienia 35 sek. lub krótszym zyskują -25% czasu odnowienia zaklęcia"
   },
   "jokerCarePackage": {
     "name": "PAKIET PIELĘGNACYJNY",
@@ -293,23 +293,23 @@
   },
   "jokerCdrCactus": {
     "name": "MISTRZOSTWO KAKTUSÓW",
-    "description": "Zyskujesz -10% czasu odnowienia zaklęć kaktusa za każde zaklęcie kaktusa w ekwipunku."
+    "description": "Zyskujesz -10% czasu odnowienia zaklęć kaktusa za każde zaklęcie kaktusa w ekwipunku"
   },
   "jokerCdrElec": {
     "name": "MISTRZOSTWO PRĄDU",
-    "description": "Zyskujesz -10% czasu odnowienia zaklęć prądu za każde zaklęcie prądu dodane do wyposażenia."
+    "description": "Zyskujesz -10% czasu odnowienia zaklęć prądu za każde zaklęcie prądu dodane do wyposażenia"
   },
   "jokerCdrFire": {
     "name": "MISTRZOSTWO PIRO",
-    "description": "Zyskujesz -10% czasu odnowienia zaklęć piro za każde zaklęcie piro dodane do wyposażenia."
+    "description": "Zyskujesz -10% czasu odnowienia zaklęć piro za każde zaklęcie piro dodane do wyposażenia"
   },
   "jokerCdrFrost": {
     "name": "MISTRZOSTWO MROZU",
-    "description": "Zyskujesz -10% czasu odnowienia zaklęć mrozu za każde zaklęcie mrozu dodane do wyposażenia."
+    "description": "Zyskujesz -10% czasu odnowienia zaklęć mrozu za każde zaklęcie mrozu dodane do wyposażenia"
   },
   "jokerCdrVoodoo": {
     "name": "MISTRZOSTWO VOODOO",
-    "description": "Zyskujesz -10% czasu odnowienia zaklęć voodoo za każde zaklęcie voodoo dodane do wyposażenia."
+    "description": "Zyskujesz -10% czasu odnowienia zaklęć voodoo za każde zaklęcie voodoo dodane do wyposażenia"
   },
   "jokerChad": {
     "name": "CHAD",
@@ -319,13 +319,17 @@
     "name": "DUSIGROSZ",
     "description": "Zyskujesz +1 PŻ za każde 15 sztuk złota w ekwipunku misji, aż do +20 PŻ"
   },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Twoje losowe wyzwalacze otrzymują dodatkowy rzut, aby zwiększyć szansę na korzystny wynik"
+  },
   "jokerChickshot": {
     "name": "STRZAŁ W KURAKA",
     "description": "+50% szans na to, że ataki będą wydawać odgłosy kur. Bezużyteczne!"
   },
   "jokerChonky": {
     "name": "CHONKY",
-    "description": "+20% obrażeń, ale +15% siły grawitacji."
+    "description": "+20% obrażeń, ale +15% siły grawitacji"
   },
   "jokerChonkyThrow": {
     "name": "TŁUSTY RZUT",
@@ -333,27 +337,27 @@
   },
   "jokerClutch": {
     "name": "SPRZĘGŁO",
-    "description": "+2 wybuchowe pociski na końcu magazynka."
+    "description": "+2 wybuchowe pociski na końcu magazynka"
   },
   "jokerCoinFlip": {
     "name": "RZUT MONETĄ",
-    "description": "Co 10 sekund rzuca monetą. Zadajesz +100% albo -50% obrażeń od broni."
+    "description": "Co 10 sekund rzuca monetą. Zadajesz +100% albo -50% obrażeń od broni"
   },
   "jokerColdBlooded": {
     "name": "ZIMNA KREW",
-    "description": "Twoje ataki wręcz zamrażają przeciwników, zużywając 3 punkty tarczy na każdego wroga."
+    "description": "Twoje ataki wręcz zamrażają przeciwników, zużywając 3 punkty tarczy na każdego wroga"
   },
   "jokerConsumer": {
     "name": "KONSUMENT",
-    "description": "Zapewnia +25% obrażeń od broni, ale przeładowywanie marnuje teraz niewykorzystaną amunicję."
+    "description": "Zapewnia +25% obrażeń od broni, ale przeładowywanie marnuje teraz niewykorzystaną amunicję"
   },
   "jokerCrackShot": {
     "name": "CELNE OKO",
     "description": "+7% obrażeń"
   },
   "jokerCrashPack": {
-    "name": "PLECAK ZDERZENIOWY",
-    "description": "Podwójny zapas paliwa, ale o połowę krótszy czas lotu"
+    "name": "PLECAK AWARYJNY",
+    "description": "Dwa razy więcej paliwa, ale o połowę krótszy czas lotu"
   },
   "jokerDeadlyStrong": {
     "name": "ŚMIERTELNA SIŁA",
@@ -361,11 +365,11 @@
   },
   "jokerDeathsDance": {
     "name": "TANIEC ŚMIERCI",
-    "description": "Twoja tarcza wyczerpuje się o 30% wolniej."
+    "description": "Twoja tarcza wyczerpuje się o 30% wolniej"
   },
   "jokerDestroyer": {
     "name": "NISZCZYCIEL",
-    "description": "Pierwsze 25% twojego magazynka zadaje +20% obrażeń."
+    "description": "Pierwsze 25% twojego magazynka zadaje +20% obrażeń"
   },
   "jokerDisgrace": {
     "name": "HAŃBA",
@@ -373,11 +377,11 @@
   },
   "jokerDoubleDown": {
     "name": "PODWÓJNA STAWKA",
-    "description": "Zyskujesz +30% punktów tarczy ze wszystkich źródeł."
+    "description": "Zyskujesz +30% punktów tarczy ze wszystkich źródeł"
   },
   "jokerDwarf": {
     "name": "KARZEŁ",
-    "description": "Jesteś maluchem. Zyskujesz szybkość ruchu, ataku i mniejszą siłę grawitacji."
+    "description": "Jesteś maluchem. Zyskujesz szybkość ruchu, ataku i mniejszą siłę grawitacji"
   },
   "jokerEagleLever": {
     "name": "SOKOLA DŹWIGNIA",
@@ -397,23 +401,27 @@
   },
   "jokerExecute": {
     "name": "EGZEKUCJA",
-    "description": "Twoje trafienia natychmiast zabijają przeciwników mających poniżej 20% PŻ, z wyjątkiem elit i bossów."
+    "description": "Twoje trafienia natychmiast zabijają przeciwników mających poniżej 20% PŻ, z wyjątkiem elit i bossów"
   },
   "jokerExplosiveRounds": {
     "name": "WYBUCHOWE TRAFIENIA (Piro)",
-    "description": "+5% szans na wywołanie eksplozji przez trafienie (piro)."
+    "description": "+5% szans na wywołanie eksplozji przez trafienie (piro)"
   },
   "jokerExplosiveRoundsAcid": {
     "name": "WYBUCHOWE TRAFIENIA (Kwas)",
-    "description": "+5% szans na wywołanie eksplozji przez trafienie (kwas)."
+    "description": "+5% szans na wywołanie eksplozji przez trafienie (kwas)"
   },
   "jokerExplosiveRoundsElec": {
     "name": "WYBUCHOWE TRAFIENIA (Prąd)",
-    "description": "+5% szans na wywołanie eksplozji przez trafienie (prąd)."
+    "description": "+5% szans na wywołanie eksplozji przez trafienie (prąd)"
   },
   "jokerExplosiveRoundsFrost": {
     "name": "WYBUCHOWE TRAFIENIA (Mróz)",
-    "description": "+5% szans na wywołanie eksplozji przez trafienie (mróz)."
+    "description": "+5% szans na wywołanie eksplozji przez trafienie (mróz)"
+  },
+  "jokerExtraChance": {
+    "name": "DODATKOWA SZANSA",
+    "description": "Masz 20% szans, że zebrane jokery i Wędrowna handlarka zaoferują +1 opcję"
   },
   "jokerExtraDash": {
     "name": "DODATKOWY PĘD",
@@ -425,11 +433,11 @@
   },
   "jokerFanningAce": {
     "name": "WACHLARZ ASÓW",
-    "description": "Oddaj strzał w odpowiednim momencie przeładowania, aby wystrzelić wszystkie pociski."
+    "description": "Oddaj strzał w odpowiednim momencie przeładowania, aby wystrzelić wszystkie pociski"
   },
   "jokerFastDraw": {
     "name": "ZMIANOSTRZAŁ",
-    "description": "Pierwsze trafienie po wyposażeniu broni zadaje o 30% więcej obrażeń."
+    "description": "Pierwsze trafienie po wyposażeniu broni zadaje o 30% więcej obrażeń"
   },
   "jokerFastHands": {
     "name": "SZYBKIE RĘCE",
@@ -440,20 +448,20 @@
     "description": "Ubytek PŻ daje +20% do szybkości walki wręcz na 3 sek."
   },
   "jokerFinalEmber": {
-    "name": "OSTATNIA ISKRA",
-    "description": "Gdy masz 30% lub mniej PŻ, twoje trafienia porażają prądem"
+    "name": "OSTATNIE ZARZEWIE",
+    "description": "Gdy masz 30% PŻ lub mniej, twoje ciosy są naładowane prądem elektrycznym"
   },
   "jokerFistFight": {
     "name": "WALKA NA PIĘŚCI",
-    "description": "Twoje trafienia gołymi rękami są silniejsze."
+    "description": "Twoje trafienia gołymi rękami zadają +20 obrażeń"
   },
   "jokerFistRage": {
     "name": "FURIA PIĘŚCI",
-    "description": "Ubytek PŻ generuje ładunek i daje +30% szybkości ataku na 2 sek."
+    "description": "Otrzymywanie obrażeń generuje ładunek i daje +30% szybkości ataku na 2 sek."
   },
   "jokerFistRoDah": {
     "name": "PIĘŚĆ RO DAH",
-    "description": "Naładowany atak odrzuca cię do tyłu i nakłada mróz na wrogów"
+    "description": "Ten naładowany atak odrzuca cię do tyłu i nakłada na wrogów efekt mrozu"
   },
   "jokerFocusShot": {
     "name": "SKUPIONY STRZAŁ",
@@ -461,11 +469,11 @@
   },
   "jokerFocusedFeet": {
     "name": "ZWINNY STRZAŁ",
-    "description": "+10% do szybkości ataku podczas celowania."
+    "description": "+10% do szybkości ataku podczas celowania"
   },
   "jokerFreeCocktail": {
     "name": "DARMOWY KOKTAJL",
-    "description": "Gdy przeładowujesz pusty magazynek, odzyskujesz 2 PŻ."
+    "description": "Gdy przeładowujesz pusty magazynek, odzyskujesz 2 PŻ"
   },
   "jokerFreezeOver": {
     "name": "OSTATNIA TWIERDZA",
@@ -477,7 +485,7 @@
   },
   "jokerFrostBite": {
     "name": "ODMROŻENIE",
-    "description": "Zabójstwa zamrożonych wrogów w walce wręcz dają 2 punkty tarczy."
+    "description": "Zabójstwa zamrożonych wrogów w walce wręcz dają 2 punkty tarczy"
   },
   "jokerGiant": {
     "name": "OLBRZYM",
@@ -497,15 +505,15 @@
   },
   "jokerGoliath": {
     "name": "GOLIAT",
-    "description": "Twój rozmiar się zwiększa. Zyskujesz +25% PŻ."
+    "description": "Twój rozmiar się zwiększa. Zyskujesz +25% PŻ"
   },
   "jokerGreatWall": {
     "name": "WIELKI MUR",
-    "description": "Zmniejsza wszystkie otrzymywane obrażenia o 10%, gdy masz tarczę."
+    "description": "Zmniejsza wszystkie otrzymywane obrażenia o 10%, gdy masz tarczę"
   },
   "jokerHeadBang": {
     "name": "MACHANIE GRZYWĄ",
-    "description": "+30% do obrażeń od trafień w słaby punkt."
+    "description": "+30% do obrażeń od trafień w słaby punkt"
   },
   "jokerHeadshotRefund": {
     "name": "ZWROT ZA SŁABY PUNKT",
@@ -513,7 +521,7 @@
   },
   "jokerHealthyBoi": {
     "name": "ZDROWY CHŁOP",
-    "description": "Gdy masz pełne zdrowie, zyskujesz +20% do szybkości ruchu, przeładowania i ataku."
+    "description": "Gdy masz pełne zdrowie, zyskujesz +20% do szybkości ruchu, przeładowania i ataku"
   },
   "jokerHeavyDrinker": {
     "name": "PIJACZYSKO",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "UDERZ MNIE",
-    "description": "Leczysz się o 0,75 PŻ na sekundę przez 20 sek. po otrzymaniu trafienia"
+    "description": "Leczysz się o 0,75 PŻ na sekundę przez 20 sek. po utracie PŻ"
   },
   "jokerHoarder": {
     "name": "ZBIERACZ",
-    "description": "+15% szans, że zebranie jokera spowoduje pojawienie się kolejnego losowego jokera"
+    "description": "Masz +20% szans, że zebranie jokera spowoduje pojawienie się kolejnego, losowego"
   },
   "jokerHomingBurst": {
     "name": "NAPROWADZANA SERIA",
@@ -541,10 +549,10 @@
   },
   "jokerHop": {
     "name": "SKOK",
-    "description": "+20% do wysokości skoku."
+    "description": "+20% do wysokości skoku"
   },
   "jokerHoverPack": {
-    "name": "PLECAK LEWITACYJNY",
+    "name": "PLECAK LEWITACJI",
     "description": "Pikowanie zostaje zastąpione lewitacyjnym zrywem, który zużywa paliwo i przełącza cię na broń główną"
   },
   "jokerJokheal": {
@@ -553,7 +561,7 @@
   },
   "jokerJumpStar": {
     "name": "SKACZĄCA GWIAZDA",
-    "description": "+2 do skoku podczas trzymania gwiazd szeryfa."
+    "description": "+2 do skoku podczas trzymania gwiazd szeryfa"
   },
   "jokerKnuckleDown": {
     "name": "ŚWIERZBIĄCE PIĘŚCI",
@@ -561,11 +569,11 @@
   },
   "jokerLastDance": {
     "name": "OSTATNI TANIEC",
-    "description": "Gdy masz 30% lub mniej PŻ, zyskujesz +30% prędkości ruchu."
+    "description": "Gdy masz 30% lub mniej PŻ, zyskujesz +30% prędkości ruchu"
   },
   "jokerLastStand": {
     "name": "OSTATNI BASTION",
-    "description": "Gdy masz 30% lub mniej PŻ, zmniejszasz wszystkie otrzymywane obrażenia o -30% i zyskujesz 10% kradzieży życia w walce wręcz."
+    "description": "Gdy masz 30% lub mniej PŻ, zmniejszasz wszystkie otrzymywane obrażenia o -30% i zyskujesz 10% kradzieży życia w walce wręcz"
   },
   "jokerLazy": {
     "name": "LENIUCH",
@@ -577,7 +585,7 @@
   },
   "jokerLightWeight": {
     "name": "WAGA PIÓRKOWA",
-    "description": "-5% siły grawitacji."
+    "description": "-5% siły grawitacji"
   },
   "jokerLingeringThrow": {
     "name": "ZAWIESZONY RZUT",
@@ -585,15 +593,19 @@
   },
   "jokerLowGravity": {
     "name": "PRZYCIĄGANIE KSIĘŻYCA",
-    "description": "-25% siły grawitacji."
+    "description": "-25% siły grawitacji"
+  },
+  "jokerLuckySeven": {
+    "name": "SZCZĘŚLIWA SIÓDEMKA",
+    "description": "+7% szczęścia"
   },
   "jokerLuckyStrike": {
     "name": "SZCZĘŚLIWY TRAF",
-    "description": "+10% szans na zadanie podwójnych obrażeń na trafienie."
+    "description": "+10% szans na zadanie podwójnych obrażeń na trafienie"
   },
   "jokerLullabard": {
     "name": "KOŁYBARD",
-    "description": "Zyskujesz dodatkowy akord za trafienie i szerszą strefę leczenia, ale tracisz uderzenie z góry."
+    "description": "Zyskujesz dodatkowy akord za trafienie i szerszą strefę leczenia, ale tracisz uderzenie z góry"
   },
   "jokerLunge": {
     "name": "WYPAD",
@@ -601,15 +613,15 @@
   },
   "jokerMachineGun": {
     "name": "KARABIN MASZYNOWY",
-    "description": "Na czas misji ta broń zyskuje +0,3% do szybkości ataku za każde zadane 50 pkt. obrażeń."
+    "description": "Na czas misji ta broń zyskuje +0,3% do szybkości ataku za każde zadane 50 pkt. obrażeń"
   },
   "jokerMagicFriendship": {
     "name": "MAGICZNA PRZYJAŹŃ",
-    "description": "Pasywnie odzyskujesz 0,5 PŻ na sekundę, gdy znajdujesz się w pobliżu sojuszników"
+    "description": "W pobliżu sojuszników pasywnie odzyskujesz 0,5 PŻ na sekundę"
   },
   "jokerMagicReload": {
     "name": "MAGICZNE PRZEŁADOWANIE",
-    "description": "Automatycznie przeładowuje broń po rzuceniu zaklęcia."
+    "description": "Automatycznie przeładowuje broń po rzuceniu zaklęcia"
   },
   "jokerMarkAce": {
     "name": "AS STRZELECKI",
@@ -617,11 +629,11 @@
   },
   "jokerMindShot": {
     "name": "UMYSŁOWY STRZAŁ",
-    "description": "Trafienia w słaby punkt wywołują eksplozję."
+    "description": "Trafienia w słaby punkt wywołują eksplozję"
   },
   "jokerOneTrick": {
     "name": "SZTUCZKA JOKERA",
-    "description": "Zyskujesz +7% obrażeń i szybkości ataku za każdą różną rzadkość jokerów w broni."
+    "description": "Zyskujesz +7% obrażeń i szybkości ataku za każdą różną rzadkość jokerów w broni"
   },
   "jokerOverBlast": {
     "name": "NADWYBUCH",
@@ -629,7 +641,7 @@
   },
   "jokerOverDraw": {
     "name": "PRZECIAGNIĘCIE",
-    "description": "Ładuj przez 2 sek., aby wystrzelić 3 rozproszone na boki strzały. Szybkość ataku skraca czas ładowania."
+    "description": "Ładuj przez 2 sek., aby wystrzelić 3 rozproszone na boki strzały. Szybkość ataku skraca czas ładowania"
   },
   "jokerPanicAttack": {
     "name": "ATAK PANIKI",
@@ -641,15 +653,15 @@
   },
   "jokerPewPewPew": {
     "name": "PIU PIU PIU",
-    "description": "+20% szybkości ataku."
+    "description": "+20% szybkości ataku"
   },
   "jokerPickPick": {
     "name": "KILO-KILOF",
-    "description": "+10% szans przy trafieniu na przywołanie kilofów zadających obrażenia celowi."
+    "description": "+10% szans przy trafieniu na przywołanie kilofów zadających obrażenia celowi"
   },
   "jokerPigshot": {
     "name": "STRZAŁ W ŚWINIAKA",
-    "description": "+5% szans na pojawienie się świni przy uderzeniu. Atakuj je, aby eksplodowały."
+    "description": "+5% szans na pojawienie się świni przy uderzeniu. Atakuj je, aby eksplodowały"
   },
   "jokerPlasticDuck": {
     "name": "GUMOWA KACZKA",
@@ -657,7 +669,7 @@
   },
   "jokerPreciousRush": {
     "name": "GORĄCZKA SKARBU",
-    "description": "+10% szans na pojawienie się pierścienia zwiększającego prędkość po śmierci wroga."
+    "description": "+10% szans na pojawienie się pierścienia zwiększającego prędkość po śmierci wroga"
   },
   "jokerPricklyPear": {
     "name": "OPUNCJA",
@@ -671,13 +683,17 @@
     "name": "WŚCIEKŁOŚĆ",
     "description": "Po osiągnięciu 25% PŻ wypuszczasz falę, która spala pobliskich wrogów (czas odnowienia: 60 sek.)"
   },
+  "jokerRaisedStakes": {
+    "name": "WYŻSZE STAWKI",
+    "description": "Zyskujesz do +30% szczęścia, im mniej masz PŻ"
+  },
   "jokerRampage": {
     "name": "SZAŁ",
     "description": "Za każde zabójstwo zyskujesz 5% szybkości przeładowania na 10 sek., do 100%"
   },
   "jokerRelentless": {
     "name": "NIEUSTĘPLIWOŚĆ",
-    "description": "Gdy masz 30% lub mniej PŻ, zadajesz +30% obrażeń."
+    "description": "Gdy masz 30% lub mniej PŻ, zadajesz +30% obrażeń"
   },
   "jokerReloadMastery": {
     "name": "MISTRZOSTWO PRZEŁADOWANIA",
@@ -705,11 +721,11 @@
   },
   "jokerScavengerStar": {
     "name": "GWIAZDA ZŁOMIARZY",
-    "description": "Zyskujesz +100% zasięgu zbierania. Podczas trzymania gwiazd szeryfa zyskujesz +30% szybkości ruchu."
+    "description": "Zyskujesz +100% zasięgu zbierania. Podczas trzymania gwiazd szeryfa zyskujesz +30% szybkości ruchu"
   },
   "jokerScoutsHonor": {
     "name": "SŁOWO HARCERZA",
-    "description": "Po 10 sek. bez otrzymywania obrażeń twoja tarcza zostaje ustawiona na minimum 10 pkt. tarczy."
+    "description": "Po 10 sek. bez otrzymywania obrażeń twoja tarcza zostaje ustawiona na minimum 10 pkt. tarczy"
   },
   "jokerScrubBullet": {
     "name": "CZYSZCZĄCE TRAFIENIE",
@@ -733,7 +749,7 @@
   },
   "jokerSkyLash": {
     "name": "PODNIEBNE SMAGNIĘCIE",
-    "description": "Naładowany atak daje +50% szybkości ruchu i pozwala latać."
+    "description": "Naładowany atak daje +50% szybkości ruchu i pozwala latać"
   },
   "jokerSlowAndSteady": {
     "name": "POWOLI, ALE PEWNIE",
@@ -741,7 +757,7 @@
   },
   "jokerSnackAPunch": {
     "name": "PIĄCHA NA PRZEKĄSKĘ",
-    "description": "Zabójstwa w walce wręcz dają ci 1 punkt tarczy."
+    "description": "Zabójstwa w walce wręcz dają ci 1 punkt tarczy"
   },
   "jokerSoulEater": {
     "name": "POŻERACZ DUSZ",
@@ -769,11 +785,11 @@
   },
   "jokerSpellLash": {
     "name": "ZAKLĘTE SMAGNIĘCIE",
-    "description": "Rzucenie zaklęcia natychmiast wypełnia pasek ładowania."
+    "description": "Rzucenie zaklęcia natychmiast wypełnia pasek ładowania"
   },
   "jokerSpellRoulette": {
     "name": "RULETKA ZAKLĘĆ",
-    "description": "-20% czasu odnowienia zaklęć, ale zaklęcia są losowane przy każdym rzucie."
+    "description": "-20% czasu odnowienia zaklęć, ale zaklęcia są losowane przy każdym rzucie"
   },
   "jokerStackedLever": {
     "name": "SPIĘTRZONA DŹWIGNIA",
@@ -781,7 +797,7 @@
   },
   "jokerStonks": {
     "name": "AKCJE",
-    "description": "+20% szans, że otwarcie skrzyni da ci losowego jokera."
+    "description": "+20% szans, że otwarcie skrzyni da ci losowego jokera"
   },
   "jokerSwampTrick": {
     "name": "BAGIENNA SZTUCZKA",
@@ -789,11 +805,11 @@
   },
   "jokerThickSkin": {
     "name": "GRUBA SKÓRA",
-    "description": "Zmniejsza wszystkie otrzymywane obrażenia o 20%, ale otrzymujesz -30% leczenia."
+    "description": "Zmniejsza wszystkie otrzymywane obrażenia o 20%, ale otrzymujesz -30% leczenia"
   },
   "jokerTinMan": {
     "name": "BLASZANY DRWAL",
-    "description": "Nadprogramowe leczenie zamienia się w punkty tarczy, do +15 PT."
+    "description": "Nadprogramowe leczenie zamienia się w punkty tarczy, do +15 PT"
   },
   "jokerToolBox": {
     "name": "SKRZYNKA NARZĘDZIOWA",
@@ -801,15 +817,15 @@
   },
   "jokerTrailPack": {
     "name": "PLECAK SMUGOWY",
-    "description": "Smuga twojego plecaka odrzutowego pozostawia kałuże żywiołów"
+    "description": "Ślad twojego plecaka odrzutowego pozostawia kałuże żywiołów"
   },
   "jokerTweakDealer": {
     "name": "DILER JOKERÓW",
-    "description": "Zyskujesz +1 PŻ za każdego aktywnego jokera."
+    "description": "Zyskujesz +1 PŻ za każdego aktywnego jokera"
   },
   "jokerUltraDraw": {
     "name": "ULTRA NACIĄGNIĘCIE",
-    "description": "Ładuj przez 4 sek., aby wystrzelić potężną wybuchową strzałę. Szybkość ataku skraca czas ładowania."
+    "description": "Ładuj przez 4 sek., aby wystrzelić potężną wybuchową strzałę. Szybkość ataku skraca czas ładowania"
   },
   "jokerUpgradeAccuracy": {
     "name": "Celność"
@@ -851,19 +867,22 @@
     "name": "Prędkość"
   },
   "jokerUpgradeJetpackFlightDuration": {
-    "name": "Czas lotu"
+    "name": "Czas trwania lotu"
   },
   "jokerUpgradeJetpackForce": {
     "name": "Siła wznoszenia"
   },
   "jokerUpgradeJetpackFuel": {
-    "name": "Zapas paliwa"
+    "name": "Paliwo"
   },
   "jokerUpgradeJumpHeight": {
     "name": "Wysokość skoku"
   },
   "jokerUpgradeLifesteal": {
     "name": "Kradzież życia"
+  },
+  "jokerUpgradeLuck": {
+    "name": "Szczęście"
   },
   "jokerUpgradeReloadSpeed": {
     "name": "Prędkość przeładowania"
@@ -885,11 +904,11 @@
   },
   "jokerVampire": {
     "name": "WAMPIR",
-    "description": "Broń zyskuje +4% kradzieży życia."
+    "description": "Broń zyskuje +3% kradzieży życia"
   },
   "jokerWeakLink": {
     "name": "SŁABE OGNIWO",
-    "description": "+35% do obrażeń od trafień w słaby punkt, ale -20% do obrażeń normalnych trafień."
+    "description": "+35% do obrażeń od trafień w słaby punkt, ale -20% do obrażeń normalnych trafień"
   },
   "jokerWellFed": {
     "name": "WYPASIONY",
@@ -897,6 +916,6 @@
   },
   "jokerWestWizard": {
     "name": "CZARODZIEJ Z ZACHODU",
-    "description": "Zyskujesz -30% czasu odnowienia zaklęcia, ale -30% PŻ."
+    "description": "Zyskujesz -30% czasu odnowienia zaklęcia, ale -30% PŻ"
   }
 }

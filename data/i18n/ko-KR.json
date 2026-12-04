@@ -1,7 +1,7 @@
 {
   "itemAcid": {
     "name": "산성",
-    "description": "공격 - 적을 느리게 하고 전장을 부식시킵니다"
+    "description": "공격 - 적을 느리게 하고 전장을 부식시킵니다."
   },
   "itemBanjo": {
     "name": "밴조",
@@ -17,7 +17,7 @@
   },
   "itemCactus": {
     "name": "선인장",
-    "description": "유틸리티 - 유용한 선인장을 소환하여 전장을 지배합니다"
+    "description": "유틸리티 - 유용한 선인장을 소환하여 전장을 지배합니다."
   },
   "itemDualRevolver": {
     "name": "듀얼 리볼버",
@@ -25,19 +25,19 @@
   },
   "itemElec": {
     "name": "전기",
-    "description": "유틸리티 - 빠르게 이동해 번개로 공격합니다"
+    "description": "유틸리티 - 빠르게 이동해 번개로 공격합니다."
   },
   "itemFire": {
     "name": "화염",
-    "description": "공격 - 적과 지면을 불태웁니다"
+    "description": "공격 - 적과 지면을 불태웁니다."
   },
   "itemIce": {
     "name": "서리",
-    "description": "방어 - 적을 얼리고 보호막을 강화합니다"
+    "description": "방어 - 적을 얼리고 보호막을 강화합니다."
   },
   "itemJetpack": {
     "name": "제트팩",
-    "description": "어디로든 날아올라 적에게 내리꽂힐 수 있습니다.\n올라간 것은 반드시 내려오는 법이죠. 되도록이면 누군가의 머리 위로요."
+    "description": "자유롭게 날아다니며 적을 향해 급강하하세요.\n높이 날았으면 내려와야죠. 적의 머리 위에 떨어지면 더 좋고요."
   },
   "itemKnuckles": {
     "name": "너클",
@@ -124,7 +124,7 @@
     "description": "즉시 점프하여 적에게서 탈출합니다."
   },
   "itemSpellElecSwap": {
-    "name": "순간 이동",
+    "name": "교체",
     "description": "적과 위치를 바꾼 뒤, 두 위치 모두에 폭발 공격을 가합니다."
   },
   "itemSpellElecThunderstrike": {
@@ -209,7 +209,7 @@
   },
   "itemVoodoo": {
     "name": "부두",
-    "description": "유틸리티 - 적의 체력을 흡수하고 아군을 지원합니다"
+    "description": "유틸리티 - 적의 체력을 흡수하고 아군을 지원합니다."
   },
   "itemWinchester": {
     "name": "레버렛지",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "반중력 투하",
-    "description": "적 사망 시 반중력 지역이 생성될 확률 +2%"
+    "description": "적 사망 시 반중력 지역이 생성될 확률 +5%"
   },
   "jokerApprentice": {
     "name": "견습생",
@@ -285,7 +285,7 @@
   },
   "jokerCastAway": {
     "name": "연속 시전",
-    "description": "주문을 시전하면 다른 주문의 재사용 대기시간 3초, 최소 4초까지 감소."
+    "description": "주문을 시전하면 다른 주문의 재사용 대기시간 3초, 최소 4초까지 감소"
   },
   "jokerCdrAcid": {
     "name": "산성 마스터",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "구두쇠",
     "description": "임무 인벤토리에 있는 골드 15당 체력 +1 획득, 최대 +20까지"
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "확률적으로 발동하는 효과를 한 번 더 판정하여 유리한 결과 적용"
   },
   "jokerChickshot": {
     "name": "닭샷",
@@ -353,7 +357,7 @@
   },
   "jokerCrashPack": {
     "name": "크래시 팩",
-    "description": "연료 탄약 두 배, 대신 비행 지속 시간 절반"
+    "description": "연료 탄약 2배, 비행 시간 절반으로 감소"
   },
   "jokerDeadlyStrong": {
     "name": "뒤지게 강함",
@@ -415,6 +419,10 @@
     "name": "폭발성 공격 (서리)",
     "description": "적중 시 폭발(서리)을 일으킬 확률 +5%"
   },
+  "jokerExtraChance": {
+    "name": "추가 기회",
+    "description": "조커 수집 및 떠돌이 상인 이용 시 20% 확률로 선택지 1개 추가"
+  },
   "jokerExtraDash": {
     "name": "추가 대시",
     "description": "대시 +1"
@@ -440,12 +448,12 @@
     "description": "피해를 받고 체력이 깎이면 3초 동안 근접 공격 속도 +20%"
   },
   "jokerFinalEmber": {
-    "name": "최후의 스파크",
-    "description": "체력이 30% 이하일 때 공격에 전기가 흐름"
+    "name": "파이널 엠버",
+    "description": "체력이 30% 이하일 때 공격에 전기 효과 적용"
   },
   "jokerFistFight": {
     "name": "주먹싸움",
-    "description": "맨손 공격의 위력이 더 강해짐"
+    "description": "맨손 공격 피해 +20"
   },
   "jokerFistRage": {
     "name": "분노의 주먹",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "때려 봐",
-    "description": "피격 후 20초 동안 초당 0.75 체력 회복"
+    "description": "체력 피해를 입은 후 20초 동안 초당 0.75 체력 회복"
   },
   "jokerHoarder": {
     "name": "호더",
-    "description": "조커 수집 시 또 다른 무작위 조커가 나타날 확률 +15%"
+    "description": "조커 수집 시 또 다른 무작위 조커가 나타날 확률 +20%"
   },
   "jokerHomingBurst": {
     "name": "유탄 발사",
@@ -545,7 +553,7 @@
   },
   "jokerHoverPack": {
     "name": "호버 팩",
-    "description": "급강하 공격이 연료를 소모하는 호버 부스트로 대체되며, 사용 시 주무기로 전환됨"
+    "description": "급강하 공격이 연료를 소모하며 주무기로 전환하는 호버 부스트로 대체"
   },
   "jokerJokheal": {
     "name": "메디카드",
@@ -581,11 +589,15 @@
   },
   "jokerLingeringThrow": {
     "name": "시간 끌어 던지기",
-    "description": "잔류 시간을 두 배로 늘립니다. 잔류 시간 업그레이드와 결합됩니다"
+    "description": "잔류 시간을 두 배로 늘립니다. 잔류 시간 업그레이드와 결합됩니다."
   },
   "jokerLowGravity": {
     "name": "달의 중력",
     "description": "중력 -25%"
+  },
+  "jokerLuckySeven": {
+    "name": "럭키 세븐",
+    "description": "행운 +7%"
   },
   "jokerLuckyStrike": {
     "name": "행운의 일격",
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "마법의 우정",
-    "description": "아군 근처에 있는 동안 초당 0.5 체력 회복"
+    "description": "아군 근처에 있는 동안 지속적으로 초당 0.5 체력 회복"
   },
   "jokerMagicReload": {
     "name": "마법 재장전",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "분노",
     "description": "체력이 25%에 도달하면, 근처 적을 태우는 파동 방출 (재사용 대기시간: 60초)"
+  },
+  "jokerRaisedStakes": {
+    "name": "높아진 판돈",
+    "description": "체력이 낮아질수록 행운 증가, 최대 +30%"
   },
   "jokerRampage": {
     "name": "광분",
@@ -777,7 +793,7 @@
   },
   "jokerStackedLever": {
     "name": "누적 레버",
-    "description": "처치 시 예비 탄약 2발을 즉시 장전합니다"
+    "description": "처치 시 예비 탄약 2발을 즉시 장전합니다."
   },
   "jokerStonks": {
     "name": "개이득",
@@ -801,7 +817,7 @@
   },
   "jokerTrailPack": {
     "name": "트레일 팩",
-    "description": "제트팩이 지나간 자리에 원소 웅덩이가 남음"
+    "description": "제트팩 이동 경로에 원소 웅덩이 생성"
   },
   "jokerTweakDealer": {
     "name": "조커 딜러",
@@ -851,10 +867,10 @@
     "name": "속도"
   },
   "jokerUpgradeJetpackFlightDuration": {
-    "name": "비행 지속 시간"
+    "name": "비행 시간"
   },
   "jokerUpgradeJetpackForce": {
-    "name": "상승력"
+    "name": "엘리베이션 포스"
   },
   "jokerUpgradeJetpackFuel": {
     "name": "연료 탄약"
@@ -864,6 +880,9 @@
   },
   "jokerUpgradeLifesteal": {
     "name": "생명력 흡수"
+  },
+  "jokerUpgradeLuck": {
+    "name": "행운"
   },
   "jokerUpgradeReloadSpeed": {
     "name": "재장전 속도"
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "흡혈귀",
-    "description": "무기에 생명력 흡수 +4% 적용"
+    "description": "무기에 생명력 흡수 +3% 적용"
   },
   "jokerWeakLink": {
     "name": "약점",

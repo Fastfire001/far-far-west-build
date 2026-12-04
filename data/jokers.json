@@ -72,6 +72,24 @@
     "droppable": true
   },
   {
+    "id": "jokerExtraChance",
+    "name": "EXTRA CHANCE",
+    "rarity": "Normal",
+    "slot_cost": 1,
+    "max_equip": 1,
+    "buy_price": 50,
+    "sell_price": 25,
+    "description": "20% chance that Joker pickups and the Wandering Trader offer +1 option",
+    "available_on": [
+      "itemHero"
+    ],
+    "can_be_bought": true,
+    "can_be_gambled": true,
+    "unlocked_by": null,
+    "can_drop_in_mission": true,
+    "droppable": true
+  },
+  {
     "id": "jokerFreeCocktail",
     "name": "FREE COCKTAIL",
     "rarity": "Normal",
@@ -482,7 +500,7 @@
     "max_equip": 2,
     "buy_price": 300,
     "sell_price": 150,
-    "description": "+2% chance to spawn an anti-gravity area when an enemy dies",
+    "description": "+5% chance to spawn an anti-gravity area when an enemy dies",
     "available_on": [
       "itemQuadCylinder",
       "itemPistol",
@@ -718,7 +736,7 @@
     "max_equip": 4,
     "buy_price": 300,
     "sell_price": 150,
-    "description": "Your bare hands hits are more powerful",
+    "description": "Your bare-hand hits deal +20 damage",
     "available_on": [
       "itemHero"
     ],
@@ -745,8 +763,8 @@
     "can_be_bought": true,
     "can_be_gambled": true,
     "unlocked_by": null,
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerGoldProspector",
@@ -775,6 +793,24 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "+20% jump height",
+    "available_on": [
+      "itemHero"
+    ],
+    "can_be_bought": true,
+    "can_be_gambled": true,
+    "unlocked_by": null,
+    "can_drop_in_mission": true,
+    "droppable": true
+  },
+  {
+    "id": "jokerLuckySeven",
+    "name": "LUCKY SEVEN",
+    "rarity": "Fine",
+    "slot_cost": 2,
+    "max_equip": 2,
+    "buy_price": 300,
+    "sell_price": 150,
+    "description": "+7% Luck",
     "available_on": [
       "itemHero"
     ],
@@ -1653,6 +1689,24 @@
     "droppable": true
   },
   {
+    "id": "jokerRaisedStakes",
+    "name": "RAISED STAKES",
+    "rarity": "Prime",
+    "slot_cost": 3,
+    "max_equip": 1,
+    "buy_price": 500,
+    "sell_price": 250,
+    "description": "Gain up to +30% Luck as your HP gets lower",
+    "available_on": [
+      "itemHero"
+    ],
+    "can_be_bought": true,
+    "can_be_gambled": true,
+    "unlocked_by": null,
+    "can_drop_in_mission": true,
+    "droppable": true
+  },
+  {
     "id": "jokerRampage",
     "name": "RAMPAGE",
     "rarity": "Prime",
@@ -1825,8 +1879,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Acid",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerCdrCactus",
@@ -1843,8 +1897,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Cactus",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerColdBlooded",
@@ -1937,8 +1991,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Elec",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerExecute",
@@ -2004,8 +2058,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Frost",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerHeadBang",
@@ -2041,7 +2095,7 @@
     "max_equip": 1,
     "buy_price": 800,
     "sell_price": 400,
-    "description": "Heal 0.75 HP per second for 20 sec. after being hit",
+    "description": "Heal 0.75 HP per second for 20 sec. after taking HP damage",
     "available_on": [
       "itemHero"
     ],
@@ -2059,7 +2113,7 @@
     "max_equip": 1,
     "buy_price": 800,
     "sell_price": 400,
-    "description": "+15% chance that collecting a Joker makes another random one appear",
+    "description": "+20% chance that collecting a Joker makes another random one appear",
     "available_on": [
       "itemHero"
     ],
@@ -2156,8 +2210,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Fire",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerRiposte",
@@ -2264,6 +2318,24 @@
     "droppable": false
   },
   {
+    "id": "jokerToolBox",
+    "name": "TOOLBOX",
+    "rarity": "Mythic",
+    "slot_cost": 4,
+    "max_equip": 1,
+    "buy_price": 800,
+    "sell_price": 400,
+    "description": "Utility pickups are disabled. Your utility automatically refills after 90 sec.",
+    "available_on": [
+      "itemHero"
+    ],
+    "can_be_bought": true,
+    "can_be_gambled": true,
+    "unlocked_by": null,
+    "can_drop_in_mission": false,
+    "droppable": false
+  },
+  {
     "id": "jokerCdrVoodoo",
     "name": "VOODOO MASTERY",
     "rarity": "Mythic",
@@ -2278,8 +2350,8 @@
     "can_be_bought": true,
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Voodoo",
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerWestWizard",
@@ -2412,6 +2484,24 @@
     "droppable": true
   },
   {
+    "id": "jokerCheatEngine",
+    "name": "CHEAT ENGINE",
+    "rarity": "Legendary",
+    "slot_cost": 5,
+    "max_equip": 1,
+    "buy_price": 1200,
+    "sell_price": 600,
+    "description": "Your random triggers are rolled an extra time for a favorable outcome",
+    "available_on": [
+      "itemHero"
+    ],
+    "can_be_bought": false,
+    "can_be_gambled": false,
+    "unlocked_by": null,
+    "can_drop_in_mission": true,
+    "droppable": true
+  },
+  {
     "id": "jokerCoinFlip",
     "name": "COINFLIP",
     "rarity": "Legendary",
@@ -2534,8 +2624,8 @@
     "can_be_bought": true,
     "can_be_gambled": true,
     "unlocked_by": null,
-    "can_drop_in_mission": true,
-    "droppable": true
+    "can_drop_in_mission": false,
+    "droppable": false
   },
   {
     "id": "jokerOneTrick",
@@ -2663,24 +2753,6 @@
     "droppable": false
   },
   {
-    "id": "jokerToolBox",
-    "name": "TOOLBOX",
-    "rarity": "Legendary",
-    "slot_cost": 5,
-    "max_equip": 1,
-    "buy_price": 1200,
-    "sell_price": 600,
-    "description": "Utility pickups are disabled. Your utility automatically refills after 90 sec.",
-    "available_on": [
-      "itemHero"
-    ],
-    "can_be_bought": true,
-    "can_be_gambled": true,
-    "unlocked_by": null,
-    "can_drop_in_mission": false,
-    "droppable": false
-  },
-  {
     "id": "jokerVampire",
     "name": "VAMPIRE",
     "rarity": "Legendary",
@@ -2688,7 +2760,7 @@
     "max_equip": 1,
     "buy_price": 1200,
     "sell_price": 600,
-    "description": "The weapon gains +4% lifesteal",
+    "description": "The weapon gains +3% lifesteal",
     "available_on": [
       "itemQuadCylinder",
       "itemShotgun",
@@ -2823,7 +2895,7 @@
     "id": "jokerElementalSpin",
     "name": "ELEMENTAL SPIN",
     "rarity": "Unique",
-    "slot_cost": 5,
+    "slot_cost": 4,
     "max_equip": 1,
     "buy_price": 1200,
     "sell_price": 600,

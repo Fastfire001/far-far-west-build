@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "Jetpack",
-    "description": "Vola dove vuoi e piomba sui tuoi nemici.\nTutto ciò che sale deve scendere, possibilmente addosso a qualcuno."
+    "description": "Vola dove vuoi e piomba sui tuoi nemici.\nQuello che sale prima o poi deve scendere, meglio se addosso a qualcuno."
   },
   "itemKnuckles": {
     "name": "Tirapugni",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "CADUTE ANTIGRAVITAZIONALI",
-    "description": "+2% probabilità di creare un'area antigravitazionale alla morte del nemico"
+    "description": "+5% probabilità di creare un'area antigravitazionale alla morte del nemico"
   },
   "jokerApprentice": {
     "name": "APPRENDISTA",
@@ -319,6 +319,10 @@
     "name": "TACCAGNO",
     "description": "Guadagni +1 PS per ogni 15 pz. d'oro nell'inventario della missione, fino a +20 PS"
   },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Le probabilità casuali vengono determinate una volta in più per un risultato favorevole"
+  },
   "jokerChickshot": {
     "name": "COLPO GALLINA",
     "description": "+50% di probabilità che gli attacchi producano versi di pollo. È inutile!"
@@ -353,7 +357,7 @@
   },
   "jokerCrashPack": {
     "name": "SCHIANTO A REAZIONE",
-    "description": "Munizioni di carburante raddoppiate, ma durata del volo dimezzata"
+    "description": "Il doppio delle munizioni di carburante, ma metà della durata del volo"
   },
   "jokerDeadlyStrong": {
     "name": "FORTE DA MORIRE",
@@ -415,6 +419,10 @@
     "name": "COLPI ESPLOSIVI (Gelo)",
     "description": "+5% di probabilità che i tuoi colpi generino un'esplosione (gelo)"
   },
+  "jokerExtraChance": {
+    "name": "PROBABILITÀ EXTRA",
+    "description": "20% di probabilità di 1 scelta extra raccogliendo jolly o dalla Mercante itinerante"
+  },
   "jokerExtraDash": {
     "name": "SCATTO EXTRA",
     "description": "+1 scatto"
@@ -440,12 +448,12 @@
     "description": "Subire danni ai PS dona +20% di velocità corpo a corpo per 3 s"
   },
   "jokerFinalEmber": {
-    "name": "ULTIMA SCINTILLA",
-    "description": "Con il 30% di PS o meno, i tuoi colpi sono elettrificati"
+    "name": "ULTIMO TIZZONE",
+    "description": "Quando hai il 30% o meno dei PS, i tuoi colpi diventano elettrificati"
   },
   "jokerFistFight": {
     "name": "RISSA A PUGNI",
-    "description": "I tuoi colpi a mani nude sono più potenti"
+    "description": "I tuoi colpi a mani nude infliggono +20 danni"
   },
   "jokerFistRage": {
     "name": "SMANIA DI PUGNI",
@@ -497,7 +505,7 @@
   },
   "jokerGoliath": {
     "name": "GOLIA",
-    "description": "Sei più grande. Guadagni +25% di PS."
+    "description": "Sei più grande. Guadagni +25% di PS"
   },
   "jokerGreatWall": {
     "name": "GRANDE MURAGLIA",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "COLPISCIMI",
-    "description": "Ti curi di 0,75 PS al secondo per 20 sec. dopo un colpo subito"
+    "description": "Ti curi di 0,75 PS al secondo per 20 sec. dopo aver subito danni ai PS"
   },
   "jokerHoarder": {
     "name": "ACCAPARRATORE",
-    "description": "+15% di probabilità che prendendo un jolly ne appaia un altro a caso"
+    "description": "+20% di probabilità che prendendo un jolly ne appaia un altro a caso"
   },
   "jokerHomingBurst": {
     "name": "SCOPPIO A RICERCA",
@@ -544,8 +552,8 @@
     "description": "+20% di altezza del salto"
   },
   "jokerHoverPack": {
-    "name": "LEVITAZIONE A REAZIONE",
-    "description": "La picchiata viene sostituita da una spinta di levitazione che consuma carburante e ti fa passare all'arma principale"
+    "name": "ZAINO VOLANTE",
+    "description": "Il bombardamento in picchiata viene sostituito da un'accelerazione in volo che consuma carburante e ti fa passare all'arma principale"
   },
   "jokerJokheal": {
     "name": "MEDICARD",
@@ -587,6 +595,10 @@
     "name": "GRAVITÀ LUNARE",
     "description": "-25% di gravità"
   },
+  "jokerLuckySeven": {
+    "name": "SETTE FORTUNATO",
+    "description": "+7% di fortuna"
+  },
   "jokerLuckyStrike": {
     "name": "COLPO DI FORTUNA",
     "description": "+10% di probabilità di infliggere il doppio dei danni a ogni colpo"
@@ -605,7 +617,7 @@
   },
   "jokerMagicFriendship": {
     "name": "AMICIZIA MAGICA",
-    "description": "Recupera passivamente 0,5 PS al secondo quando ti trovi vicino agli alleati"
+    "description": "Recuperi passivamente 0,5 PS al secondo quando sei nelle vicinanze degli alleati"
   },
   "jokerMagicReload": {
     "name": "RICARICA MAGICA",
@@ -629,7 +641,7 @@
   },
   "jokerOverDraw": {
     "name": "ALLUNGO ECCESSIVO",
-    "description": "Carica per 2 s per scagliare 3 frecce in un cono. La velocità di attacco riduce il tempo di ricarica."
+    "description": "Carica per 2 s per scagliare 3 frecce in un cono. La velocità di attacco riduce il tempo di ricarica"
   },
   "jokerPanicAttack": {
     "name": "ATTACCO DI PANICO",
@@ -670,6 +682,10 @@
   "jokerRage": {
     "name": "RABBIA",
     "description": "Quando raggiungi il 25% di PS, rilasci un'onda che brucia i nemici vicini (tempo di recupero: 60 s)"
+  },
+  "jokerRaisedStakes": {
+    "name": "RISCHIO MAGGIORE",
+    "description": "Guadagni fino a +30% di fortuna man mano che i tuoi PS diminuiscono"
   },
   "jokerRampage": {
     "name": "SCATENAMENTO",
@@ -809,7 +825,7 @@
   },
   "jokerUltraDraw": {
     "name": "ULTRA-SCOCCO",
-    "description": "Carica per 4 s per scagliare un'enorme freccia esplosiva. La velocità di attacco riduce il tempo di ricarica."
+    "description": "Carica per 4 s per scagliare un'enorme freccia esplosiva. La velocità di attacco riduce il tempo di ricarica"
   },
   "jokerUpgradeAccuracy": {
     "name": "Precisione"
@@ -865,6 +881,9 @@
   "jokerUpgradeLifesteal": {
     "name": "Rubavita"
   },
+  "jokerUpgradeLuck": {
+    "name": "Fortuna"
+  },
   "jokerUpgradeReloadSpeed": {
     "name": "Velocità di ricarica"
   },
@@ -885,7 +904,7 @@
   },
   "jokerVampire": {
     "name": "VAMPIRO",
-    "description": "L'arma ottiene +4% di rubavita"
+    "description": "L'arma ottiene +3% di rubavita"
   },
   "jokerWeakLink": {
     "name": "ANELLO DEBOLE",

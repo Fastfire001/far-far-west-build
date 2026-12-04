@@ -37,7 +37,7 @@
   },
   "itemJetpack": {
     "name": "Jetpack",
-    "description": "Flieg, wohin du willst, und stürz dich krachend auf deine Feinde.\nWer hoch fliegt, fällt tief, am liebsten auf jemanden drauf."
+    "description": "Flieg, wohin du willst, und stürze dich auf deine Feinde.\nWas hochgeht, muss auch wieder runterkommen. Am besten AUF jemandem."
   },
   "itemKnuckles": {
     "name": "Schlagring",
@@ -124,7 +124,7 @@
     "description": "Springe sofort, um deinen Gegnern zu entkommen."
   },
   "itemSpellElecSwap": {
-    "name": "Teleportation",
+    "name": "Tausch",
     "description": "Tausche die Positionen mit einem Gegner, explodiere an beiden Standorten."
   },
   "itemSpellElecThunderstrike": {
@@ -221,7 +221,7 @@
   },
   "jokerAllMighty": {
     "name": "ALLMÄCHTIG",
-    "description": "Erhalte +1 % Schaden pro 1 Schildpunkt (bis zu 80 % stapelbar)."
+    "description": "Erhalte +1 % Schaden pro 1 Schildpunkt (bis zu 80 % stapelbar)"
   },
   "jokerAmmoSupply": {
     "name": "MUNITIONSVERSORGUNG",
@@ -229,7 +229,7 @@
   },
   "jokerAntiGravityFalls": {
     "name": "ANTI-SCHWERKRAFT-FÄLLE",
-    "description": "+2 % Chance, einen Anti-Schwerkraft-Bereich zu erzeugen, wenn ein Feind stirbt"
+    "description": "+5 % Chance, einen Anti-Schwerkraft-Bereich zu erzeugen, wenn ein Feind stirbt"
   },
   "jokerApprentice": {
     "name": "LEHRLING",
@@ -237,7 +237,7 @@
   },
   "jokerAvalanche": {
     "name": "LAWINE",
-    "description": "+15 % Schaden, solange du einen Schild hast."
+    "description": "+15 % Schaden, solange du einen Schild hast"
   },
   "jokerBardbarian": {
     "name": "BARDBARENANGRIFF",
@@ -245,7 +245,7 @@
   },
   "jokerBattleMage": {
     "name": "KAMPFMAGIER",
-    "description": "Töten eines Gegners verkürzt die Abklingzeit aller laufenden Zauber um 0,5 %."
+    "description": "Töten eines Gegners verkürzt die Abklingzeit aller laufenden Zauber um 0,5 %"
   },
   "jokerBellShot": {
     "name": "GLOCKENSCHUSS",
@@ -277,7 +277,7 @@
   },
   "jokerCantRipOneTrick": {
     "name": "EINMAL-ZAUBER",
-    "description": "Zauber mit einer Grundabklingzeit von 35 Sek. oder weniger erhalten -25 % Zauber-Abklingzeit."
+    "description": "Zauber mit einer Grundabklingzeit von 35 Sek. oder weniger erhalten -25 % Zauber-Abklingzeit"
   },
   "jokerCarePackage": {
     "name": "PFLEGEPAKET",
@@ -285,7 +285,7 @@
   },
   "jokerCastAway": {
     "name": "DURCHZAUBERN",
-    "description": "Das Wirken eines Zaubers verringert die Zauber-Abklingzeit anderer Zauber um 3 Sek. (bis zu einem Minimum von 4 Sek.)."
+    "description": "Das Wirken eines Zaubers verringert die Zauber-Abklingzeit anderer Zauber um 3 Sek. (bis zu einem Minimum von 4 Sek.)"
   },
   "jokerCdrAcid": {
     "name": "SÄUREMEISTERSCHAFT",
@@ -293,23 +293,23 @@
   },
   "jokerCdrCactus": {
     "name": "KAKTUSMEISTERSCHAFT",
-    "description": "Erhalte -10 % Kaktuszauber-Abklingzeit pro ausgerüstetem Kaktuszauber."
+    "description": "Erhalte -10 % Kaktuszauber-Abklingzeit pro ausgerüstetem Kaktuszauber"
   },
   "jokerCdrElec": {
     "name": "ELEKMEISTERSCHAFT",
-    "description": "Erhalte -10 % Elekzauber-Abklingzeit pro ausgerüstetem Elekzauber."
+    "description": "Erhalte -10 % Elekzauber-Abklingzeit pro ausgerüstetem Elekzauber"
   },
   "jokerCdrFire": {
     "name": "PYROMEISTERSCHAFT",
-    "description": "Erhalte -10 % Pyrozauber-Abklingzeit pro ausgerüstetem Pyrozauber."
+    "description": "Erhalte -10 % Pyrozauber-Abklingzeit pro ausgerüstetem Pyrozauber"
   },
   "jokerCdrFrost": {
     "name": "FROSTMEISTERSCHAFT",
-    "description": "Erhalte -10 % Frostzauber-Abklingzeit pro ausgerüstetem Frostzauber."
+    "description": "Erhalte -10 % Frostzauber-Abklingzeit pro ausgerüstetem Frostzauber"
   },
   "jokerCdrVoodoo": {
     "name": "VOODOOMEISTERSCHAFT",
-    "description": "Erhalte -10 % Voodoozauber-Abklingzeit pro ausgerüstetem Voodoozauber."
+    "description": "Erhalte -10 % Voodoozauber-Abklingzeit pro ausgerüstetem Voodoozauber"
   },
   "jokerChad": {
     "name": "CHAD",
@@ -318,6 +318,10 @@
   "jokerCheapSkate": {
     "name": "GEIZHALS",
     "description": "Erhalte +1 TP für je 15 Gold in deinem Missionsinventar (bis zu +20 TP stapelbar)"
+  },
+  "jokerCheatEngine": {
+    "name": "CHEAT ENGINE",
+    "description": "Deine Zufallsauslöser werden noch einmal gewürfelt, um ein günstiges Ergebnis zu erzielen"
   },
   "jokerChickshot": {
     "name": "KÜKENSCHUSS",
@@ -337,11 +341,11 @@
   },
   "jokerCoinFlip": {
     "name": "MÜNZWURF",
-    "description": "Wirf alle 10 Sek. eine Münze. Du verursachst entweder +100 % oder -50 % Waffenschaden."
+    "description": "Wirf alle 10 Sek. eine Münze. Du verursachst entweder +100 % oder -50 % Waffenschaden"
   },
   "jokerColdBlooded": {
     "name": "KALTBLÜTIG",
-    "description": "Deine Nahkampfangriffe frieren Gegner ein und kosten pro Gegner 3 Schildpunkte."
+    "description": "Deine Nahkampfangriffe frieren Gegner ein und kosten pro Gegner 3 Schildpunkte"
   },
   "jokerConsumer": {
     "name": "ABFALL",
@@ -352,8 +356,8 @@
     "description": "+7 % Schaden"
   },
   "jokerCrashPack": {
-    "name": "KRACHPACK",
-    "description": "Doppelte Treibstoffmunition, aber halbe Flugdauer"
+    "name": "CRASH-PACK",
+    "description": "Doppelte Treibstoffmenge, aber nur die Hälfte der Flugdauer"
   },
   "jokerDeadlyStrong": {
     "name": "TOD, ABER TÖDLICHER",
@@ -361,7 +365,7 @@
   },
   "jokerDeathsDance": {
     "name": "TANZ DES TODES",
-    "description": "Dein Schild schwindet 30 % langsamer."
+    "description": "Dein Schild schwindet 30 % langsamer"
   },
   "jokerDestroyer": {
     "name": "ZERSTÖRER",
@@ -373,7 +377,7 @@
   },
   "jokerDoubleDown": {
     "name": "DOPPELT ODER NICHTS",
-    "description": "Erhalte +30 % Schildpunkte aus allen Quellen."
+    "description": "Erhalte +30 % Schildpunkte aus allen Quellen"
   },
   "jokerDwarf": {
     "name": "ZWERG",
@@ -415,6 +419,10 @@
     "name": "EXPLOSIONSTREFFER (Frost)",
     "description": "+5 % Chance, bei Treffern eine Explosion zu erzeugen (Frost)"
   },
+  "jokerExtraChance": {
+    "name": "EXTRACHANCE",
+    "description": "20 % Chance auf +1 Option beim Aufheben von Jokern und bei der Reisenden Händlerin"
+  },
   "jokerExtraDash": {
     "name": "EXTRA-SPRINTEN",
     "description": "+1 Sprinten"
@@ -425,11 +433,11 @@
   },
   "jokerFanningAce": {
     "name": "SCHNELLFEUER-ASS",
-    "description": "Feuere im richtigen Moment während des Nachladens, um sämtliche Kugeln in Folge zu verschießen."
+    "description": "Feuere im richtigen Moment während des Nachladens, um sämtliche Kugeln in Folge zu verschießen"
   },
   "jokerFastDraw": {
     "name": "WECHSELSCHUSS",
-    "description": "Dein erster Schuss nach dem Ausrüsten einer Waffe verursacht 30 % mehr Schaden."
+    "description": "Dein erster Schuss nach dem Ausrüsten einer Waffe verursacht 30 % mehr Schaden"
   },
   "jokerFastHands": {
     "name": "FLINKE HÄNDE",
@@ -437,23 +445,23 @@
   },
   "jokerFightOrFlight": {
     "name": "KAMPF ODER FLUCHT",
-    "description": "Erlittener TP-Schaden gewährt 3 Sek. lang +20 % Nahkampftempo."
+    "description": "Erlittener TP-Schaden gewährt 3 Sek. lang +20 % Nahkampftempo"
   },
   "jokerFinalEmber": {
-    "name": "LETZTER FUNKE",
-    "description": "Wenn du 30 % oder weniger TP hast, sind deine Treffer elektrisiert"
+    "name": "LETZTE GLUT",
+    "description": "Wenn du 30 % oder weniger TP hast, werden deine Treffer elektrifiziert"
   },
   "jokerFistFight": {
     "name": "FAUSTKAMPF",
-    "description": "Deine Treffer mit bloßen Händen sind stärker"
+    "description": "Deine Treffer mit bloßen Händen verursachen +20 Schaden"
   },
   "jokerFistRage": {
     "name": "FAUSTZORN",
-    "description": "Erlittener TP-Schaden erzeugt Aufladung und gewährt 2 Sek. lang +30 % Angriffstempo."
+    "description": "Erlittener TP-Schaden erzeugt Aufladung und gewährt 2 Sek. lang +30 % Angriffstempo"
   },
   "jokerFistRoDah": {
     "name": "FAUST RO DAH",
-    "description": "Der aufgeladene Angriff schleudert dich nach hinten und belegt Gegner mit Frost"
+    "description": "Der aufgeladene Angriff schleudert dich nach hinten und fügt Gegnern Frost zu"
   },
   "jokerFocusShot": {
     "name": "FOKUSSCHUSS",
@@ -477,11 +485,11 @@
   },
   "jokerFrostBite": {
     "name": "FROSTBEULE",
-    "description": "Nahkampfkills gegen eingefrorene Gegner gewähren 2 Schildpunkte."
+    "description": "Nahkampfkills gegen eingefrorene Gegner gewähren 2 Schildpunkte"
   },
   "jokerGiant": {
     "name": "RIESE",
-    "description": "Du bist groß. Du erhältst Gesundheit, Waffenschaden und Zauber-Abklingzeitverringerung."
+    "description": "Du bist groß. Du erhältst Gesundheit, Waffenschaden und Zauber-Abklingzeitverringerung"
   },
   "jokerGlassCannon": {
     "name": "GLASKANONE",
@@ -497,15 +505,15 @@
   },
   "jokerGoliath": {
     "name": "GOLIATH",
-    "description": "Du bist größer. Du erhältst +25 % TP."
+    "description": "Du bist größer. Du erhältst +25 % TP"
   },
   "jokerGreatWall": {
     "name": "GROSSE MAUER",
-    "description": "Verringert sämtlichen erlittenen Schaden um 10 %, wenn mit einem Schild belegt."
+    "description": "Verringert sämtlichen erlittenen Schaden um 10 %, wenn mit einem Schild belegt"
   },
   "jokerHeadBang": {
     "name": "HEADBANGEN",
-    "description": "+30 % Schwachpunktschaden."
+    "description": "+30 % Schwachpunktschaden"
   },
   "jokerHeadshotRefund": {
     "name": "SCHWACHPUNKT-ERSTATTUNG",
@@ -529,11 +537,11 @@
   },
   "jokerHitMe": {
     "name": "TRIFF MICH",
-    "description": "Heile dich 20 Sek. lang um 0,75 TP pro Sekunde, nachdem du getroffen wurdest"
+    "description": "Heile dich 20 Sek. lang um 0,75 TP pro Sekunde, nachdem du TP-Schaden erlitten hast"
   },
   "jokerHoarder": {
     "name": "HORTER",
-    "description": "+15 % Chance, dass beim Sammeln eines Jokers ein anderer zufälliger erscheint"
+    "description": "+20 % Chance, dass beim Sammeln eines Jokers ein anderer zufälliger erscheint"
   },
   "jokerHomingBurst": {
     "name": "ZIELSUCH-SCHUB",
@@ -541,19 +549,19 @@
   },
   "jokerHop": {
     "name": "HÜPFER",
-    "description": "+20 % Sprunghöhe."
+    "description": "+20 % Sprunghöhe"
   },
   "jokerHoverPack": {
-    "name": "SCHWEBEPACK",
-    "description": "Der Sturzangriff wird durch einen Schwebeschub ersetzt, der Treibstoff kostet und dich zu deiner Primärwaffe wechseln lässt"
+    "name": "SCHWEBE-PACK",
+    "description": "Sturzflug wird durch einen Schwebeschub ersetzt, der Treibstoff kostet und auf deine Primärwaffe umschaltet"
   },
   "jokerJokheal": {
     "name": "MEDI-KARTE",
-    "description": "Das Aufheben eines Jokers stellt zusätzliche +35 TP wieder her."
+    "description": "Das Aufheben eines Jokers stellt zusätzliche +35 TP wieder her"
   },
   "jokerJumpStar": {
     "name": "SPRUNGSTERN",
-    "description": "+2 Sprünge, während du Sheriffsterne hältst."
+    "description": "+2 Sprünge, während du Sheriffsterne hältst"
   },
   "jokerKnuckleDown": {
     "name": "NIEDERKNÖCHELN",
@@ -561,11 +569,11 @@
   },
   "jokerLastDance": {
     "name": "LETZTER TANZ",
-    "description": "Wenn du 30 % oder weniger TP hast, erhältst du +30 % Bewegungstempo."
+    "description": "Wenn du 30 % oder weniger TP hast, erhältst du +30 % Bewegungstempo"
   },
   "jokerLastStand": {
     "name": "LETZTES GEFECHT",
-    "description": "Wenn du 30 % oder weniger TP hast, verringert sich sämtlicher erlittener Schaden um 30 % und du erhältst 10 % Nahkampf-Lebensraub."
+    "description": "Wenn du 30 % oder weniger TP hast, verringert sich sämtlicher erlittener Schaden um 30 % und du erhältst 10 % Nahkampf-Lebensraub"
   },
   "jokerLazy": {
     "name": "FAULPELZ",
@@ -587,6 +595,10 @@
     "name": "MONDSCHWERKRAFT",
     "description": "-25 % Schwerkraft"
   },
+  "jokerLuckySeven": {
+    "name": "GLÜCKLICHE SIEBEN",
+    "description": "+7 % Glück"
+  },
   "jokerLuckyStrike": {
     "name": "GLÜCKSSCHUSS",
     "description": "+10 % Chance, pro Treffer doppelten Schaden zu verursachen"
@@ -605,11 +617,11 @@
   },
   "jokerMagicFriendship": {
     "name": "MAGISCHE FREUNDSCHAFT",
-    "description": "Erhalte passiv 0,5 TP pro Sekunde zurück, wenn du in der Nähe von Verbündeten bist"
+    "description": "Du gewinnst passiv 0,5 TP pro Sekunde, solange du dich in der Nähe von Verbündeten befindest"
   },
   "jokerMagicReload": {
     "name": "MAGISCHES NACHLADEN",
-    "description": "Lädt deine Waffe nach dem Wirken eines Zaubers automatisch nach."
+    "description": "Lädt deine Waffe nach dem Wirken eines Zaubers automatisch nach"
   },
   "jokerMarkAce": {
     "name": "MARKIER-ASS",
@@ -621,7 +633,7 @@
   },
   "jokerOneTrick": {
     "name": "JOKER-TRICK",
-    "description": "Erhalte +7 % Schaden und Angriffstempo für jede mit der Waffe ausgerüstete unterschiedliche Joker-Seltenheit."
+    "description": "Erhalte +7 % Schaden und Angriffstempo für jede mit der Waffe ausgerüstete unterschiedliche Joker-Seltenheit"
   },
   "jokerOverBlast": {
     "name": "ÜBERLASTEN",
@@ -629,7 +641,7 @@
   },
   "jokerOverDraw": {
     "name": "ÜBERZIEHEN",
-    "description": "Lade 2 Sek. lang auf, um 3 Pfeile in einem Kegel abzuschießen. Angriffstempo verringert das Aufladetempo."
+    "description": "Lade 2 Sek. lang auf, um 3 Pfeile in einem Kegel abzuschießen. Angriffstempo verringert das Aufladetempo"
   },
   "jokerPanicAttack": {
     "name": "PANIKATTACKE",
@@ -649,7 +661,7 @@
   },
   "jokerPigshot": {
     "name": "SCHWEINESCHUSS",
-    "description": "+5 % Chance, beim Aufprall ein Schwein zu erzeugen. Greif es an, damit es hochgeht."
+    "description": "+5 % Chance, beim Aufprall ein Schwein zu erzeugen. Greif es an, damit es hochgeht"
   },
   "jokerPlasticDuck": {
     "name": "GUMMIENTE",
@@ -661,7 +673,7 @@
   },
   "jokerPricklyPear": {
     "name": "KAKTUSFEIGE",
-    "description": "Wenn deine TP getroffen werden, erleidet der Angreifer denselben Schaden +15."
+    "description": "Wenn deine TP getroffen werden, erleidet der Angreifer denselben Schaden +15"
   },
   "jokerQuickDraw": {
     "name": "SCHNELLWECHSEL",
@@ -671,13 +683,17 @@
     "name": "RAGE",
     "description": "Beim Erreichen von 25 % TP entfesselst du eine Welle, die Feinde in der Nähe verbrennt (Abklingzeit: 60 Sek.)"
   },
+  "jokerRaisedStakes": {
+    "name": "HÖHERE EINSÄTZE",
+    "description": "Erhalte bis zu +30 % Glück, je niedriger deine TP sind"
+  },
   "jokerRampage": {
     "name": "RANDALE",
     "description": "Erhalte 5 % Nachladetempo pro Kill für 10 Sek., bis zu 100 %"
   },
   "jokerRelentless": {
     "name": "UNERBITTLICH",
-    "description": "Wenn du 30 % oder weniger TP hast, verursachst du +30 % Schaden."
+    "description": "Wenn du 30 % oder weniger TP hast, verursachst du +30 % Schaden"
   },
   "jokerReloadMastery": {
     "name": "NACHLADEMEISTERSCHAFT",
@@ -705,11 +721,11 @@
   },
   "jokerScavengerStar": {
     "name": "PLÜNDERSTERN",
-    "description": "Erhalte +100 % Aufhebenreichweite. Erhalte +30 % Bewegungstempo, während du Sheriffsterne hältst."
+    "description": "Erhalte +100 % Aufhebenreichweite. Erhalte +30 % Bewegungstempo, während du Sheriffsterne hältst"
   },
   "jokerScoutsHonor": {
     "name": "PFADFINDEREHRE",
-    "description": "Nach 10 Sek. ohne erlittenen Schaden wird dein Schild auf mindestens 10 Schildpunkte gesetzt."
+    "description": "Nach 10 Sek. ohne erlittenen Schaden wird dein Schild auf mindestens 10 Schildpunkte gesetzt"
   },
   "jokerScrubBullet": {
     "name": "PUTZFRAU",
@@ -733,7 +749,7 @@
   },
   "jokerSkyLash": {
     "name": "HIMMELSPEITSCHE",
-    "description": "Der aufgeladene Angriff gewährt +50 % Bewegungstempo und lässt dich fliegen."
+    "description": "Der aufgeladene Angriff gewährt +50 % Bewegungstempo und lässt dich fliegen"
   },
   "jokerSlowAndSteady": {
     "name": "LANGSAM, ABER SICHER",
@@ -741,7 +757,7 @@
   },
   "jokerSnackAPunch": {
     "name": "FAUSTSNACK",
-    "description": "Nahkampfkills gewähren dir 1 Schildpunkt."
+    "description": "Nahkampfkills gewähren dir 1 Schildpunkt"
   },
   "jokerSoulEater": {
     "name": "SEELENERNTER",
@@ -789,19 +805,19 @@
   },
   "jokerThickSkin": {
     "name": "DICKES FELL",
-    "description": "Verringert sämtlichen erlittenen Schaden um 20 %, aber verringert erhaltene Heilung um 30 %."
+    "description": "Verringert sämtlichen erlittenen Schaden um 20 %, aber verringert erhaltene Heilung um 30 %"
   },
   "jokerTinMan": {
     "name": "BLECHMANN",
-    "description": "Überschüssige Heilung wird in Schildpunkte umgewandelt (bis zu +15 SP)."
+    "description": "Überschüssige Heilung wird in Schildpunkte umgewandelt (bis zu +15 SP)"
   },
   "jokerToolBox": {
     "name": "WERKZEUGKASTEN",
-    "description": "Support-Aufhebungen sind deaktiviert. Dein Support wird nach 90 Sek. automatisch aufgefüllt."
+    "description": "Support-Aufhebungen sind deaktiviert. Dein Support wird nach 90 Sek. automatisch aufgefüllt"
   },
   "jokerTrailPack": {
-    "name": "SPURPACK",
-    "description": "Deine Jetpack-Spur hinterlässt Elementpfützen"
+    "name": "SPUREN-PACK",
+    "description": "Deine Jetpack-Spur hinterlässt Elementarpfützen"
   },
   "jokerTweakDealer": {
     "name": "JOKER-HÄNDLER",
@@ -809,7 +825,7 @@
   },
   "jokerUltraDraw": {
     "name": "ULTRAZIEHEN",
-    "description": "Lade 4 Sek. lang auf, um einen starken explosiven Pfeil abzuschießen. Angriffstempo verringert das Aufladetempo."
+    "description": "Lade 4 Sek. lang auf, um einen starken explosiven Pfeil abzuschießen. Angriffstempo verringert das Aufladetempo"
   },
   "jokerUpgradeAccuracy": {
     "name": "Genauigkeit"
@@ -854,16 +870,19 @@
     "name": "Flugdauer"
   },
   "jokerUpgradeJetpackForce": {
-    "name": "Steigkraft"
+    "name": "Auftriebskraft"
   },
   "jokerUpgradeJetpackFuel": {
-    "name": "Treibstoffmunition"
+    "name": "Treibstoffmuni"
   },
   "jokerUpgradeJumpHeight": {
     "name": "Sprunghöhe"
   },
   "jokerUpgradeLifesteal": {
     "name": "Lebensraub"
+  },
+  "jokerUpgradeLuck": {
+    "name": "Glück"
   },
   "jokerUpgradeReloadSpeed": {
     "name": "Nachladetempo"
@@ -885,11 +904,11 @@
   },
   "jokerVampire": {
     "name": "VAMPIR",
-    "description": "Die Waffe erhält +4 % Lebensraub"
+    "description": "Die Waffe erhält +3 % Lebensraub"
   },
   "jokerWeakLink": {
     "name": "SCHWACHES GLIED",
-    "description": "+35 % Schwachpunktschaden, aber -20 % Schaden bei normalen Treffern."
+    "description": "+35 % Schwachpunktschaden, aber -20 % Schaden bei normalen Treffern"
   },
   "jokerWellFed": {
     "name": "WOHLGENÄHRT",
