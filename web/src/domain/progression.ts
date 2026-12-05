@@ -28,8 +28,9 @@ export function uniqueUnlockLevel(joker: Joker): number | null {
 
 export function requirements(loadout: Loadout): Requirements {
   const pointsUsed = upgradePointsUsed(loadout)
-  const pointsBought = clamp(pointsUsed - RULES.upgradePointsFromLevels.value, 0, RULES.prestigeUpgradePoint.value.max)
-  const pointsLevel = Math.max(1, (pointsUsed - pointsBought) * RULES.levelsPerUpgradePoint.value)
+  const pointsBought = clamp(pointsUsed - RULES.baseUpgradePoints.value, 0, RULES.prestigeUpgradePoint.value.max)
+  // The base upgrade slots need no level: only the bought ones do, through the prestiges.
+  const pointsLevel = 1
 
   const slotLevels = RULES.jokerSlotLevels.value
   const slotsUsed = jokerSlotsUsed(loadout)

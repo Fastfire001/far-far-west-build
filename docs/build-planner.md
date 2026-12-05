@@ -27,7 +27,7 @@ The planner:
 - **validates** the build: upgrade points (26 per carrier and a cap per stat), joker budget (16 per carrier), copies
   (`max_equip`), joker compatibility with their carrier, no duplicate spell;
 - **shows the minimum level and the number of prestiges needed** for each carrier (hero, main weapon, sidearm), from
-  the upgrade points and joker slots used, and the Unique jokers chosen (level of the challenge that unlocks them);
+  the upgrade points (beyond 20, through the prestiges) and joker slots used, and the Unique jokers chosen (level of the challenge that unlocks them);
 - **shows the base cooldown of each spell** (hand-entered, see `docs/game-mechanics.md`).
 
 Out of scope:
@@ -92,8 +92,8 @@ Routes are in `web/src/router.ts`, one view per screen in `web/src/views/`:
   `web/src/domain/rules.ts`, each with its source.
 - **Minimum level and prestiges**: only what levels cannot give is bought at the prestige shop (beyond 14 joker slots
   or 20 upgrade points). The game only allows a prestige at level 100 (checked in game on 2026-11-07): as soon as a
-  carrier needs a prestige, its minimum level is 100. Otherwise, it is the level needed for its upgrades, joker slots
-  and Unique jokers.
+  carrier needs a prestige, its minimum level is 100. Otherwise, it is the level needed for its joker slots and Unique
+  jokers: the 20 base upgrade points need no level since 0.4.0.0 (they are bought with gold, out of scope).
 - **Level of Unique jokers**: the level comes from the challenge id (`challengeLvl35…` or `challengeLevel35…`, both
   spellings exist), the weapon from `available_on` (a single carrier per Unique). Do not derive the weapon from the
   challenge id: the Revolver is written `ItemRevolver` there, while its id is `itemPistol`.

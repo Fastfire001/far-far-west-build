@@ -59,6 +59,7 @@
     "description": "Build {name} in Far Far West : its {jokers} compatible jokers, their costs and effects, and its {upgrades} upgrades.",
     "upgrades": "Upgrades",
     "upgradesIntro": "Up to {points} upgrade points : one every 2 levels up to {fromLevels} at level {level}, plus {bought} bought at the prestige shop.",
+    "upgradesSlotsIntro": "todo",
     "stat": "Stat",
     "perPoint": "Per point",
     "maxPoints": "Max points",
