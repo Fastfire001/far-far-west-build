@@ -39,7 +39,7 @@ watchEffect(() => {
 
 const carrierUpgrades = computed(() => upgrades.filter((u) => item.value && u.available_on.includes(item.value)))
 const pointsUsed = computed(() => upgradePointsUsed(loadout.value))
-const levelPoints = RULES.upgradePointsFromLevels.value
+const basePoints = RULES.baseUpgradePoints.value
 
 function openJokers() {
   router.push({ name: 'jokers', params: { carrier: carrier.value }, query: query.value })
@@ -79,7 +79,7 @@ function clear() {
             v-for="n in MAX_UPGRADE_POINTS"
             :key="n"
             class="budget-pill"
-            :class="{ on: n <= pointsUsed, prestige: n > levelPoints }"
+            :class="{ on: n <= pointsUsed, prestige: n > basePoints }"
           />
         </span>
         <span class="count">{{ pointsUsed }}/{{ MAX_UPGRADE_POINTS }}</span>

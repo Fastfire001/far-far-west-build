@@ -14,9 +14,9 @@ describe('requirements', () => {
     expect(requirements(loadout(0, 0))).toMatchObject({ level: 1, prestiges: 0 })
   })
 
-  it('gives 1 upgrade point every 2 levels, 20 at level 40', () => {
-    expect(requirements(loadout(1, 0)).level).toBe(2)
-    expect(requirements(loadout(20, 0)).level).toBe(40)
+  it('needs no level for the 20 base upgrade points', () => {
+    expect(requirements(loadout(1, 0)).level).toBe(1)
+    expect(requirements(loadout(20, 0))).toMatchObject({ level: 1, prestiges: 0 })
   })
 
   it('uses the joker slot levels of the game', () => {
@@ -28,7 +28,7 @@ describe('requirements', () => {
   it('buys at the prestige shop only what levels cannot give, at the max level', () => {
     const result = requirements(loadout(22, 0))
     expect(result).toMatchObject({ level: 100, prestiges: 1 })
-    expect(result.upgradePoints).toEqual({ used: 22, bought: 2, level: 40 })
+    expect(result.upgradePoints).toEqual({ used: 22, bought: 2, level: 1 })
     expect(requirements(loadout(0, 15))).toMatchObject({ level: 100, prestiges: 1 })
   })
 

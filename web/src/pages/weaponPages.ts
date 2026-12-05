@@ -50,13 +50,11 @@ function loadoutSections(ctx: Context, carrier: string): Html {
   const uniques = sortJokers(carrierJokers.filter((j) => uniqueUnlockLevel(j) !== null)).sort(
     (a, b) => uniqueUnlockLevel(a)! - uniqueUnlockLevel(b)!,
   )
-  const fromLevels = RULES.upgradePointsFromLevels.value
   return html`
 <h2>${ctx.t('weapon.upgrades')}</h2>
-<p>${ctx.t('weapon.upgradesIntro', {
+<p>${ctx.t('weapon.upgradesSlotsIntro', {
     points: MAX_UPGRADE_POINTS,
-    fromLevels,
-    level: fromLevels * RULES.levelsPerUpgradePoint.value,
+    base: RULES.baseUpgradePoints.value,
     bought: RULES.prestigeUpgradePoint.value.max,
   })}</p>
 <div class="table-wrap"><table>

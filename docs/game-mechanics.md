@@ -75,7 +75,11 @@ joker budget. The utility has neither upgrades nor jokers.
 
 ## Stat upgrades (`upgrades.json`)
 
-- **1 point every 2 levels** since update 644, up to **20 points at level 40**.
+- **20 base points**, bought with gold since 0.4.0.0 (Merry Fishmas patch notes), at **any level**: a newly
+  unlocked weapon can buy its 20 base slots right away. They are no longer tied to a stat: the points are spread
+  freely over the upgrades and moved at will. From update 644 to 0.4.0.0 they were earned by levels (1 point every
+  2 levels, 20 at level 40); points earned that way stay unlocked. The patch notes only speak of weapons; the hero is
+  assumed to follow the same rule, since its build is now made at the gunsmith shop too.
 - **+6 points** can be bought at the prestige shop → **26 points** per carrier, hero included.
 - Each upgrade has a name (`name`), a value per point (`value`), a maximum number of points (`max_slots`), a gold
   price per point (`gold_cost`, out of scope for now), the ids of the carriers that have it (`available_on`) and
@@ -251,7 +255,7 @@ Others:
 - [farfarwest.wiki.gg](https://farfarwest.wiki.gg/): elements available on sidearms, spell unlock levels (not
   used), spell cooldowns (`manual.json`, cross-checked with wikily.gg).
 - [Early Access Update 1 patch notes (V644)](https://steamcommunity.com/app/3124540/discussions/0/837250028234942852/):
-  upgrades every 2 levels, jokers unlocked between levels 1 and 100, 6 bonus upgrade points.
+  upgrades every 2 levels (until 0.4.0.0), jokers unlocked between levels 1 and 100, 6 bonus upgrade points.
 - [wikily.gg spell pages](https://wikily.gg/far-far-west/spells/): spell cooldowns (`manual.json`).
 - [wikily.gg build planner](https://wikily.gg/far-far-west/build-planner/new): prestige shop (costs, caps, formula
   for the prestiges needed). License not stated: used to cross-check, its data is not copied into `data/`.

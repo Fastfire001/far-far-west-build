@@ -11,17 +11,14 @@ export interface Rule<T> {
 }
 
 export const RULES = {
-  /** One upgrade point every 2 levels: point n is unlocked at level 2n. */
-  levelsPerUpgradePoint: {
-    value: 2,
-    status: 'confirmed',
-    source: 'patch notes V644; game text ST_UI_Upgrades_Description',
-  },
-  /** Upgrade points given by levels: 20 at level 40. */
-  upgradePointsFromLevels: {
+  /**
+   * Base upgrade slots: bought with gold as soon as the carrier is unlocked, at any level (no longer earned by
+   * levels since 0.4.0.0).
+   */
+  baseUpgradePoints: {
     value: 20,
     status: 'confirmed',
-    source: 'patch notes V644; game text ST_UI_Equipment_AmountUpgrades',
+    source: 'patch notes 0.4.0.0 (Merry Fishmas); game text ST_UI_Equipment_AmountUpgrades',
   },
   /** Joker slots given by levels, and the level unlocking each one. */
   jokerSlotLevels: {
@@ -59,5 +56,5 @@ export const RULES = {
   spellSlots: { value: 3, status: 'confirmed', source: 'game (Q, E, C keys)' },
 } as const satisfies Record<string, Rule<unknown>>
 
-export const MAX_UPGRADE_POINTS = RULES.upgradePointsFromLevels.value + RULES.prestigeUpgradePoint.value.max
+export const MAX_UPGRADE_POINTS = RULES.baseUpgradePoints.value + RULES.prestigeUpgradePoint.value.max
 export const MAX_JOKER_SLOTS = RULES.jokerSlotLevels.value.length + RULES.prestigeJokerSlot.value.max
