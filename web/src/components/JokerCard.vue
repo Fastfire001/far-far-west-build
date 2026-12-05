@@ -1,8 +1,8 @@
 <script setup lang="ts">
 // A joker as a card in the game's format, in the colour of its rarity: slot cost as dots, copies equipped, name, icon
 // (also faded in two corners, as in the game), description, max copies and the level that unlocks a Unique joker. A button in the jokers catalog, a plain block in the slots' hover preview.
-// In the catalog, hovering the card with the mouse (or focusing it with the keyboard) shows its tags over it, shifted
-// to the right as in the game (to the left when there is no room).
+// In the catalog, hovering the card with the mouse (or focusing it with the keyboard) shows its tags beside it: on the
+// right, or on the left when there is no room.
 import { nextTick, onBeforeUnmount, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Joker } from '@/domain/gameData'
@@ -41,9 +41,8 @@ async function showTags(target: EventTarget | null) {
   const tags = tagsElement.value
   if (!tags || !tagsPosition.value) return
   const { offsetWidth: w, offsetHeight: h } = tags
-  const right = card.left + card.width * 0.55
-  const left = right + w <= innerWidth - GAP ? right : card.left + card.width * 0.45 - w
-  const top = Math.min(card.top + card.height * 0.45, innerHeight - GAP - h)
+  const left = card.right + GAP + w <= innerWidth - GAP ? card.right + GAP : card.left - GAP - w
+  const top = Math.min(Math.max(card.top + card.height / 2 - h / 2, GAP), innerHeight - GAP - h)
   tagsPosition.value = { left: Math.max(left, GAP), top: Math.max(top, GAP) }
 }
 function onPointerEnter(event: PointerEvent) {

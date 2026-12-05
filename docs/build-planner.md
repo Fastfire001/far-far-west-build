@@ -63,8 +63,8 @@ Routes are in `web/src/router.ts`, one view per screen in `web/src/views/`:
   also kept by the Jokers screen): a banner says so, with an EQUIP button.
 - **Jokers**: rarity tabs named as in the game, plus a search on the name and description in the current language;
   cards in the game's format. Clicking a card adds a copy if it fits; a card that does not fit has a red frame.
-  Hovering a card with the mouse, or focusing it with the keyboard, shows the game's tags over it, shifted to the
-  right as in the game (max copies, diminishing returns, Luck…; see `joker-tags.json` in `docs/game-mechanics.md`).
+  Hovering a card with the mouse, or focusing it with the keyboard, shows the game's tags beside it, on the right or,
+  without room, on the left (max copies, diminishing returns, Luck…; see `joker-tags.json` in `docs/game-mechanics.md`).
   Not on touch screens, where a tap adds the joker.
 - **Joker slots** (Customize and Jokers): hovering an equipped joker with the mouse, or focusing it with the keyboard,
   shows its card beside the slots, with its tags under it. Not on touch screens, where a tap removes the joker.

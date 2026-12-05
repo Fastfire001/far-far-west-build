@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "ABNEHMENDE WIRKUNG\n3 Sek. / 6 Sek. / 9 Sek. / 10 Sek."
+  },
+  "Tag_DR_Coinflip": {
+    "text": "ABNEHMENDE WIRKUNG\nSieg: +100 % / +150 % / +190 %\nNiederlage: -50 % / -75 % / -90 %"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "ABNEHMENDE WIRKUNG\n30 % / 45 % / 52 % / 56 %"
+  },
+  "Tag_DR_Execute": {
+    "text": "ABNEHMENDE WIRKUNG\n20 % / 30 % / 35 %"
+  },
+  "Tag_DR_Gravity": {
+    "text": "Alle Effekte, die die Schwerkraft verringern, addieren sich mit abnehmender Wirkung"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "ABNEHMENDE WIRKUNG\n10 % / 20 % / 25 % / 30 % / 35 %"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "ABNEHMENDE WIRKUNG\n20 % / 40 % / 50 % / 55 %"
+  },
+  "Tag_DR_LastStand": {
+    "text": "ABNEHMENDE WIRKUNG\nErlittener Schaden: -30 % / -50 % / -60 % / -65 %\nNahkampflebensraub: 10 % / 20 % / 25 % / 30 %"
+  },
+  "Tag_DR_Lunge": {
+    "text": "ABNEHMENDE WIRKUNG\n15 % / 30 % / 45 % / 55 %"
+  },
+  "Tag_DR_Rage": {
+    "text": "ABNEHMENDE WIRKUNG\nAbklingzeit: 60 Sek. / 30 Sek. / 20 Sek. / 15 Sek. / 10 Sek."
+  },
+  "Tag_DR_Riposte": {
+    "text": "ABNEHMENDE WIRKUNG\n+100 % / +200 % / +225 % / +250 %"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "ABNEHMENDE WIRKUNG\n30 % / 60 % / 90 % / 115 % / 135 % / 155 %"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "ABNEHMENDE WIRKUNG\n50 % / 100 % / 140 % / 180 % / 215 % / 250 % / 280 % / 310 %"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "ABNEHMENDE WIRKUNG\nAbklingzeit: 180 Sek. / 120 Sek. / 90 Sek. / 60 Sek. / 40 Sek. / 30 Sek."
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "ABNEHMENDE WIRKUNG\nGenauigkeit: 25 % / 50 % / 60 % / 70 %\nAngriffstempo: -10 % / -20 % / -25 % / -30 %"
+  },
+  "Tag_DR_Speedster": {
+    "text": "ABNEHMENDE WIRKUNG\nBis zu +40 % / +80 % / +100 %"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "Alle Zauber-Abklingzeitverringerungen addieren sich mit abnehmender Wirkung, bis zu -90 %"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "ABNEHMENDE WIRKUNG\nZauber-Abklingzeit: -30 % / -51 % / -66 % / -76 %\nGesundheit: -30 % / -60 % / -90 % / -90 %"
+  },
+  "Tag_Effect_Giant": {
+    "text": "Der Gesundheitsbonus endet bei 4 Stapeln"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "Jede Kugel prallt pro Kopie noch einmal ab"
+  },
+  "Tag_Luck": {
+    "text": "Dein Glück vervielfacht die Gewinnchancen dieses Jokers"
+  },
+  "Tag_Stack0": {
+    "text": "Nicht stapelbar"
+  },
+  "Tag_Stack2": {
+    "text": "Bis zu 2-mal stapelbar"
+  },
+  "Tag_Stack3": {
+    "text": "Bis zu 3-mal stapelbar"
+  },
+  "Tag_Stack4": {
+    "text": "Bis zu 4-mal stapelbar"
+  },
+  "Tag_Stack5": {
+    "text": "Bis zu 5-mal stapelbar"
+  },
+  "Tag_Stack6": {
+    "text": "Bis zu 6-mal stapelbar"
+  },
+  "Tag_Stack8": {
+    "text": "Bis zu 8-mal stapelbar"
+  },
   "itemAcid": {
     "name": "Säure",
     "description": "Offensiv – Verlangsame Gegner und bringe das Schlachtfeld zum Korrodieren"
