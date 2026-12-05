@@ -1,6 +1,7 @@
 // Typed access to the game data extracted into data/ (see docs/game-mechanics.md).
 // Kept free of Vue so that the build rules can be unit-tested on their own.
 import equipmentJson from '@data/equipment.json'
+import jokerTagsJson from '@data/joker-tags.json'
 import jokersJson from '@data/jokers.json'
 import manualJson from '@data/manual.json'
 import metaJson from '@data/meta.json'
@@ -52,6 +53,18 @@ export interface Joker {
   unlocked_by: string | null
   can_drop_in_mission: boolean
   droppable: boolean
+  /** Ids of the tags the game shows when the card is hovered (in jokerTags), in the game's order. */
+  tags: string[]
+}
+
+/** A tag shown next to a joker's card when it is hovered: max copies, diminishing returns, Luck… */
+export interface JokerTag {
+  /** Key of its text in the game's string table, e.g. Tag_Stack3. */
+  id: string
+  /** May contain line breaks: "DIMINISHING RETURNS" then the values. */
+  text: string
+  /** Colour of the icon, as #rrggbb. */
+  color: string
 }
 
 export interface Upgrade {
@@ -85,6 +98,7 @@ export const spellSchools = spellsJson.schools as SpellSchool[]
 export const spells = spellsJson.spells as Spell[]
 export const jokers = jokersJson as Joker[]
 export const upgrades = upgradesJson as Upgrade[]
+export const jokerTags = jokerTagsJson as JokerTag[]
 export const progression = progressionJson as Progression
 
 /** Base cooldown of each spell in seconds, hand-entered from the wikis (data/manual.json): may be missing. */
@@ -109,3 +123,4 @@ export const spellSchoolById = byId(spellSchools)
 export const spellById = byId(spells)
 export const jokerById = byId(jokers)
 export const upgradeById = byId(upgrades)
+export const jokerTagById = byId(jokerTags)

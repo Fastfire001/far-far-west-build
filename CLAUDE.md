@@ -19,7 +19,7 @@ tools that generate both, and the web application (Vue 3 + TypeScript + Vite, st
 - `assets/`: the images, from two sources, by order of priority (see "Images" in `docs/build-planner.md`):
   hand-made images at the root of `assets/` (`og-image.png` for link previews, `favicon.svg`) and `game/` (extracted
   from the game). A hand-made image with the same path is used instead of the game's. Icons are `icons/<type>/<id>.png` (or `.svg`), one per item of `data/` sorted by
-  type (`hero`, `weapons`, `utilities`, `jokers`, `upgrades`, `schools`, `spells`): `assets/game/icons/` has them
+  type (`hero`, `weapons`, `utilities`, `jokers`, `upgrades`, `schools`, `spells`, `tags`): `assets/game/icons/` has them
   all, **generated** by `bin/extract-game` (do not edit them by hand).
 - `web/`: the application (Vue 3, TypeScript, Vite, Pinia, vue-i18n, Vitest tests). It reads `data/` (alias `@data`)
   and `assets/` directly. `src/domain/`: typed data and build rules, in plain TypeScript without Vue, so they

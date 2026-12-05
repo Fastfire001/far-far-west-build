@@ -7,7 +7,7 @@ and made several wiki pages outdated.
 ## Data sources
 
 All of `data/` is extracted from the **game files** (local install) by `bin/extract-game`: `equipment.json`,
-`spells.json`, `jokers.json`, `upgrades.json`, `progression.json`, `meta.json` (game version and extraction date),
+`spells.json`, `jokers.json`, `joker-tags.json`, `upgrades.json`, `progression.json`, `meta.json` (game version and extraction date),
 `share-ids.json` (stable numbers of the ids for share links, only appended to, see "Saving and sharing" in
 `docs/build-planner.md`) and the translations in `i18n/`, as well as the icons of `assets/game/icons/`. The extracted files stay in `.cache/`
 (not versioned); only the values the planner needs go into `data/`, and the icons it shows into `assets/game/icons/`. The one exception is `data/manual.json`, entered by hand (see "Hand-entered data").
@@ -43,6 +43,11 @@ joker budget. The utility has neither upgrades nor jokers.
 - `slot_cost`: cost in slots. Normal 1, Fine 2, Prime 3, Mythic 4, Legendary 5; Unique jokers cost 2 to 6 depending
   on the card (Mindshot 6, Hover Pack 5, Ultra Draw 4, Eco Trick and Swamp Trick 2…).
 - `max_equip`: maximum number of copies of the same joker on a carrier.
+- `tags`: ids of the tags the game shows next to the card when it is hovered (since 0.4.0.0), in the game's order.
+  They are in `joker-tags.json`: `id` (the key of its text in `ST_Tweaks`, e.g. `Tag_Stack3`), `text` and `color`
+  (of its icon, `#ff0000` for "Does not stack"). A tag is shared by many jokers: max copies ("Stacks up to 3
+  copies"), diminishing returns ("DIMINISHING RETURNS" then one value per copy, on several lines), Luck ("Your Luck
+  multiplies this joker's odds")… In 0.4.0.0, 63 jokers have tags, 28 different ones.
 - `available_on`: `["itemHero"]` for a hero joker, otherwise the ids of the compatible weapons.
 - **How to get them**:
   - `can_be_bought` / `can_be_gambled`: can be bought in the lobby, or won at the slot machine (gamba);
@@ -141,7 +146,7 @@ never touches this file: check it by hand after each game update (`checked_for_v
 - The game is translated into **15 languages**: de-DE, en-US, es-419, es-ES, fr-FR, it-IT, ja-JP, ko-KR, pl-PL,
   pt-BR, ru-RU, tr-TR, uk-UA, zh-CN, zh-TW. Full coverage: every name and description in `data/` is translated.
 - One file per language, `i18n/<language>.json`: `{id: {name, description}}` for equipment, schools, spells, jokers
-  and upgrades (upgrades only have a name). `en-US.json` repeats the texts of the main files. A missing translation
+  and upgrades (upgrades only have a name), and `{id: {text}}` for joker tags. `en-US.json` repeats the texts of the main files. A missing translation
   is simply absent: the planner then falls back to English.
 - Texts are kept as in the game, quirks included: 23 Japanese names contain a line break (`\n`) to fit on the cards,
   and two German jokers have the same name (`SEELENERNTER`).
@@ -189,8 +194,8 @@ extraction. In 0.3.0.11, `isEnabled` moved to the front and `isAffectedByLuck` (
 the end: with the new field first instead, the table still decoded to its end but every joker came out disabled. The
 same update added work-in-progress Luck rows (`jokerUpgradeLuck`, `jokerLuckySeven`…, disabled), some with a literal
 text (FText history 0) instead of a string table entry. In 0.4.0.0, `S_PlayerJokers` got a last field, `tags` (an
-array of `/Game/Interfaces/S_Tag`: text, icon, color, the tags shown when hovering a joker: Luck, max stack…, decoded
-but not used), and the `associatedItemBlueprint` of `S_PlayerItems` became a soft reference (`FSoftObjectPath`:
+array of `/Game/Interfaces/S_Tag`: text, icon, color, the tags shown when hovering a joker, written to
+`joker-tags.json`; the extraction stops if a tag has a literal text instead of a string table entry), and the `associatedItemBlueprint` of `S_PlayerItems` became a soft reference (`FSoftObjectPath`:
 package and asset names, then a sub-path string) instead of an index in the import map. The field order of a struct
 used by a field (`S_Tag`) is read the same way, with the extractor's `names:` and `imports:` modes on the struct's
 asset.
@@ -199,7 +204,9 @@ asset.
 `DT_PlayerJokers`, which the extractor's `imports:` mode resolves). An item's row names its Blueprint
 (`associatedItemBlueprint`), whose import map holds the item's small icon (`/Game/Textures/Icons/...`) and, for
 weapons and schools, a large one (`T_WeaponIconLarge_...`, `T_IconLarge_...`): the small one is kept, the large one
-only when it is the only one (the hero, `T_PlayerIconLarge`). Textures also use unversioned properties: the extractor
+only when it is the only one (the hero, `T_PlayerIconLarge`). A joker tag names its texture too (field `icon` of
+`S_Tag`, in the same import map): only four textures (`T_Icon_StackCap`, `T_DropArrow`, `T_Icon_Luck`,
+`Icon_BulletRicochet`), copied once per tag so that every icon is still found by its id. Textures also use unversioned properties: the extractor
 declares the few the icons serialize (`Mappings()` in `Program.cs`, indexes read from the bytes). A texture with
 another property is skipped with a message ("Unknown property with value N"); if the planner needs it, the
 extraction fails. An item whose Blueprint is in another folder makes it fail too: add the folder to

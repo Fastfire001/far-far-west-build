@@ -1,7 +1,7 @@
 """Builds data/*.json (equipment, spells, jokers, upgrades, progression, meta) and their translations (data/i18n/)
 from assets extracted from the game by tools/game-extract (see bin/extract-game). Also writes the game's own menu
 labels that the planner reuses (data/i18n/ui/) and the name of each language (data/i18n/languages.json). Also copies
-the game's icon of each joker, upgrade, item, spell school and spell to <icons_dir>/<type>/<id>.png.
+the game's icon of each joker, upgrade, item, spell school, spell and joker tag to <icons_dir>/<type>/<id>.png.
 
 Usage: python3 scripts/build_game_data.py <extract_dir> <out_dir> <icons_dir>
 
@@ -322,8 +322,31 @@ rows = {key: row for key, row in decode_data_table("DT_PlayerJokers", "joker", J
         if row["isEnabled"] or key.startswith("jokerUpgrade")}
 
 jokers, upgrades = [], []
+joker_tags = {}  # tag id (its key in ST_Tweaks, e.g. Tag_Stack3) → tag
 joker_import = imports("DT_PlayerJokers")
 textures = {}  # item id → path of its icon texture
+
+
+def tag_ids(row):
+    """Tags shown next to a joker's card when it is hovered in the game (max copies, diminishing returns, Luck...).
+    Each tag is identified by the key of its text in ST_Tweaks: the same tag (text, icon, colour) is shared by many
+    jokers."""
+    ids = []
+    for tag in row["tags"] or []:
+        if not isinstance(tag["text"], dict):
+            raise SystemExit(f"a tag of {row['name']} has a literal text instead of a string table entry")
+        tag_id = tag["text"]["key"]
+        if tag_id not in joker_tags:
+            joker_tags[tag_id] = {
+                "id": tag_id,
+                "text": row_text(tag_id, "text", tag["text"]),
+                # Colour of the tag's icon (red for "Does not stack").
+                "color": srgb_hex(tag["color"] or [0, 0, 0]),
+            }
+            textures[tag_id] = joker_import(tag["icon"])
+        ids.append(tag_id)
+    return ids
+
 for key, row in rows.items():
     textures[key] = joker_import(row["icon"])
     if key.startswith("jokerUpgrade"):
@@ -359,6 +382,8 @@ for key, row in rows.items():
         "unlocked_by": row["associatedChallenge"],
         "can_drop_in_mission": bool(row["canBeRandomlyLooted"]),
         "droppable": bool(row["canBeDroppedInGame"]),
+        # Ids of its tags in joker-tags.json, in the game's order.
+        "tags": tag_ids(row),
     })
 
 
@@ -451,6 +476,7 @@ icon_types = {
     "upgrades": [u["id"] for u in upgrades],
     "schools": [s["id"] for s in spell_schools],
     "spells": [s["id"] for s in spells],
+    "tags": sorted(joker_tags),
 }
 icons = {}  # path in icons_dir → extracted PNG
 for folder, ids in icon_types.items():
@@ -484,6 +510,7 @@ out = {
     "jokers.json": sorted(jokers, key=lambda j: (RARITIES.index(j["rarity"]), j["name"])),
     # Table order: the game lists a carrier's upgrades in that order.
     "upgrades.json": upgrades,
+    "joker-tags.json": sorted(joker_tags.values(), key=lambda t: t["id"]),
     "progression.json": progression,
     "meta.json": meta,
     "share-ids.json": share_ids,
@@ -504,5 +531,6 @@ for name, png in icons.items():
     os.makedirs(os.path.dirname(os.path.join(icons_dir, name)), exist_ok=True)
     shutil.copyfile(png, os.path.join(icons_dir, name))
 print(f"icons {len(icons)}, equipment.json {len(equipment)}, spells.json {len(spells)}, jokers.json {len(jokers)}, upgrades.json {len(upgrades)}, "
+      f"joker-tags.json {len(joker_tags)}, "
       f"joker slot levels {progression['joker_slot_levels']}, translations {sorted(translations)}, "
       f"ui texts {len(UI_TEXTS)}, game version {meta['game_version']}")

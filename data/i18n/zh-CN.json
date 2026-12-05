@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "收益递减\n3 秒/6 秒/9 秒/10 秒"
+  },
+  "Tag_DR_Coinflip": {
+    "text": "收益递减\n赢：+100%/+150%/+190%\n输：-50%/-75%/-90%"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "收益递减\n30%/45%/52%/56%"
+  },
+  "Tag_DR_Execute": {
+    "text": "收益递减\n20%/30%/35%"
+  },
+  "Tag_DR_Gravity": {
+    "text": "所有重力降低效果叠加时收益递减"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "收益递减\n10%/20%/25%/30%/35%"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "收益递减\n20%/40%/50%/55%"
+  },
+  "Tag_DR_LastStand": {
+    "text": "收益递减\n受到的伤害：-30%/-50%/-60%/-65%\n近战攻击生命偷取：10%/20%/25%/30%"
+  },
+  "Tag_DR_Lunge": {
+    "text": "收益递减\n15%/30%/45%/55%"
+  },
+  "Tag_DR_Rage": {
+    "text": "收益递减\n冷却时间：60 秒/30 秒/20 秒/15 秒/10 秒"
+  },
+  "Tag_DR_Riposte": {
+    "text": "收益递减\n+100%/+200%/+225%/+250%"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "收益递减\n30%/60%/90%/115%/135%/155%"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "收益递减\n50%/100%/140%/180%/215%/250%/280%/310%"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "收益递减\n冷却时间：180 秒/120 秒/90 秒/60 秒/40 秒/30 秒"
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "收益递减\n精准度：25%/50%/60%/70%\n攻击速度：-10%/-20%/-25%/-30%"
+  },
+  "Tag_DR_Speedster": {
+    "text": "收益递减\n最高 +40%/+80%/+100%"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "所有法术冷却时间缩减效果叠加时收益递减，最高 -90%"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "收益递减\n法术冷却时间：-30%/-51%/-66%/-76%\n生命值：-30%/-60%/-90%/-90%"
+  },
+  "Tag_Effect_Giant": {
+    "text": "生命值加成在 4 张时达到上限"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "每多一张，每颗子弹额外弹射一次"
+  },
+  "Tag_Luck": {
+    "text": "你的幸运值会成倍提高此奇术卡的触发几率"
+  },
+  "Tag_Stack0": {
+    "text": "不可叠加"
+  },
+  "Tag_Stack2": {
+    "text": "最多可叠加 2 张"
+  },
+  "Tag_Stack3": {
+    "text": "最多可叠加 3 张"
+  },
+  "Tag_Stack4": {
+    "text": "最多可叠加 4 张"
+  },
+  "Tag_Stack5": {
+    "text": "最多可叠加 5 张"
+  },
+  "Tag_Stack6": {
+    "text": "最多可叠加 6 张"
+  },
+  "Tag_Stack8": {
+    "text": "最多可叠加 8 张"
+  },
   "itemAcid": {
     "name": "酸蚀",
     "description": "攻击型 - 减速敌人并腐蚀战场"

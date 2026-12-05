@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "RENDIMENTI DECRESCENTI\n3 s/6 s/9 s/10 s"
+  },
+  "Tag_DR_Coinflip": {
+    "text": "RENDIMENTI DECRESCENTI\nVittoria: +100%/+150%/+190%\nSconfitta: -50%/-75%/-90%"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "RENDIMENTI DECRESCENTI\n30%/45%/52%/56%"
+  },
+  "Tag_DR_Execute": {
+    "text": "RENDIMENTI DECRESCENTI\n20%/30%/35%"
+  },
+  "Tag_DR_Gravity": {
+    "text": "Tutti gli effetti di riduzione della gravità sono cumulabili con rendimenti decrescenti"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "RENDIMENTI DECRESCENTI\n10%/20%/25%/30%/35%"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "RENDIMENTI DECRESCENTI\n20%/40%/50%/55%"
+  },
+  "Tag_DR_LastStand": {
+    "text": "RENDIMENTI DECRESCENTI\nDanni subiti: -30%/-50%/-60%/-65%\nRubavita corpo a corpo: 10%/20%/25%/30%"
+  },
+  "Tag_DR_Lunge": {
+    "text": "RENDIMENTI DECRESCENTI\n15%/30%/45%/55%"
+  },
+  "Tag_DR_Rage": {
+    "text": "RENDIMENTI DECRESCENTI\nTempo di recupero: 60 s/30 s/20 s/15 s/10 s"
+  },
+  "Tag_DR_Riposte": {
+    "text": "RENDIMENTI DECRESCENTI\n+100%/+200%/+225%/+250%"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "RENDIMENTI DECRESCENTI\n30%/60%/90%/115%/135%/155%"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "RENDIMENTI DECRESCENTI\n50%/100%/140%/180%/215%/250%/280%/310%"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "RENDIMENTI DECRESCENTI\nTempo di recupero: 180 s/120 s/90 s/60 s/40 s/30 s"
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "RENDIMENTI DECRESCENTI\nPrecisione: 25%/50%/60%/70%\nVelocità di attacco: -10%/-20%/-25%/-30%"
+  },
+  "Tag_DR_Speedster": {
+    "text": "RENDIMENTI DECRESCENTI\nFino al +40%/+80%/+100%"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "Tutte le riduzioni del tempo di recupero degli incantesimi sono cumulabili con rendimenti decrescenti, fino al -90%"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "RENDIMENTI DECRESCENTI\nTempo di recupero degli incantesimi: -30%/-51%/-66%/-76%\nSalute: -30%/-60%/-90%/-90%"
+  },
+  "Tag_Effect_Giant": {
+    "text": "Il bonus salute si ferma a 4 copie"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "Ogni proiettile rimbalza una volta in più per ogni copia"
+  },
+  "Tag_Luck": {
+    "text": "La tua fortuna moltiplica le probabilità di questo jolly"
+  },
+  "Tag_Stack0": {
+    "text": "Non cumulabile"
+  },
+  "Tag_Stack2": {
+    "text": "Cumulabile fino a 2 copie"
+  },
+  "Tag_Stack3": {
+    "text": "Cumulabile fino a 3 copie"
+  },
+  "Tag_Stack4": {
+    "text": "Cumulabile fino a 4 copie"
+  },
+  "Tag_Stack5": {
+    "text": "Cumulabile fino a 5 copie"
+  },
+  "Tag_Stack6": {
+    "text": "Cumulabile fino a 6 copie"
+  },
+  "Tag_Stack8": {
+    "text": "Cumulabile fino a 8 copie"
+  },
   "itemAcid": {
     "name": "Acido",
     "description": "Offensiva: rallenta i nemici e corrodi il campo di battaglia"

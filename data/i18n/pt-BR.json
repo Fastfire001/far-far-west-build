@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "RENDIMENTOS DECRESCENTES\n3s / 6s / 9s / 10s"
+  },
+  "Tag_DR_Coinflip": {
+    "text": "RENDIMENTOS DECRESCENTES\nVitória: +100% / +150% / +190%\nDerrota: -50% / -75% / -90%"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "RENDIMENTOS DECRESCENTES\n30% / 45% / 52% / 56%"
+  },
+  "Tag_DR_Execute": {
+    "text": "RENDIMENTOS DECRESCENTES\n20% / 30% / 35%"
+  },
+  "Tag_DR_Gravity": {
+    "text": "Todos os efeitos de redução de gravidade se acumulam com rendimentos decrescentes"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "RENDIMENTOS DECRESCENTES\n10% / 20% / 25% / 30% / 35%"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "RENDIMENTOS DECRESCENTES\n20% / 40% / 50% / 55%"
+  },
+  "Tag_DR_LastStand": {
+    "text": "RENDIMENTOS DECRESCENTES\nDano recebido: -30% / -50% / -60% / -65%\nRoubo de vida no corpo a corpo: 10% / 20% / 25% / 30%"
+  },
+  "Tag_DR_Lunge": {
+    "text": "RENDIMENTOS DECRESCENTES\n15% / 30% / 45% / 55%"
+  },
+  "Tag_DR_Rage": {
+    "text": "RENDIMENTOS DECRESCENTES\nTempo de recarga: 60s / 30s / 20s / 15s / 10s"
+  },
+  "Tag_DR_Riposte": {
+    "text": "RENDIMENTOS DECRESCENTES\n+100% / +200% / +225% / +250%"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "RENDIMENTOS DECRESCENTES\n30% / 60% / 90% / 115% / 135% / 155%"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "RENDIMENTOS DECRESCENTES\n50% / 100% / 140% / 180% / 215% / 250% / 280% / 310%"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "RENDIMENTOS DECRESCENTES\nTempo de recarga: 180s / 120s / 90s / 60s / 40s / 30s"
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "RENDIMENTOS DECRESCENTES\nPrecisão: 25% / 50% / 60% / 70%\nVelocidade de ataque: -10% / -20% / -25% / -30%"
+  },
+  "Tag_DR_Speedster": {
+    "text": "RENDIMENTOS DECRESCENTES\nAté +40% / +80% / +100%"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "Todas as reduções do tempo de recarga de feitiços se acumulam com rendimentos decrescentes, até -90%"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "RENDIMENTOS DECRESCENTES\nTempo de recarga de feitiço: -30% / -51% / -66% / -76%\nVida: -30% / -60% / -90% / -90%"
+  },
+  "Tag_Effect_Giant": {
+    "text": "O bônus de vida não passa de 4 cópias"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "Cada bala ricocheteia mais uma vez por cópia"
+  },
+  "Tag_Luck": {
+    "text": "Sua Sorte multiplica as chances desse curinga"
+  },
+  "Tag_Stack0": {
+    "text": "Não é acumulável"
+  },
+  "Tag_Stack2": {
+    "text": "Acumula até 2 cópias"
+  },
+  "Tag_Stack3": {
+    "text": "Acumula até 3 cópias"
+  },
+  "Tag_Stack4": {
+    "text": "Acumula até 4 cópias"
+  },
+  "Tag_Stack5": {
+    "text": "Acumula até 5 cópias"
+  },
+  "Tag_Stack6": {
+    "text": "Acumula até 6 cópias"
+  },
+  "Tag_Stack8": {
+    "text": "Acumula até 8 cópias"
+  },
   "itemAcid": {
     "name": "Ácido",
     "description": "Ofensiva - Desacelera os inimigos e corrói o campo de batalha."

@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "RENDIMIENTOS DECRECIENTES\n3 s / 6 s / 9 s / 10 s"
+  },
+  "Tag_DR_Coinflip": {
+    "text": "RENDIMIENTOS DECRECIENTES\nVictoria: +100% / +150% / +190%\nDerrota: -50% / -75% / -90%"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "RENDIMIENTOS DECRECIENTES\n30% / 45% / 52% / 56%"
+  },
+  "Tag_DR_Execute": {
+    "text": "RENDIMIENTOS DECRECIENTES\n20% / 30% / 35%"
+  },
+  "Tag_DR_Gravity": {
+    "text": "Todos los efectos de reducción de gravedad se acumulan con rendimientos decrecientes"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "RENDIMIENTOS DECRECIENTES\n10% / 20% / 25% / 30% / 35%"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "RENDIMIENTOS DECRECIENTES\n20% / 40% / 50% / 55%"
+  },
+  "Tag_DR_LastStand": {
+    "text": "RENDIMIENTOS DECRECIENTES\nDaño recibido: -30% / -50% / -60% / -65%\nRobo de vida cuerpo a cuerpo: 10% / 20% / 25% / 30%"
+  },
+  "Tag_DR_Lunge": {
+    "text": "RENDIMIENTOS DECRECIENTES\n15% / 30% / 45% / 55%"
+  },
+  "Tag_DR_Rage": {
+    "text": "RENDIMIENTOS DECRECIENTES\nTiempo de recarga: 60 s / 30 s / 20 s / 15 s / 10 s"
+  },
+  "Tag_DR_Riposte": {
+    "text": "RENDIMIENTOS DECRECIENTES\n+100% / +200% / +225% / +250%"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "RENDIMIENTOS DECRECIENTES\n30% / 60% / 90% / 115% / 135% / 155%"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "RENDIMIENTOS DECRECIENTES\n50% / 100% / 140% / 180% / 215% / 250% / 280% / 310%"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "RENDIMIENTOS DECRECIENTES\nTiempo de recarga: 180 s / 120 s / 90 s / 60 s / 40 s / 30 s"
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "RENDIMIENTOS DECRECIENTES\nPrecisión: 25% / 50% / 60% / 70%\nVelocidad de ataque: -10% / -20% / -25% / -30%"
+  },
+  "Tag_DR_Speedster": {
+    "text": "RENDIMIENTOS DECRECIENTES\nHasta un +40% / +80% / +100%"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "Todas las reducciones del tiempo de recarga de los hechizos se acumulan con rendimientos decrecientes, hasta un -90%"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "RENDIMIENTOS DECRECIENTES\nTiempo de recarga del hechizo: -30% / -51% / -66% / -76%\nSalud: -30% / -60% / -90% / -90%"
+  },
+  "Tag_Effect_Giant": {
+    "text": "La bonificación de salud se detiene al llegar a 4 copias"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "Cada bala rebota una vez más por copia"
+  },
+  "Tag_Luck": {
+    "text": "Tu Suerte multiplica las probabilidades de este comodín"
+  },
+  "Tag_Stack0": {
+    "text": "No se acumula"
+  },
+  "Tag_Stack2": {
+    "text": "Se acumula hasta 2 copias"
+  },
+  "Tag_Stack3": {
+    "text": "Se acumula hasta 3 copias"
+  },
+  "Tag_Stack4": {
+    "text": "Se acumula hasta 4 copias"
+  },
+  "Tag_Stack5": {
+    "text": "Se acumula hasta 5 copias"
+  },
+  "Tag_Stack6": {
+    "text": "Se acumula hasta 6 copias"
+  },
+  "Tag_Stack8": {
+    "text": "Se acumula hasta 8 copias"
+  },
   "itemAcid": {
     "name": "Ácido",
     "description": "Ofensiva: hace lentos a los enemigos y corrompe el campo de batalla"
