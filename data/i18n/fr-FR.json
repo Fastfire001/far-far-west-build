@@ -1,4 +1,88 @@
 {
+  "Tag_DR_CastAway": {
+    "text": "RENDEMENTS DÉCROISSANTS\n3 s / 6 s / 9 s / 10 s"
+  },
+  "Tag_DR_Coinflip": {
+    "text": "RENDEMENTS DÉCROISSANTS\nGagné : +100 % / +150 % / +190 %\nPerdu : -50 % / -75 % / -90 %"
+  },
+  "Tag_DR_DeathsDance": {
+    "text": "RENDEMENTS DÉCROISSANTS\n30 % / 45 % / 52 % / 56 %"
+  },
+  "Tag_DR_Execute": {
+    "text": "RENDEMENTS DÉCROISSANTS\n20 % / 30 % / 35 %"
+  },
+  "Tag_DR_Gravity": {
+    "text": "Tous les effets de réduction de gravité se cumulent avec des rendements décroissants"
+  },
+  "Tag_DR_GreatWall": {
+    "text": "RENDEMENTS DÉCROISSANTS\n10 % / 20 % / 25 % / 30 % / 35 %"
+  },
+  "Tag_DR_Hoarder": {
+    "text": "RENDEMENTS DÉCROISSANTS\n20 % / 40 % / 50 % / 55 %"
+  },
+  "Tag_DR_LastStand": {
+    "text": "RENDEMENTS DÉCROISSANTS\nDégâts subis : -30 % / -50 % / -60 % / -65 %\nVol de vie au corps à corps : 10 % / 20 % / 25 % / 30 %"
+  },
+  "Tag_DR_Lunge": {
+    "text": "RENDEMENTS DÉCROISSANTS\n15 % / 30 % / 45 % / 55 %"
+  },
+  "Tag_DR_Rage": {
+    "text": "RENDEMENTS DÉCROISSANTS\nRecharge : 60 s / 30 s / 20 s / 15 s / 10 s"
+  },
+  "Tag_DR_Riposte": {
+    "text": "RENDEMENTS DÉCROISSANTS\n+100 % / +200 % / +225 % / +250 %"
+  },
+  "Tag_DR_RunAndGun": {
+    "text": "RENDEMENTS DÉCROISSANTS\n30 % / 60 % / 90 % / 115 % / 135 % / 155 %"
+  },
+  "Tag_DR_RunAndReload": {
+    "text": "RENDEMENTS DÉCROISSANTS\n50 % / 100 % / 140 % / 180 % / 215 % / 250 % / 280 % / 310 %"
+  },
+  "Tag_DR_SecondWind": {
+    "text": "RENDEMENTS DÉCROISSANTS\nRecharge : 180 s / 120 s / 90 s / 60 s / 40 s / 30 s"
+  },
+  "Tag_DR_SlowAndSteady": {
+    "text": "RENDEMENTS DÉCROISSANTS\nPrécision : 25 % / 50 % / 60 % / 70 %\nVitesse d'attaque : -10 % / -20 % / -25 % / -30 %"
+  },
+  "Tag_DR_Speedster": {
+    "text": "RENDEMENTS DÉCROISSANTS\nJusqu'à +40 % / +80 % / +100 %"
+  },
+  "Tag_DR_SpellCDR": {
+    "text": "Toutes les réductions du temps de recharge des sorts se cumulent avec des rendements décroissants, jusqu'à -90 %"
+  },
+  "Tag_DR_WestWizard": {
+    "text": "RENDEMENTS DÉCROISSANTS\nRecharge des sorts : -30 % / -51 % / -66 % / -76 %\nPV : -30 % / -60 % / -90 % / -90 %"
+  },
+  "Tag_Effect_Giant": {
+    "text": "Le bonus de santé s'arrête à 4 exemplaires"
+  },
+  "Tag_Effect_Ricochet": {
+    "text": "Chaque balle ricoche une fois de plus par exemplaire"
+  },
+  "Tag_Luck": {
+    "text": "Votre Chance multiplie les probabilités de ce joker"
+  },
+  "Tag_Stack0": {
+    "text": "Non cumulable"
+  },
+  "Tag_Stack2": {
+    "text": "Cumulable jusqu'à 2 exemplaires"
+  },
+  "Tag_Stack3": {
+    "text": "Cumulable jusqu'à 3 exemplaires"
+  },
+  "Tag_Stack4": {
+    "text": "Cumulable jusqu'à 4 exemplaires"
+  },
+  "Tag_Stack5": {
+    "text": "Cumulable jusqu'à 5 exemplaires"
+  },
+  "Tag_Stack6": {
+    "text": "Cumulable jusqu'à 6 exemplaires"
+  },
+  "Tag_Stack8": {
+    "text": "Cumulable jusqu'à 8 exemplaires"
+  },
   "itemAcid": {
     "name": "Acide",
     "description": "Offensif - Ralentissez les ennemis et corrodez le champ de bataille"

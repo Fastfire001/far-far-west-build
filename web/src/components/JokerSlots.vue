@@ -4,7 +4,7 @@
 // is linked to the next one and to its neighbour across the line, which in two columns or two rows links every
 // neighbour but makes a single diagonal, from top right to bottom left). Unused circles show the
 // level that unlocks them, or P for the slots bought at the prestige shop. Hovering an equipped joker (or focusing it
-// with the keyboard) shows its card next to the slots.
+// with the keyboard) shows its card next to the slots, with its tags under it.
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Loadout } from '@/domain/build'
@@ -14,6 +14,7 @@ import { iconUrl } from '@/icons'
 import { useLanguageStore } from '@/stores/language'
 import { RARITY_COLORS } from '@/ui/colors'
 import JokerCard from '@/components/JokerCard.vue'
+import JokerTags from '@/components/JokerTags.vue'
 
 const props = withDefaults(
   defineProps<{
@@ -210,6 +211,7 @@ onBeforeUnmount(() => removeEventListener('scroll', hidePreview, { capture: true
         aria-hidden="true"
       >
         <JokerCard :joker="preview.joker" :copies="preview.copies" />
+        <JokerTags :joker="preview.joker" class="preview-tags" />
       </div>
     </Teleport>
   </div>
@@ -270,6 +272,9 @@ onBeforeUnmount(() => removeEventListener('scroll', hidePreview, { capture: true
   position: fixed;
   width: 11.5rem;
   z-index: 10;
+}
+.preview-tags {
+  margin-top: 0.4rem;
 }
 .links {
   left: 0;

@@ -1,14 +1,18 @@
 <script setup lang="ts">
 // A joker as a card in the game's format, in the colour of its rarity: slot cost as dots, copies equipped, name, icon
 // (also faded in two corners, as in the game), description, max copies and the level that unlocks a Unique joker. A button in the jokers catalog, a plain block in the slots' hover preview.
+// In the catalog, hovering the card with the mouse (or focusing it with the keyboard) shows its tags beside it: on the
+// right, or on the left when there is no room.
+import { nextTick, onBeforeUnmount, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Joker } from '@/domain/gameData'
 import { uniqueUnlockLevel } from '@/domain/progression'
 import { iconUrl } from '@/icons'
 import { useLanguageStore } from '@/stores/language'
 import { RARITY_COLORS } from '@/ui/colors'
+import JokerTags from '@/components/JokerTags.vue'
 
-withDefaults(
+const props = withDefaults(
   defineProps<{
     joker: Joker
     /** Copies equipped on the carrier (0: not equipped). */
@@ -22,6 +26,39 @@ withDefaults(
 
 const { t } = useI18n()
 const language = useLanguageStore()
+
+const tagsElement = ref<HTMLElement | null>(null)
+const tagsPosition = ref<{ left: number; top: number } | null>(null)
+const GAP = 12
+
+async function showTags(target: EventTarget | null) {
+  if (props.tag !== 'button' || !props.joker.tags.length || !(target instanceof HTMLElement)) return
+  const card = target.getBoundingClientRect()
+  tagsPosition.value = { left: -9999, top: 0 }
+  // The position is computed once: scrolling would leave the tags behind.
+  addEventListener('scroll', hideTags, { capture: true, passive: true })
+  await nextTick()
+  const tags = tagsElement.value
+  if (!tags || !tagsPosition.value) return
+  const { offsetWidth: w, offsetHeight: h } = tags
+  const left = card.right + GAP + w <= innerWidth - GAP ? card.right + GAP : card.left - GAP - w
+  const top = Math.min(Math.max(card.top + card.height / 2 - h / 2, GAP), innerHeight - GAP - h)
+  tagsPosition.value = { left: Math.max(left, GAP), top: Math.max(top, GAP) }
+}
+function onPointerEnter(event: PointerEvent) {
+  // Touch: a tap adds the joker, the tags would stay stuck on the card.
+  if (event.pointerType === 'mouse') showTags(event.currentTarget)
+}
+function onFocus(event: FocusEvent) {
+  if (event.currentTarget instanceof HTMLElement && event.currentTarget.matches(':focus-visible')) {
+    showTags(event.currentTarget)
+  }
+}
+function hideTags() {
+  tagsPosition.value = null
+  removeEventListener('scroll', hideTags, { capture: true })
+}
+onBeforeUnmount(hideTags)
 </script>
 
 <template>
@@ -32,6 +69,10 @@ const language = useLanguageStore()
     :class="{ equipped: copies > 0, blocked: reason, interactive: tag === 'button' }"
     :style="{ '--rarity': RARITY_COLORS[joker.rarity] }"
     :aria-disabled="tag === 'button' ? Boolean(reason) : undefined"
+    @pointerenter="onPointerEnter"
+    @pointerleave="hideTags"
+    @focus="onFocus"
+    @blur="hideTags"
   >
     <span class="cost" :aria-label="t('jokers.cost', joker.slot_cost)">
       <span v-for="n in joker.slot_cost" :key="n" class="cost-dot" />
@@ -51,6 +92,16 @@ const language = useLanguageStore()
       <img :src="iconUrl(joker.id)" alt="" class="corner-icon" />
     </span>
     <span v-if="reason" class="reason">{{ reason }}</span>
+    <Teleport v-if="tagsPosition" to="body">
+      <div
+        ref="tagsElement"
+        class="card-tags"
+        :style="{ left: `${tagsPosition.left}px`, top: `${tagsPosition.top}px` }"
+        aria-hidden="true"
+      >
+        <JokerTags :joker="joker" />
+      </div>
+    </Teleport>
   </component>
 </template>
 
@@ -149,6 +200,13 @@ const language = useLanguageStore()
   font-family: var(--font-title);
   justify-content: space-between;
   width: 100%;
+}
+.card-tags {
+  max-width: 17rem;
+  pointer-events: none;
+  position: fixed;
+  width: max-content;
+  z-index: 10;
 }
 .reason {
   background: var(--danger);

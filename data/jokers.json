@@ -20,7 +20,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerChickshot",
@@ -51,7 +52,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack2"
+    ]
   },
   {
     "id": "jokerDeadlyStrong",
@@ -69,7 +74,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerExtraChance",
@@ -87,7 +93,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack5"
+    ]
   },
   {
     "id": "jokerFreeCocktail",
@@ -110,7 +119,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerGoldTooth",
@@ -141,7 +151,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerHeavyDrinker",
@@ -159,7 +172,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHeavyWeapon",
@@ -189,7 +203,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHelpingHand",
@@ -207,7 +222,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerKnuckleDown",
@@ -225,7 +241,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLastDance",
@@ -243,7 +260,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLightWeight",
@@ -261,7 +279,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_Gravity"
+    ]
   },
   {
     "id": "jokerMagicReload",
@@ -279,7 +300,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack0"
+    ]
   },
   {
     "id": "jokerPanicAttack",
@@ -310,7 +334,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerPartyShot",
@@ -336,7 +361,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack2"
+    ]
   },
   {
     "id": "jokerPigshot",
@@ -365,7 +394,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerQuickDraw",
@@ -396,7 +428,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerRelentless",
@@ -414,7 +447,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerPlasticDuck",
@@ -432,7 +466,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack0"
+    ]
   },
   {
     "id": "jokerShineBright",
@@ -450,7 +487,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSpareBullets",
@@ -468,7 +506,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerFocusedFeet",
@@ -490,7 +529,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerAntiGravityFalls",
@@ -521,7 +561,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretArea41",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerBellShot",
@@ -547,7 +590,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretFarWest",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerBouncingBall",
@@ -565,7 +611,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCactusDay",
@@ -596,7 +643,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretDesert",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerCarePackage",
@@ -614,7 +664,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerChad",
@@ -632,7 +683,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_Stack5"
+    ]
   },
   {
     "id": "jokerClutch",
@@ -654,7 +708,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCrackShot",
@@ -685,7 +740,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFastHands",
@@ -708,7 +764,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFightOrFlight",
@@ -726,7 +783,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFistFight",
@@ -744,7 +802,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeKill500Melee",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFrostBite",
@@ -764,7 +823,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerGoldProspector",
@@ -782,7 +842,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengePickUp7777Gold",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHop",
@@ -800,7 +861,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLuckySeven",
@@ -818,7 +880,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLuckyStrike",
@@ -849,7 +912,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerLunge",
@@ -869,7 +935,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_Lunge"
+    ]
   },
   {
     "id": "jokerJokheal",
@@ -887,7 +957,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerPickPick",
@@ -918,7 +989,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretCanyon",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerPreciousRush",
@@ -949,7 +1023,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretHellfire",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerPricklyPear",
@@ -967,7 +1044,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3"
+    ]
   },
   {
     "id": "jokerRage",
@@ -985,7 +1065,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack5",
+      "Tag_DR_Rage"
+    ]
   },
   {
     "id": "jokerRunAndGun",
@@ -1012,7 +1096,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack6",
+      "Tag_DR_RunAndGun"
+    ]
   },
   {
     "id": "jokerRunAndReload",
@@ -1035,7 +1123,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack8",
+      "Tag_DR_RunAndReload"
+    ]
   },
   {
     "id": "jokerScoutsHonor",
@@ -1053,7 +1145,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerScrubBullet",
@@ -1077,7 +1170,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerShroomGrave",
@@ -1107,7 +1201,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretWoodlands",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerSlowAndSteady",
@@ -1129,7 +1226,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_SlowAndSteady"
+    ]
   },
   {
     "id": "jokerSoulReaper",
@@ -1147,7 +1248,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengePickUp5000Souls",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSoulSiphon",
@@ -1165,7 +1267,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSpeedyGunzales",
@@ -1183,7 +1286,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFastDraw",
@@ -1212,7 +1316,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerWellFed",
@@ -1230,7 +1335,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerAmmoSupply",
@@ -1261,7 +1367,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerApprentice",
@@ -1279,7 +1388,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerAvalanche",
@@ -1310,7 +1422,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerBerserker",
@@ -1330,7 +1443,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3"
+    ]
   },
   {
     "id": "jokerBloodLust",
@@ -1350,7 +1466,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCheapSkate",
@@ -1368,7 +1485,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerChonky",
@@ -1386,7 +1504,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerDestroyer",
@@ -1411,7 +1530,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerDisgrace",
@@ -1429,7 +1549,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerExplosiveRoundsAcid",
@@ -1459,7 +1580,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerExplosiveRoundsElec",
@@ -1489,7 +1613,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerExplosiveRoundsFrost",
@@ -1519,7 +1646,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerExplosiveRounds",
@@ -1549,7 +1679,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerFinalEmber",
@@ -1567,7 +1700,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeSecretRedwood",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_Stack0"
+    ]
   },
   {
     "id": "jokerGreatWall",
@@ -1585,7 +1721,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack5",
+      "Tag_DR_GreatWall"
+    ]
   },
   {
     "id": "jokerHealthyBoi",
@@ -1603,7 +1743,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFreezeOver",
@@ -1621,7 +1762,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLazy",
@@ -1639,7 +1781,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_Stack3"
+    ]
   },
   {
     "id": "jokerMagicFriendship",
@@ -1657,7 +1802,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerPewPewPew",
@@ -1686,7 +1832,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerRaisedStakes",
@@ -1704,7 +1851,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3"
+    ]
   },
   {
     "id": "jokerRampage",
@@ -1727,7 +1877,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerReloadMastery",
@@ -1750,7 +1901,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSharpShooter",
@@ -1776,7 +1928,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSoulEater",
@@ -1794,7 +1947,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerStonks",
@@ -1812,7 +1966,12 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack4",
+      "Tag_DR_Hoarder"
+    ]
   },
   {
     "id": "jokerWeakLink",
@@ -1838,7 +1997,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHeadshotRefund",
@@ -1862,7 +2022,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack5"
+    ]
   },
   {
     "id": "jokerCdrAcid",
@@ -1880,7 +2044,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Acid",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerCdrCactus",
@@ -1898,7 +2065,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Cactus",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerColdBlooded",
@@ -1916,7 +2086,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3"
+    ]
   },
   {
     "id": "jokerConsumer",
@@ -1936,7 +2109,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerDeathsDance",
@@ -1954,7 +2128,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_DeathsDance"
+    ]
   },
   {
     "id": "jokerEatAPunch",
@@ -1974,7 +2152,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCdrElec",
@@ -1992,7 +2171,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Elec",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerExecute",
@@ -2023,7 +2205,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3",
+      "Tag_DR_Execute"
+    ]
   },
   {
     "id": "jokerExtraJump",
@@ -2041,7 +2227,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCdrFrost",
@@ -2059,7 +2246,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Frost",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerHeadBang",
@@ -2085,7 +2275,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHitMe",
@@ -2103,7 +2294,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHoarder",
@@ -2121,7 +2313,12 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeCollect30JokersInSingleMission",
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack4",
+      "Tag_DR_Hoarder"
+    ]
   },
   {
     "id": "jokerTweakDealer",
@@ -2139,7 +2336,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerLastStand",
@@ -2157,7 +2355,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_LastStand"
+    ]
   },
   {
     "id": "jokerLifePact",
@@ -2175,7 +2377,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLowGravity",
@@ -2193,7 +2396,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_Gravity"
+    ]
   },
   {
     "id": "jokerCdrFire",
@@ -2211,7 +2417,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Fire",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerRiposte",
@@ -2241,7 +2450,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_Riposte"
+    ]
   },
   {
     "id": "jokerSecondWind",
@@ -2259,7 +2472,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_Stack6",
+      "Tag_DR_SecondWind"
+    ]
   },
   {
     "id": "jokerSnackAPunch",
@@ -2279,7 +2496,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerThickSkin",
@@ -2297,7 +2515,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerTinMan",
@@ -2315,7 +2534,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerToolBox",
@@ -2333,7 +2553,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerCdrVoodoo",
@@ -2351,7 +2572,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl50Voodoo",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerWestWizard",
@@ -2369,7 +2593,12 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_SpellCDR",
+      "Tag_DR_WestWizard"
+    ]
   },
   {
     "id": "jokerAllMighty",
@@ -2400,7 +2629,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack0"
+    ]
   },
   {
     "id": "jokerBattleMage",
@@ -2418,7 +2650,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack5"
+    ]
   },
   {
     "id": "jokerCamper",
@@ -2445,7 +2680,11 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack2"
+    ]
   },
   {
     "id": "jokerCantRipOneTrick",
@@ -2463,7 +2702,10 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerCastAway",
@@ -2481,7 +2723,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack4",
+      "Tag_DR_CastAway"
+    ]
   },
   {
     "id": "jokerCheatEngine",
@@ -2499,7 +2745,10 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack0"
+    ]
   },
   {
     "id": "jokerCoinFlip",
@@ -2517,7 +2766,12 @@
     "can_be_gambled": true,
     "unlocked_by": "challengeGambleJokerCoinFlip",
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Stack3",
+      "Tag_DR_Coinflip"
+    ]
   },
   {
     "id": "jokerDoubleDown",
@@ -2535,7 +2789,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerDwarf",
@@ -2553,7 +2808,10 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_Gravity"
+    ]
   },
   {
     "id": "jokerExtraDash",
@@ -2571,7 +2829,8 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerGiant",
@@ -2589,7 +2848,11 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_DR_SpellCDR",
+      "Tag_Effect_Giant"
+    ]
   },
   {
     "id": "jokerGlassCannon",
@@ -2607,7 +2870,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerGoliath",
@@ -2625,7 +2889,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerOneTrick",
@@ -2654,7 +2919,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerMachineGun",
@@ -2680,7 +2946,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerRicochet",
@@ -2703,7 +2970,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck",
+      "Tag_Effect_Ricochet"
+    ]
   },
   {
     "id": "jokerSpeedster",
@@ -2732,7 +3003,11 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Stack3",
+      "Tag_DR_Speedster"
+    ]
   },
   {
     "id": "jokerSpellRoulette",
@@ -2750,7 +3025,10 @@
     "can_be_gambled": true,
     "unlocked_by": "challengeGambleJokerSpellRoulette",
     "can_drop_in_mission": true,
-    "droppable": false
+    "droppable": false,
+    "tags": [
+      "Tag_DR_SpellCDR"
+    ]
   },
   {
     "id": "jokerVampire",
@@ -2781,7 +3059,8 @@
     "can_be_gambled": true,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerAimingBurst",
@@ -2799,7 +3078,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLevel35ItemQuadCylinder",
     "can_drop_in_mission": false,
-    "droppable": false
+    "droppable": false,
+    "tags": []
   },
   {
     "id": "jokerBardbarian",
@@ -2817,7 +3097,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemBanjo",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerChonkyThrow",
@@ -2835,7 +3116,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemBoomerang",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerCrashPack",
@@ -2853,7 +3135,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemJetpack",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerEagleLever",
@@ -2871,7 +3154,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl35ItemWinchester",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerEcoTrick",
@@ -2889,7 +3173,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemDualRevolver",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerElementalSpin",
@@ -2907,7 +3192,10 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl35ItemMinigun",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": [
+      "Tag_Luck"
+    ]
   },
   {
     "id": "jokerFanningAce",
@@ -2925,7 +3213,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemRevolver",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFistRage",
@@ -2943,7 +3232,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl55ItemKnuckles",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFistRoDah",
@@ -2961,7 +3251,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl35ItemKnuckles",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFocusShot",
@@ -2979,7 +3270,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl55ItemLongRanger",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerFrenzySpin",
@@ -2997,7 +3289,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl55ItemMinigun",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHomingBurst",
@@ -3015,7 +3308,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLevel55ItemQuadCylinder",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerHoverPack",
@@ -3033,7 +3327,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl60ItemJetpack",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerJumpStar",
@@ -3051,7 +3346,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemSheriffStar",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLingeringThrow",
@@ -3069,7 +3365,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemBoomerang",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerLullabard",
@@ -3087,7 +3384,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemBanjo",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerMarkAce",
@@ -3105,7 +3403,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemRevolver",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerMindShot",
@@ -3123,7 +3422,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl35ItemLongRanger",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerOverBlast",
@@ -3141,7 +3441,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLevel55ItemShotgun",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerOverDraw",
@@ -3159,7 +3460,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemBow",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerRushBlast",
@@ -3177,7 +3479,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLevel35ItemShotgun",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerScavengerStar",
@@ -3195,7 +3498,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemSheriffStar",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSkyLash",
@@ -3213,7 +3517,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl35ItemLasso",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSpellLash",
@@ -3231,7 +3536,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl55ItemLasso",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerStackedLever",
@@ -3249,7 +3555,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl55ItemWinchester",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerSwampTrick",
@@ -3267,7 +3574,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemDualRevolver",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerTrailPack",
@@ -3285,7 +3593,8 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl30ItemJetpack",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   },
   {
     "id": "jokerUltraDraw",
@@ -3303,6 +3612,7 @@
     "can_be_gambled": false,
     "unlocked_by": "challengeLvl40ItemBow",
     "can_drop_in_mission": false,
-    "droppable": true
+    "droppable": true,
+    "tags": []
   }
 ]

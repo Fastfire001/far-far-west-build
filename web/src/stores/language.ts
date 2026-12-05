@@ -5,12 +5,14 @@
 // language for as long as it is open (force), without changing the one picked.
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import { equipment, jokers, spells, spellSchools, upgrades } from '@/domain/gameData'
+import { equipment, jokers, jokerTags, spells, spellSchools, upgrades } from '@/domain/gameData'
 import { DEFAULT_LOCALE, detectLocale, i18n, loadUiMessages, LOCALES, type Locale } from '@/i18n'
 
 interface GameText {
-  name: string
+  name?: string
   description?: string
+  /** Joker tags only have a text. */
+  text?: string
 }
 type GameTexts = Record<string, GameText>
 
@@ -28,12 +30,13 @@ function savedLocale(): Locale | null {
 const loaders = import.meta.glob<GameTexts>(['../../../data/i18n/*.json', '!../../../data/i18n/languages.json'], { import: 'default' })
 const uiLoaders = import.meta.glob<Record<string, string>>('../../../data/i18n/ui/*.json', { import: 'default' })
 
-const english: GameTexts = Object.fromEntries(
-  [...equipment, ...spellSchools, ...spells, ...jokers, ...upgrades].map((item) => [
+const english: GameTexts = Object.fromEntries([
+  ...[...equipment, ...spellSchools, ...spells, ...jokers, ...upgrades].map((item) => [
     item.id,
     { name: item.name, description: 'description' in item ? item.description : undefined },
   ]),
-)
+  ...jokerTags.map((tag) => [tag.id, { text: tag.text }]),
+])
 
 export const useLanguageStore = defineStore('language', () => {
   /** Language shown. */
@@ -90,5 +93,10 @@ export const useLanguageStore = defineStore('language', () => {
     return texts.value[id]?.description ?? english[id]?.description ?? ''
   }
 
-  return { locale, chosen, init, chooseLocale, force, gameName, gameDescription }
+  /** Text of a joker tag, line breaks included. */
+  function gameTagText(id: string): string {
+    return texts.value[id]?.text ?? english[id]?.text ?? ''
+  }
+
+  return { locale, chosen, init, chooseLocale, force, gameName, gameDescription, gameTagText }
 })

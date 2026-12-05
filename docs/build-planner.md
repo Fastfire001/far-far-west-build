@@ -63,8 +63,11 @@ Routes are in `web/src/router.ts`, one view per screen in `web/src/views/`:
   also kept by the Jokers screen): a banner says so, with an EQUIP button.
 - **Jokers**: rarity tabs named as in the game, plus a search on the name and description in the current language;
   cards in the game's format. Clicking a card adds a copy if it fits; a card that does not fit has a red frame.
+  Hovering a card with the mouse, or focusing it with the keyboard, shows the game's tags beside it, on the right or,
+  without room, on the left (max copies, diminishing returns, Luck…; see `joker-tags.json` in `docs/game-mechanics.md`).
+  Not on touch screens, where a tap adds the joker.
 - **Joker slots** (Customize and Jokers): hovering an equipped joker with the mouse, or focusing it with the keyboard,
-  shows its card beside the slots. Not on touch screens, where a tap removes the joker.
+  shows its card beside the slots, with its tags under it. Not on touch screens, where a tap removes the joker.
 - **Spells**: the 6 schools, the spells of the chosen school with their cooldown, and the 3 slots. Keys under the
   slots follow the game: [A] [E] [C] in French (AZERTY), [Q] [E] [C] in the other languages.
 - **Settings** (Builds menu): a dialog of options, saved in localStorage (`web/src/stores/settings.ts`). Today a
@@ -164,8 +167,8 @@ the planner cannot offer. Code in `web/src/pages/`, rendered at build time by th
 ### Icons
 
 - One icon per item, named after its id, in a folder per type of item: `assets/game/icons/<type>/<id>.png`, with
-  `hero` (`itemHero`), `weapons` (main weapons and sidearms), `utilities`, `jokers`, `upgrades`, `schools` and
-  `spells`. Since the id is stable and unique (checked by the tests), the interface finds the icon by its id alone,
+  `hero` (`itemHero`), `weapons` (main weapons and sidearms), `utilities`, `jokers`, `upgrades`, `schools`,
+  `spells` and `tags` (joker tags, `Tag_Stack3`…). Since the id is stable and unique (checked by the tests), the interface finds the icon by its id alone,
   whatever its folder and extension, without a lookup table, and the site publishes it as `icons/<id>.png`.
 - **The game's own icons**, extracted by `bin/extract-game` (see "Extraction from the game" in
   `docs/game-mechanics.md`): do not edit them by hand. A new joker, upgrade or item gets its icon on the next
