@@ -2745,7 +2745,7 @@
     "can_be_gambled": false,
     "unlocked_by": null,
     "can_drop_in_mission": true,
-    "droppable": true,
+    "droppable": false,
     "tags": [
       "Tag_Stack0"
     ]
