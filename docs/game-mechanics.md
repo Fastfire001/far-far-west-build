@@ -208,7 +208,10 @@ asset.
 `DT_PlayerJokers`, which the extractor's `imports:` mode resolves). An item's row names its Blueprint
 (`associatedItemBlueprint`), whose import map holds the item's small icon (`/Game/Textures/Icons/...`) and, for
 weapons and schools, a large one (`T_WeaponIconLarge_...`, `T_IconLarge_...`): the small one is kept, the large one
-only when it is the only one (the hero, `T_PlayerIconLarge`). A joker tag names its texture too (field `icon` of
+only when it is the only one (the hero, `T_PlayerIconLarge`). Since 0.4.0.0, school Blueprints also import the icons
+of other things (`T_Icon_Fist`, `Icon_HealBonus`…, probably their level rewards): the school's icon is then the small
+one named after the large one (`T_IconLarge_SpellFrost` → `T_Icon_Frost`), and the extraction fails if none or several
+match. Taking the first one in alphabetical order gave Frost a fist and Voodoo a heal icon in 0.4.0.0. A joker tag names its texture too (field `icon` of
 `S_Tag`, in the same import map): only four textures (`T_Icon_StackCap`, `T_DropArrow`, `T_Icon_Luck`,
 `Icon_BulletRicochet`), copied once per tag so that every icon is still found by its id. Textures also use unversioned properties: the extractor
 declares the few the icons serialize (`Mappings()` in `Program.cs`, indexes read from the bytes). A texture with

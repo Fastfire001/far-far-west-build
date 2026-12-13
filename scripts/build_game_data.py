@@ -460,12 +460,20 @@ progression = {
 # Icons: jokers and upgrades name their texture in their row; items (equipment, schools, spells, the hero) in their
 # Blueprint, which imports the item's small icon (/Game/Textures/Icons/...) and, for weapons and schools, a large
 # one (T_WeaponIconLarge_..., T_IconLarge_...). The small one is used, the large one only if there is no other (hero).
+# Since 0.4.0.0 school Blueprints also import the icons of their level rewards (T_Icon_Fist, Icon_HealBonus...): the
+# school's own icon is the one named after its large icon (T_IconLarge_SpellFrost -> T_Icon_Frost).
 def item_texture(key):
     blueprint = item_rows[key]["associatedItemBlueprint"].split(".")[0].split("/")[-1]
     if not os.path.exists(os.path.join(extract_dir, blueprint + ".imports.txt")):
         raise SystemExit(f"{key}: no import map for its Blueprint {blueprint!r}, add its folder to bin/extract-game")
     found = [p for p in read(blueprint + ".imports.txt").decode().split("\n") if p.startswith("/Game/Textures/")]
-    return min(found, key=lambda p: "IconLarge" in p, default="")
+    small = [p for p in found if "IconLarge" not in p]
+    if len(small) > 1:
+        large = [p.split(".")[-1].split("_")[-1].removeprefix("Spell") for p in found if "IconLarge" in p]
+        small = [p for p in small if large and p.split(".")[-1].endswith("_" + large[0])]
+        if len(small) != 1:
+            raise SystemExit(f"{key}: cannot tell its icon among the textures imported by {blueprint!r}: {found}")
+    return (small or found or [""])[0]
 
 
 icon_types = {
