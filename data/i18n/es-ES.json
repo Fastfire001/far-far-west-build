@@ -388,7 +388,7 @@
     "description": "Obtiene -10 % de tiempo de recuperación de hechizos ígneos por cada uno de ese elemento equipado"
   },
   "jokerCdrFrost": {
-    "name": "MAESTRÍA DE ESCARCHA",
+    "name": "MAESTRÍA GÉLIDA",
     "description": "Obtiene -10 % de tiempo de recuperación de hechizos gélidos por cada uno de ese elemento equipado"
   },
   "jokerCdrVoodoo": {
